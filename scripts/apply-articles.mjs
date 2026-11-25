@@ -133,6 +133,9 @@ for (const { file, d } of drafts) {
     slug: fr.slug, title: fr.title, short: fr.short, description: fr.description,
     image: fr.image || undefined, imageAlt: fr.imageAlt, imageCaption: fr.imageCaption,
     intro: fr.intro, sections: fr.sections, checklist: fr.checklist,
+    figures: fr.figures && fr.figures.length ? fr.figures : undefined,
+    tables: fr.tables && fr.tables.length ? fr.tables : undefined,
+    closing: fr.closing || undefined,
     faqs: fr.faqs && fr.faqs.length ? fr.faqs : undefined,
     download: fr.download || undefined, products: fr.products, links: fr.links,
     projectLinks: fr.projectLinks, caseNote: fr.caseNote, reviewedAt: d.reviewedAt
@@ -156,6 +159,9 @@ for (const { d } of drafts) {
   const e = d.en, extra = {};
   if (e.imageAlt) extra.imageAlt = e.imageAlt;
   if (e.imageCaption) extra.imageCaption = e.imageCaption;
+  if (e.figures && e.figures.length) extra.figures = e.figures;
+  if (e.tables && e.tables.length) extra.tables = e.tables;
+  if (e.closing) extra.closing = e.closing;
   if (e.caseNote) extra.caseNote = e.caseNote;
   if (Object.keys(extra).length) src += `${P(d.fr.slug)}: ${P(extra)},\n`;
 }

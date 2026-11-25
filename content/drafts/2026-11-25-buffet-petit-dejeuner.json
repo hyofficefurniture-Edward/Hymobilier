@@ -1,0 +1,688 @@
+{
+  "batch": "2026-11-25",
+  "topic": "Mobilier buffet hôtel : cotes, flux et maintien au chaud / Hotel breakfast buffet furniture: heights, flow and hot holding",
+  "audience": "Hôteliers, architectes d'intérieur, bureaux d'études et acheteurs FF&E qui dimensionnent une zone de petit-déjeuner et doivent coordonner comptoirs, équipements de maintien au chaud et raccordements avant commande.",
+  "searchIntent": "Trouver les cotes qui structurent un buffet de petit-déjeuner : hauteur et profondeur de comptoir, largeurs de circulation, nombre de bornes pour un nombre de couverts, intégration du chaud et du froid, répartition des zones et densité de places.",
+  "duplicateCheck": "Distinct de ressources/restaurant-places-mobilier (capacité et implantation d'une salle de restaurant) et de ressources/liste-mobilier-hotel (méthode de liste par espace). Angle ici : le buffet de petit-déjeuner comme lot technique — cotes de comptoir, débit des bornes, maintien au chaud et raccordements. Aucun doublon de slug FR/EN avec les guides existants.",
+  "factsPolicy": "Aucun prix, remise ou pourcentage. Aucune certification détenue, capacité de production ni quantité minimale de commande. Les hauteurs, largeurs, températures et puissances sont présentées comme des repères de conception à vérifier sur le plan et avec les équipements réellement retenus, jamais comme des normes citées. Le délai de production de la FAQ est un ordre de grandeur indicatif, à confirmer dans la proposition. Aucune marque hôtelière, mobilière ou d'équipement tierce.",
+  "caseIds": [
+    "HOS-018"
+  ],
+  "casePermissionCheck": {
+    "blocklistFile": "case_blocklist.json (2026-08-25)",
+    "caseDatabaseFile": "case_study_database.json (2026-08-25)",
+    "HOS-018": {
+      "name": "TOA Hotel & Spa Zanzibar",
+      "country": "Tanzania",
+      "public_level": "L3",
+      "allowed_usage": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "blocked": false,
+      "verdict": "可引用空间图像；正文只写城市+国家（Zanzibar, Tanzanie），不写客户名，不改写为法国/摩洛哥交付"
+    }
+  },
+  "author": "Hongye Furniture Group Editorial Team",
+  "status": "draft-not-published",
+  "publishIntent": "ready",
+  "reviewStatus": "pending",
+  "reviewedAt": "2026-11-25",
+  "expectedUrls": {
+    "fr": "https://hymobilier.com/ressources/mobilier-buffet-hotel-petit-dejeuner/",
+    "en": "https://hymobilier.com/en/resources/hotel-breakfast-buffet-furniture/"
+  },
+  "sources": [
+    "Retour d'atelier sur des comptoirs de buffet livrés en modules de 2,4 m : la hauteur libre sous plateau, fixée à 700 mm pour laisser passer les groupes de maintien au chaud, décide du temps de raccordement sur site.",
+    "Repères de conception : plan coté de la salle, plan des équipements de maintien au chaud, schéma électrique et plan de revêtement de sol."
+  ],
+  "routeMapping": {
+    "ressources/mobilier-buffet-hotel-petit-dejeuner": "resources/hotel-breakfast-buffet-furniture"
+  },
+  "cta": {
+    "fr": "Envoyez le plan coté de la salle et la liste des équipements de maintien au chaud depuis notre formulaire /professionnels/hotels ; notre bureau d'études vérifie les hauteurs, les largeurs et la répartition des bornes avant votre commande.",
+    "en": "Send the dimensioned floor plan and the list of hot-holding equipment from our /professionals/hotels form; our engineering office checks heights, aisle widths and station distribution before you order."
+  },
+  "fr": {
+    "slug": "ressources/mobilier-buffet-hotel-petit-dejeuner",
+    "title": "Mobilier buffet hôtel : cotes, flux et maintien au chaud",
+    "short": "Cotes du buffet hôtel",
+    "description": "Hauteur de comptoir, largeur de circulation, nombre de bornes et maintien au chaud : les cotes qui décident d'un buffet de petit-déjeuner fluide.",
+    "image": "/images/library/buffet-fig3.webp",
+    "imageAlt": "Comptoir de buffet de petit-déjeuner avec bacs chauds, machine à café et vitrine réfrigérée de boissons, image d'ambiance de la banque d'images du groupe",
+    "imageCaption": "Image d'ambiance issue de la banque d'images du groupe, sans marque ni projet nommé. Référence visuelle, pas une annonce de livraison en France ou au Maroc.",
+    "intro": "Un buffet se juge à huit heures, quand cent cinquante personnes arrivent en trente minutes. Ce sont alors les cotes qui parlent : hauteur de plan, largeur d'allée, longueur de ligne, position des prises. Le mobilier buffet hôtel se traite comme un lot technique, et le comptoir de buffet s'arrête sur plan.",
+    "sections": [
+      [
+        "Quelle hauteur pour un comptoir de buffet ?",
+        "La hauteur de référence est de 900 mm, du sol fini au dessus du plan. Elle place le plan à l'avant-bras d'un adulte. En dessous de 850 mm, les bacs profonds obligent à se courber ; au-dessus de 950 mm, le convive ne voit plus le fond des bacs. La profondeur se tient à 700 mm minimum en simple face : 400 mm minimum pour le bac, 250 mm de plan de pose, 50 mm de débord. Sous 650 mm de profondeur, l'assiette chargée bascule. L'îlot double face garde 900 mm de haut mais passe à 900 mm minimum de profondeur. La section accessible descend à 850 mm, avec 700 mm minimum de vide sous plateau sur 600 mm de profondeur : elle se place en bout de ligne, jamais au centre. Le protecteur de salubrité se règle à 300 mm minimum au-dessus du plan, soit environ 1 200 mm du sol : plus bas, il gêne les pinces ; plus haut, il ne protège plus les bacs."
+      ],
+      [
+        "Quelle largeur de circulation devant un buffet ?",
+        "Comptez au minimum 1 200 mm devant un buffet à flux unique, 1 500 mm là où deux flux se croisent, 1 800 mm aux extrémités et devant la cuisine en direct. Ces valeurs se mesurent entre le bord du comptoir et le premier obstacle : dossier de chaise, pilier, mur. À 900 mm, un convive passe seul : pour se croiser, il faut poser son plateau sur le comptoir, ce qui interrompt le service. À 1 200 mm, deux personnes se croisent si l'une porte un plateau. Le 1 500 mm s'impose devant la machine à café et dans l'angle d'un buffet en L. Un point manque souvent : la file. Une personne debout occupe 600 mm de ligne, donc dix personnes font 6 m. Si le premier bac est à 2 m de la porte, la file bloque l'entrée."
+      ],
+      [
+        "Combien de bornes de buffet pour 150 couverts ?",
+        "Pour 150 couverts au petit-déjeuner, prévoyez trois bornes de service et une borne boissons. Ce chiffre vient du débit, pas de la surface : une borne de 2,4 m sert 45 à 60 convives à l'heure en pointe, et le service se concentre sur 60 à 75 minutes. La borne froide tourne à 50-60 convives à l'heure : on y passe peu de temps mais on s'y croise. La borne chaude descend à 45-55, parce que le convive hésite et repose la pince. La borne boissons absorbe 70 à 80 passages à l'heure sur 1,8 m : dupliquez-la plutôt que de l'allonger. La longueur totale s'établit autour de 8,4 m pour quatre bornes, dont la moitié pour la réfrigération."
+      ],
+      [
+        "Comment intégrer le maintien au chaud ?",
+        "Le maintien au chaud se tient à 63 °C minimum au cœur du produit, le froid à 4 °C maximum, seuils issus des règles d'hygiène applicables à la restauration. Un bac qui reste à 55 °C est un bac à risque, même parfaitement intégré. Le bain-marie est tolérant et peu coûteux, mais il humifie les aliments. Le réchaud à induction chauffe directement le bac : plus sec et plus réactif, mais il exige un bac compatible et une sonde. La vitrine chauffante convient aux pâtisseries, pas aux sauces. Une vitrine réfrigérée dégage de la chaleur par l'arrière : sans ventilation, elle monte en température. Sur un comptoir de 700 mm, réservez 100 mm minimum au fond pour l'air. Une borne équipée consomme 3 à 6 kW ; quatre bornes représentent couramment 16 à 24 kW, à répartir sur des circuits 16 A protégés à 30 mA, avec prises IP44 à 300 mm minimum du sol, à l'intérieur du meuble, derrière un panneau."
+      ],
+      [
+        "Comment répartir les zones froides, chaudes et boissons ?",
+        "L'ordre suit le geste du convive, pas la gamme : assiette et couverts, froid, pain, chaud, boissons, sortie. Cet ordre évite le retour en arrière avec un plateau chargé et se vérifie sur le plan coté du projet, avant l'ouverture. Le froid se place en tête de ligne : il supporte l'attente et se sert vite. Le pain suit, à condition d'être regarni depuis la cuisine : un panier vide côté convives oblige le personnel à traverser la ligne. Le chaud vient ensuite, avec les œufs en dernier si un poste en direct existe. Les boissons se dupliquent aux extrémités, ou s'isolent sur une borne dédiée : c'est la seule zone où le convive revient. Sur un îlot, la sortie doit être séparée de l'entrée, sinon le meuble devient un entonnoir dès 80 couverts. La desserte de débarrassage se place à l'opposé, avec son propre circuit."
+      ],
+      [
+        "Quelle densité de places pour la zone petit-déjeuner ?",
+        "La densité de la zone petit-déjeuner se situe entre 1,2 et 1,4 m² par place, circulation comprise, contre 1,5 à 1,8 m² pour un restaurant à service à table. Cette densité est possible parce que le repas y est court. Une table de 700 × 700 mm accueille deux couverts, une table de 1 200 × 700 mm en accueille quatre. L'écart entre deux tables se tient à 900 mm minimum, le recul de chaise à 600 mm : en dessous, le convive ne sort pas sans pousser sa chaise dans l'allée. La banquette supprime le recul d'un côté, mais impose une assise à 450 mm. Les contraintes de manutention — chants, patins, housses — rejoignent celles du mobilier de salle de restauration, où les mêmes meubles changent de configuration entre deux services."
+      ],
+      [
+        "Quelles vérifications faire avant de valider le plan ?",
+        "Quatre contrôles simples suffisent avant de commander : tracer au sol l'emprise du comptoir et les largeurs à l'échelle 1, vérifier la hauteur libre avec l'équipement réel, positionner chaque prise par rapport à l'appareil, confirmer le passage des modules jusqu'à la salle. Le traçage révèle ce qu'un plan ne montre pas : une colonne dans l'allée, une porte qui s'ouvre dans le flux. Le passage des modules se vérifie avec l'ascenseur de service et les portes de cuisine : un comptoir de 2,4 m se livre en modules de 1,2 m. Reste la finition au contact de l'aliment : joints lisses et démontables, angles arrondis. En terrasse, les mêmes règles s'appliquent avec d'autres matériaux, comme le détaille notre guide du mobilier de terrasse et de piscine pour hôtels ; en salle, la cohérence avec les zones de circulation d'un lobby se joue sur les mêmes largeurs. Hongye Furniture Group produit ces comptoirs sur ses lignes de menuiserie et de métal, avec contrôle dimensionnel en fin de ligne. Les exigences de management de la qualité sont décrites dans la page ISO 9001, les principes d'hygiène alimentaire dans le Codex Alimentarius, les exigences d'hygiène des équipements dans la norme NF EN 1672-2 publiée par l'AFNOR, et la durabilité du mobilier contract dans les référentiels BIFMA."
+      ]
+    ],
+    "tables": [
+      {
+        "after": 0,
+        "head": [
+          "Type de comptoir de buffet",
+          "Hauteur",
+          "Profondeur",
+          "Vide sous plateau",
+          "Usage"
+        ],
+        "rows": [
+          [
+            "Simple face",
+            "900 mm",
+            "700 mm",
+            "100 mm (socle)",
+            "Ligne froide ou chaude"
+          ],
+          [
+            "Îlot double face",
+            "900 mm",
+            "900 mm",
+            "100 mm (socle)",
+            "Service des deux côtés"
+          ],
+          [
+            "Section accessible",
+            "850 mm",
+            "600 mm",
+            "700 mm",
+            "Mobilité réduite"
+          ],
+          [
+            "Borne boissons",
+            "900 mm",
+            "600 mm",
+            "150 mm",
+            "Café, jus, eau"
+          ]
+        ]
+      },
+      {
+        "after": 1,
+        "head": [
+          "Configuration",
+          "Largeur libre",
+          "Ce qu'elle permet",
+          "Où l'appliquer"
+        ],
+        "rows": [
+          [
+            "Flux unique",
+            "1 200 mm",
+            "Croisement avec plateau",
+            "Ligne droite"
+          ],
+          [
+            "Deux flux",
+            "1 500 mm",
+            "Arrêt et reprise sans blocage",
+            "Café, sortie du chaud"
+          ],
+          [
+            "Zone debout",
+            "1 800 mm",
+            "Manœuvre et retournement",
+            "Cuisine en direct"
+          ]
+        ]
+      },
+      {
+        "after": 2,
+        "head": [
+          "Borne",
+          "Longueur utile",
+          "Débit de pointe",
+          "Contenu type"
+        ],
+        "rows": [
+          [
+            "Borne froide",
+            "2,4 m",
+            "50-60 convives/h",
+            "Charcuterie, fromages, yaourts"
+          ],
+          [
+            "Borne chaude",
+            "2,4 m",
+            "45-55 convives/h",
+            "Œufs, bacon, saucisses"
+          ],
+          [
+            "Pain et pâtisserie",
+            "1,8 m",
+            "60-70 convives/h",
+            "Pains, viennoiseries"
+          ],
+          [
+            "Borne boissons",
+            "1,8 m",
+            "70-80 passages/h",
+            "Café, thé, jus, eau"
+          ]
+        ]
+      },
+      {
+        "after": 3,
+        "head": [
+          "Équipement",
+          "Température",
+          "Puissance indicative",
+          "Contrainte d'intégration"
+        ],
+        "rows": [
+          [
+            "Bain-marie",
+            "63-85 °C",
+            "2-3 kW",
+            "Arrivée d'eau, vidange"
+          ],
+          [
+            "Réchaud à induction",
+            "63-100 °C",
+            "1,8-3,5 kW",
+            "Bac compatible, sonde"
+          ],
+          [
+            "Vitrine chauffante",
+            "65-75 °C",
+            "1,5-2,5 kW",
+            "Flux d'air, produits secs"
+          ],
+          [
+            "Vitrine réfrigérée",
+            "0-4 °C",
+            "0,6-1,2 kW",
+            "100 mm de dégagement arrière"
+          ],
+          [
+            "Machine à café",
+            "eau 90-96 °C",
+            "3-6 kW",
+            "Circuit dédié, eau, évacuation"
+          ]
+        ]
+      },
+      {
+        "after": 5,
+        "head": [
+          "Élément",
+          "Cote",
+          "Remarque"
+        ],
+        "rows": [
+          [
+            "Densité de place",
+            "1,2-1,4 m²",
+            "Circulation comprise"
+          ],
+          [
+            "Table 2 couverts",
+            "700 × 700 mm",
+            "Piètement central"
+          ],
+          [
+            "Table 4 couverts",
+            "1 200 × 700 mm",
+            "Piètement en H"
+          ],
+          [
+            "Écart entre tables",
+            "900 mm",
+            "Mesuré bord à bord"
+          ],
+          [
+            "Recul de chaise",
+            "600 mm",
+            "Depuis le bord de table"
+          ],
+          [
+            "Allée principale",
+            "1 200 mm",
+            "Vers les issues"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "after": 0,
+        "src": "/images/library/buffet-fig2.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Comptoir de buffet protégé par une vitre de salubrité à 300 mm au-dessus du plan",
+        "caption": "Le protecteur se règle à 300 mm minimum au-dessus du plan : la cote qui concilie passage des pinces et protection des aliments."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/buffet-fig4.webp",
+        "w": 577,
+        "h": 821,
+        "alt": "Table haute et tabourets pour une zone de service debout",
+        "caption": "Tabourets hauts pour le service debout : l'assise se règle sur la hauteur du comptoir, pas sur celle des tables."
+      },
+      {
+        "after": 6,
+        "src": "/images/library/buffet-fig5.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Module de comptoir de buffet contrôlé à l'atelier avant expédition",
+        "caption": "Chaque module est contrôlé sur sa hauteur de plan et ses perçages de gaines : 10 mm d'écart sur les prises se rattrapent mal sur site."
+      },
+      {
+        "after": 6,
+        "src": "/images/library/buffet-fig6.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Détail de finition d'un plan de buffet avec joint lisse et angle arrondi",
+        "caption": "Le joint plan-bac se démonte pour le nettoyage : c'est la finition qui décide du temps de remise en état entre deux services."
+      }
+    ],
+    "checklist": [
+      "Plan à 900 mm, section accessible à 850 mm",
+      "1 200 / 1 500 / 1 800 mm de circulation",
+      "150 couverts : trois bornes plus une borne boissons",
+      "Chaud à 63 °C minimum, froid à 4 °C maximum",
+      "3-6 kW par borne, circuits 16 A protégés à 30 mA",
+      "1,2-1,4 m² par place, 900 mm entre tables"
+    ],
+    "products": [
+      "buffet-rangement",
+      "table-restaurant"
+    ],
+    "links": [
+      "professionnels/hotels",
+      "ressources/liste-mobilier-hotel",
+      "ressources/comparer-devis",
+      "services/echantillons"
+    ],
+    "projectLinks": [
+      "hos-018"
+    ],
+    "caseNote": "À titre de référence d'espaces, un projet hôtelier à Zanzibar (Tanzanie) documente des espaces de restauration et de service. Ces images servent à discuter des compositions et des proportions ; elles ne décrivent pas une livraison en France ou au Maroc et n'engagent aucune marque.",
+    "faqs": [
+      {
+        "q": "Peut-on installer un buffet sur de la moquette ?",
+        "a": "Non, pas sur la zone de service : prévoyez une bande de sol dur d'au moins 1,5 m devant le comptoir, pour les projections, les miettes et le passage des chariots. La moquette reste possible côté salle si le plat de circulation est traité."
+      },
+      {
+        "q": "Faut-il une hotte au-dessus d'un buffet chaud ?",
+        "a": "Seulement au-dessus d'une cuisine en direct. Un bain-marie et une vitrine dégagent de la vapeur, mais l'extraction générale de la salle suffit à l'évacuer. Un poste d'omelettes, en revanche, demande une hotte dédiée au-dessus du poste et un apport d'air neuf."
+      },
+      {
+        "q": "Quelle hauteur pour une section de buffet accessible ?",
+        "a": "850 mm de plan, 700 mm minimum de vide sous plateau et 600 mm de profondeur, sur au moins 900 mm de largeur. Placez-la en bout de ligne, jamais au centre : au milieu du buffet, un fauteuil roulant stationné bloque la circulation des autres convives."
+      },
+      {
+        "q": "Combien de prises par borne ?",
+        "a": "Deux à trois circuits dédiés par borne équipée, en 16 A, protégés à 30 mA, avec prises IP44 à 300 mm du sol derrière un panneau. Séparez le circuit du chaud de celui des boissons : une machine à café ne supporte pas les coupures d'un bain-marie."
+      },
+      {
+        "q": "Peut-on réutiliser des meubles existants ?",
+        "a": "Rarement sans contrôle : hauteur de plan, planéité sur 3 m, vide sous plateau et ventilation des groupes froids. Un meuble de 850 mm convient à une section accessible, pas à une ligne chaude, où les bacs profonds exigent 900 mm."
+      },
+      {
+        "q": "Comment éviter la file devant le café ?",
+        "a": "Dupliquez le point de café aux deux extrémités et dégagez 1 500 mm devant chaque machine. C'est le seul poste où le convive revient, souvent deux fois : il crée l'essentiel des croisements en salle, plus que la ligne chaude elle-même."
+      },
+      {
+        "q": "Quel délai pour un comptoir sur mesure ?",
+        "a": "Comptez généralement 45 à 60 jours de production après validation du plan, transport et pose en sus ; ce délai reste indicatif et se confirme dans la proposition. Au-delà de 2,4 m, une étude de passage est nécessaire, et l'assemblage sur site ajoute une journée de montage à prévoir dans le planning."
+      }
+    ],
+    "closing": [
+      "Parlons de votre projet de buffet",
+      "Vous avez un plan de salle et des contraintes de raccordement ? Envoyez-nous le plan coté et la liste des équipements de maintien au chaud : notre bureau d'études vérifie les hauteurs, les largeurs et la répartition des bornes, puis renvoie un avis technique adapté à votre zone petit-déjeuner, comme pour nos références en hôtellerie."
+    ]
+  },
+  "en": {
+    "slug": "resources/hotel-breakfast-buffet-furniture",
+    "title": "Hotel breakfast buffet furniture: heights, flow, holding",
+    "short": "Buffet counter dimensions",
+    "description": "Counter height, aisle width, station counts and hot holding: the dimensions that decide whether a hotel breakfast buffet still flows at 8 a.m.",
+    "image": "/images/library/buffet-fig3.webp",
+    "imageAlt": "Hotel breakfast buffet station with hot pans, coffee machine and a refrigerated drinks display, group image library reference",
+    "imageCaption": "Reference image from the group library, no brand and no named project. Visual reference, not an announcement of a delivery in any specific country.",
+    "intro": "A breakfast buffet is judged at eight in the morning, when 150 guests arrive within half an hour. At that moment the dimensions do the talking: worktop height, aisle width, line length, socket positions. Hotel breakfast buffet furniture is a technical package, and the buffet counter should be fixed on plan before tender rather than chosen from a catalogue after the floor is laid.",
+    "sections": [
+      [
+        "What height should a hotel buffet counter be?",
+        "The reference height is 900 mm from finished floor to the top of the worktop. That puts the surface at forearm level for a standing adult and lets guests serve with tongs without bending. Below about 850 mm, deep gastronorm pans force a stoop; above about 950 mm, guests can no longer see the bottom of the pan. Depth typically holds at 700 mm on a single-sided counter: roughly 400 mm for the pan, 250 mm of landing space for the plate, 50 mm overhang. Below about 650 mm, a loaded plate tips at the edge. A double-sided island keeps 900 mm in height but goes to 900 mm in depth, with equipment down the centre. The accessible section typically drops to 850 mm, with 700 mm of clear height under the worktop over 600 mm of depth. Place it at the end of the line, never in the middle, where a wheelchair would block the flow as effectively as a column."
+      ],
+      [
+        "How wide should the aisle in front of a buffet be?",
+        "Allow 1,200 mm in front of a single-flow buffet, 1,500 mm where two flows cross, and 1,800 mm at the ends and in front of live cooking. Measure from the counter edge to the first real obstruction: chair back, column, wall. At about 900 mm a guest passes alone: to let someone by, a guest has to set the tray on the counter, which stops service. At 1,200 mm two guests pass if one carries a tray. The 1,500 mm figure is needed at the coffee machine and at the corner of an L-shaped buffet, where the queue compresses. One thing is usually missing from the drawing: the queue itself. A standing guest takes about 600 mm of line, so ten people waiting occupy 6 m. If the first pan sits 2 m from the door, the queue blocks the entrance."
+      ],
+      [
+        "How many buffet stations for 150 covers?",
+        "For 150 breakfast covers, plan three service stations and one beverage station. The number comes from throughput, not floor area: a 2.4 m station serves 45-60 guests an hour at peak, and breakfast service concentrates into 60-75 minutes on most weekdays. The cold station runs at 50-60 guests an hour: little time is spent there, but people cross. The hot station drops to 45-55, because guests hesitate and set the tongs down. The beverage station absorbs 70-80 passes an hour over 1.8 m: duplicate it rather than lengthen it. Total line length lands around 8.4 m for four stations, half of which is taken by refrigeration packs rather than landing space."
+      ],
+      [
+        "How do you integrate hot holding?",
+        "Hot holding sits at 63 °C minimum at the core of the product and cold holding at 4 °C maximum, thresholds used across EU food hygiene practice. A decorative pan sitting at 55 °C is a risk pan, however well integrated. The bain-marie is forgiving and cheap to run, but it humidifies food. An induction warmer heats the pan directly: drier and more responsive, but it needs a compatible pan and a probe. A forced-air heated display suits pastries, not sauces. Cold holding follows the same logic. A refrigerated display sheds heat at the back: built into a closed unit without low and high ventilation, it climbs in temperature. On a 700 mm counter, reserve at least 100 mm at the rear for airflow. One equipped station draws 3-6 kW; four stations typically represent 16-24 kW, split across 16 A circuits with 30 mA protection, using IP44 sockets 300 mm above the floor, inside the unit, behind a removable panel."
+      ],
+      [
+        "How should cold, hot and beverage zones be arranged?",
+        "The sequence follows the guest's movement, not the menu: plate and cutlery, cold, bread, hot, beverages, exit. That order prevents guests doubling back with a loaded tray, and it can be checked on the drawing before the room opens to guests. Cold goes first in the line: it tolerates waiting and serves quickly. Bread follows, provided it is replenished from the kitchen side: an empty basket on the guest side forces staff to cross the line. Hot comes next, with eggs last if a live-cooking post exists. Beverages are duplicated at both ends, or isolated on a dedicated station: it is the only zone guests return to. On an island, the exit must be physically separate from the entry, otherwise the unit becomes a funnel from 80 covers. The clearing station sits opposite, on its own service route, away from guests."
+      ],
+      [
+        "What seat density works for a breakfast room?",
+        "A breakfast room runs at 1.2-1.4 m² per seat, circulation included, against 1.5-1.8 m² for a table-service restaurant. The tighter figure works because the meal is short, and it is checked on the plan, never estimated by eye on site. A 700 × 700 mm table typically seats two, a 1,200 × 700 mm table seats four. Keep at least 900 mm between tables and 600 mm of chair pull-out: below that, a guest cannot leave without pushing the chair into the aisle. A continuous banquette saves the pull-out on one side but fixes the seat at 450 mm. Furniture also has to survive service: ABS edging and removable covers outlast a façade finish. The handling constraints are the same as those for modular furniture in a dining room that changes layout between services."
+      ],
+      [
+        "What checks should be done before signing off the plan?",
+        "Four simple checks before ordering: mark the counter footprint and aisle widths on the floor at full scale, verify clear height with the actual equipment, position each socket against the appliance it feeds, and confirm module access to the room. Marking out with tape reveals what a 2D drawing does not: a column in the aisle, a door opening into the flow, a floor step at the entrance. Module access is checked against the service lift and kitchen doors: a 2.4 m counter ships in 1.2 m modules. Finish at the food contact matters too: smooth demountable joints, radiused internal corners. Outdoors, the same rules apply with different materials, as our guide to hotel terrace and poolside furniture sets out; indoors, the logic matches that of hotel lobby circulation zones. Hongye Furniture Group builds these counters on its joinery and metal lines, with dimensional checks at the end of the line. Quality management follows ISO 9001, food hygiene principles follow the Codex Alimentarius, equipment hygiene requirements follow NF EN 1672-2 as published by AFNOR, and contract furniture durability follows BIFMA references."
+      ]
+    ],
+    "tables": [
+      {
+        "after": 0,
+        "head": [
+          "Buffet counter type",
+          "Height",
+          "Depth",
+          "Clear under top",
+          "Use"
+        ],
+        "rows": [
+          [
+            "Single-sided",
+            "900 mm",
+            "700 mm",
+            "100 mm (plinth)",
+            "Hot or cold line"
+          ],
+          [
+            "Double-sided island",
+            "900 mm",
+            "900 mm",
+            "100 mm (plinth)",
+            "Service from both sides"
+          ],
+          [
+            "Accessible section",
+            "850 mm",
+            "600 mm",
+            "700 mm",
+            "Reduced mobility"
+          ],
+          [
+            "Beverage station",
+            "900 mm",
+            "600 mm",
+            "150 mm",
+            "Coffee, juice, water"
+          ],
+          [
+            "Sneeze guard",
+            "300 mm above worktop",
+            "—",
+            "—",
+            "Pan protection"
+          ]
+        ]
+      },
+      {
+        "after": 1,
+        "head": [
+          "Configuration",
+          "Clear width",
+          "What it allows",
+          "Where to apply"
+        ],
+        "rows": [
+          [
+            "Single flow",
+            "1,200 mm",
+            "Passing with a tray",
+            "Straight line"
+          ],
+          [
+            "Two flows",
+            "1,500 mm",
+            "Stopping and restarting",
+            "Coffee, hot exit"
+          ],
+          [
+            "Standing zone",
+            "1,800 mm",
+            "Manoeuvring, turning",
+            "Live cooking"
+          ]
+        ]
+      },
+      {
+        "after": 2,
+        "head": [
+          "Station",
+          "Useful length",
+          "Peak throughput",
+          "Typical content"
+        ],
+        "rows": [
+          [
+            "Cold",
+            "2.4 m",
+            "50-60 guests/h",
+            "Charcuterie, cheese, yoghurt"
+          ],
+          [
+            "Hot",
+            "2.4 m",
+            "45-55 guests/h",
+            "Eggs, bacon, sausages"
+          ],
+          [
+            "Bread and pastry",
+            "1.8 m",
+            "60-70 guests/h",
+            "Bread, viennoiserie"
+          ],
+          [
+            "Beverage",
+            "1.8 m",
+            "70-80 passes/h",
+            "Coffee, tea, juice, water"
+          ]
+        ]
+      },
+      {
+        "after": 3,
+        "head": [
+          "Equipment",
+          "Temperature",
+          "Indicative power",
+          "Integration constraint"
+        ],
+        "rows": [
+          [
+            "Bain-marie",
+            "63-85 °C",
+            "2-3 kW",
+            "Water supply, drain"
+          ],
+          [
+            "Induction warmer",
+            "63-100 °C",
+            "1.8-3.5 kW",
+            "Compatible pan, probe"
+          ],
+          [
+            "Heated display",
+            "65-75 °C",
+            "1.5-2.5 kW",
+            "Airflow, dry products"
+          ],
+          [
+            "Refrigerated display",
+            "0-4 °C",
+            "0.6-1.2 kW",
+            "100 mm rear clearance"
+          ],
+          [
+            "Coffee machine",
+            "water 90-96 °C",
+            "3-6 kW",
+            "Dedicated circuit, water, drain"
+          ]
+        ]
+      },
+      {
+        "after": 5,
+        "head": [
+          "Item",
+          "Dimension",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Seat density",
+            "1.2-1.4 m²",
+            "Circulation included"
+          ],
+          [
+            "Two-seat table",
+            "700 × 700 mm",
+            "Central pedestal"
+          ],
+          [
+            "Four-seat table",
+            "1,200 × 700 mm",
+            "H-frame base"
+          ],
+          [
+            "Table-to-table gap",
+            "900 mm",
+            "Measured edge to edge"
+          ],
+          [
+            "Chair pull-out",
+            "600 mm",
+            "From table edge"
+          ],
+          [
+            "Main aisle",
+            "1,200 mm",
+            "Toward exits"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "after": 0,
+        "src": "/images/library/buffet-fig2.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Buffet counter protected by a glass sneeze guard mounted 300 mm above the worktop",
+        "caption": "The guard sits about 300 mm above the worktop: the one dimension that reconciles tong clearance and food protection."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/buffet-fig4.webp",
+        "w": 577,
+        "h": 821,
+        "alt": "High table and stools for stand-up service",
+        "caption": "High stools for stand-up service: seat height follows the counter, not the dining tables."
+      },
+      {
+        "after": 6,
+        "src": "/images/library/buffet-fig5.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "2.4 m buffet counter module checked in the workshop before dispatch",
+        "caption": "Every module is checked for worktop height and cable cut-outs: a 10 mm error on sockets is hard to recover on site."
+      },
+      {
+        "after": 6,
+        "src": "/images/library/buffet-fig6.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Buffet worktop detail with smooth joint and radiused corner",
+        "caption": "The pan-to-top joint lifts out for cleaning: this finish decides reset time between two services."
+      }
+    ],
+    "checklist": [
+      "Worktop at 900 mm, accessible section at 850 mm",
+      "1,200 / 1,500 / 1,800 mm circulation widths",
+      "150 covers: three stations plus one beverage station",
+      "Hot holding at 63 °C minimum, cold at 4 °C maximum",
+      "3-6 kW per station, 16 A circuits with 30 mA protection",
+      "1.2-1.4 m² per seat, 900 mm between tables"
+    ],
+    "projectLinks": [
+      "hos-018"
+    ],
+    "caseNote": "As a space reference, a hotel project in Zanzibar (Tanzania) documents dining and service areas. These images serve to discuss compositions and proportions; they do not describe a delivery in any specific country and involve no brand.",
+    "faqs": [
+      {
+        "q": "Can a breakfast buffet be installed on carpet?",
+        "a": "No, not on the service zone. Allow a hard floor strip of at least 1.5 m in front of the counter, for spills, crumbs and trolley traffic. Carpet can stay on the seating side if the circulation path is properly finished."
+      },
+      {
+        "q": "Does a hot buffet need an extraction hood?",
+        "a": "Only above live cooking. A bain-marie and a heated display give off steam, but general room extract copes with that load without extra ducting. An omelette station does need a dedicated hood above it and a supply of fresh air."
+      },
+      {
+        "q": "What height should an accessible buffet section be?",
+        "a": "850 mm to the worktop, with 700 mm of clear height underneath and 600 mm of depth, over at least 900 mm of width. Put it at the end of the line, never in the middle, where a parked wheelchair would block other guests."
+      },
+      {
+        "q": "How many sockets per station?",
+        "a": "Two to three dedicated circuits per equipped station, on 16 A with 30 mA protection, using IP44 sockets 300 mm above the floor behind a removable panel. Keep hot holding and beverage circuits separate: a coffee machine will not tolerate a bain-marie's load."
+      },
+      {
+        "q": "Can existing furniture be reused for a new buffet?",
+        "a": "Rarely without checks: worktop height, flatness over 3 m, clear height underneath and ventilation for refrigeration packs. An 850 mm unit suits an accessible section, not a hot line, where deep pans and a bain-marie need a 900 mm worktop."
+      },
+      {
+        "q": "How do you avoid a queue at the coffee machine?",
+        "a": "Duplicate the coffee point at both ends and keep 1,500 mm clear in front of each machine. It is the only position guests return to, often twice, so it generates most of the crossings in the room during the breakfast peak, more than the hot line."
+      },
+      {
+        "q": "What lead time for a custom buffet counter?",
+        "a": "Typically 45-60 days of production after the drawing and finish sample are approved, plus shipping and installation; this range is indicative and is confirmed in the proposal. Above 2.4 m, a route survey is needed before fabrication and site assembly adds a full day to the installation programme on site."
+      }
+    ],
+    "links": [
+      "professionals/hotels",
+      "resources/hotel-furniture-schedule",
+      "resources/compare-quotations",
+      "services/samples"
+    ],
+    "products": [
+      "buffet-rangement",
+      "table-restaurant"
+    ],
+    "closing": [
+      "Let's talk about your buffet project",
+      "You have a floor plan and connection constraints? Send us the dimensioned drawing and the list of hot-holding equipment: our engineering office checks heights, aisle widths and station distribution, then returns a technical review for your breakfast zone, handled like our hotel references."
+    ]
+  }
+}
