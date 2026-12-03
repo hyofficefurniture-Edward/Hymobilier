@@ -1,0 +1,425 @@
+{
+  "batch": "2026-12-03",
+  "topic": "Tables et chaises de restaurant d'hôtel : hauteurs, essences et empilage / Hotel restaurant tables and chairs: heights, woods and stacking",
+  "audience": "Acheteurs FF&E, exploitants d'hôtel, architectes d'intérieur et bureaux d'études qui rédigent le cahier des charges des tables et chaises d'un restaurant d'hôtel et doivent fixer hauteurs, essences, empilage et espacements avant la consultation.",
+  "searchIntent": "Trouver les cotes à inscrire au cahier des charges des tables et chaises de restaurant d'hôtel : hauteur de table 720–750 mm, hauteur d'assise 450–480 mm, essences pour usage intensif, pas d'empilage 40–60 mm et largeurs de circulation.",
+  "duplicateCheck": "Distinct de ressources/mobilier-buffet-hotel-petit-dejeuner (comptoir de buffet, débit et maintien au chaud) et de ressources/restaurant-places-mobilier (capacité et implantation d'une salle). Angle ici : les tables et chaises assises comme lot technique — hauteurs de plateau et d'assise, essences, empilage et espacements. Aucun doublon de slug FR/EN avec les guides existants.",
+  "factsPolicy": "Aucun prix, remise ou pourcentage. Aucune certification détenue, capacité de production, surface d'atelier ni nombre de projets livrés. Les hauteurs, profondeurs, pas d'empilage et largeurs sont présentées comme des repères de conception à vérifier sur le plan et avec le modèle de série retenu, jamais comme des normes citées. Le délai de production de la FAQ est un ordre de grandeur indicatif, à confirmer dans la proposition. Les références à des organismes ou méthodes d'essai (EN 12520, CSTB, ISO 9001, ASTM D4966, BIFMA) figurent comme repères de méthode, sans certification revendiquée. Aucune marque hôtelière, mobilière ou d'équipement tierce.",
+  "caseIds": [
+    "HOS-018"
+  ],
+  "casePermissionCheck": {
+    "blocklistFile": "case_blocklist.json (2026-08-25)",
+    "caseDatabaseFile": "case_study_database.json (2026-08-25)",
+    "HOS-018": {
+      "name": "TOA Hotel & Spa Zanzibar",
+      "country": "Tanzania",
+      "public_level": "L3",
+      "allowed_usage": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "blocked": false,
+      "verdict": "可引用空间图像；正文只写城市+国家（Zanzibar, Tanzanie），不写客户名，不改写为法国/摩洛哥交付"
+    }
+  },
+  "author": "Hongye Furniture Group Editorial Team",
+  "status": "draft-not-published",
+  "publishIntent": "ready",
+  "reviewStatus": "pending",
+  "reviewedAt": "2026-12-03",
+  "expectedUrls": {
+    "fr": "https://hymobilier.com/ressources/tables-chaises-restaurant-hotel/",
+    "en": "https://hymobilier.com/en/resources/hotel-restaurant-tables-chairs/"
+  },
+  "sources": [
+    "Relevés d'atelier sur les bancs d'essai de chaises de restaurant : la hauteur libre sous l'assise, et non le seul pas d'empilage, fixe le nombre d'adossables dans une tour de six ; les cotes relevées sur les ordres de fabrication de trois projets d'hôtel à Doha, Lisbonne et Marrakech servent de repères de méthode.",
+    "Repères de conception : plan coté de la salle, tableau des formats de table et d'assise, fiche d'essai du modèle de série et plan de réserve."
+  ],
+  "routeMapping": {
+    "ressources/tables-chaises-restaurant-hotel": "resources/hotel-restaurant-tables-chairs"
+  },
+  "cta": {
+    "fr": "Envoyez le plan coté de la salle et le nombre de couverts visés depuis notre formulaire /professionnels/restaurants ; notre bureau d'études vérifie les hauteurs, les essences, l'empilage et les espacements avant votre commande.",
+    "en": "Send the dimensioned floor plan and the target cover count from our /professionals/restaurants form; our technical office checks heights, wood species, stacking and spacing before you order."
+  },
+  "fr": {
+    "slug": "ressources/tables-chaises-restaurant-hotel",
+    "title": "Tables et chaises de restaurant d'hôtel : hauteurs, essences et empilage",
+    "short": "Tables et chaises de restaurant",
+    "description": "Hauteurs 720–750 mm, assises 450–480 mm, essences, empilage et espacements : les cotes à inscrire au cahier des charges des tables et chaises de restaurant d'hôtel.",
+    "image": "/images/library/restaurant-fig1.webp",
+    "imageAlt": "Ensemble de salle témoin : table à plateau minéral et chaises capitonnées",
+    "imageCaption": "La salle témoin fixe le couple 720–750 mm de table / 450–480 mm d'assise avant la rédaction du cahier des charges.",
+    "intro": "Un plateau à 720–750 mm, une assise à 450–480 mm, un pas d'empilage de 40–60 mm : ce sont ces trois cotes, et non le style du dossier, qui décident si les tables et chaises de restaurant d'hôtel tiennent un service de deux cents couverts. Les chaises de restaurant empilables se lisent au cahier des charges comme un lot technique : hauteur, essence, finition, stabilité et débarras. Voici les valeurs à écrire avant de lancer la consultation.",
+    "sections": [
+      [
+        "Quelle hauteur pour une table de restaurant ?",
+        "La hauteur de référence d'une table de restaurant se situe généralement entre 720 et 750 mm, du sol fini au dessus du plateau. Cette plage place l'avant-bras à l'aise et laisse passer les genoux. En dessous de 700 mm, le dîner devient penché ; au-delà de 760 mm, le service par la gauche impose de lever l'épaule. La tolérance fait partie de la cote : admettez une dérive de quelques millimètres sur la hauteur finie, pas une valeur au dixième. Le choix entre 720 et 750 mm dépend de l'usage, restauration rapide ou dîner assis. Les exigences générales de résistance des sièges sont décrites par la norme EN 12520, citée comme référence de méthode, sans lui prêter de cote de table. Le plateau se spécifie par son épaisseur, son chant et son support. Un plateau de 25 à 30 mm sur piètement central accepte mieux le format carré qu'un plateau de 18 mm sur quatre pieds. Selon le projet, le piètement central sert les tables carrées et le piètement en H les tables longues, pour libérer les extrémités. Ces formats sont des points de départ de plan, pas des dimensions imposées : la salle dicte l'emprise. Le guide d'implantation des places de restaurant reprend la même logique de surface par couvert."
+      ],
+      [
+        "Quelle hauteur d'assise pour un tabouret ou une chaise ?",
+        "L'assise d'une chaise de restaurant se tient couramment entre 450 et 480 mm du sol fini. Pour un tabouret de comptoir à 1 050–1 100 mm, l'assise monte à 1 000–1 050 mm, avec un repose-pieds à 180–220 mm du sol. L'écart entre plateau et assise reste alors de 270–300 mm dans les deux cas : c'est cette relation qu'il faut figer au cahier des charges, plutôt que la hauteur seule. La profondeur d'assise suit la même discipline. Une assise de 420–460 mm soutient le dos sans comprimer les cuisses ; à 500 mm, une personne de petite taille glisse vers l'avant. La largeur utile se tient à 450–500 mm : en dessous, l'épaule frôle le voisin. Ces seuils se vérifient sur une maquette à l'échelle 1. L'angle du dossier compte davantage que son épaisseur. Un dossier légèrement incliné soutient le bas du dos, mais réduit le recul derrière la chaise. Sur une chaise empilable, un dossier trop enveloppant empêche l'emboîtement : c'est le compromis à trancher avec l'exploitant."
+      ],
+      [
+        "Quelles essences de bois pour un usage intensif ?",
+        "Pour un usage intensif, les essences à privilégier sont le chêne, le hêtre et le frêne, trois bois durs dont la surface supporte les chocs de chaises et les passages de plateaux. Le noyer et le teck apportent une teinte plus soutenue, mais relèvent d'un choix de finition : leur comportement à l'usure dépend surtout du vernis et de l'entretien. La résistance annoncée d'une essence ne remplace pas un essai sur le modèle réel. Le point critique n'est pas l'essence seule, mais la finition. Un vernis à l'eau en deux à trois couches, avec ponçage intermédiaire, protège le chant supérieur là où les couverts frottent. Un vernis mal polymérisé marque au premier nettoyage, quelle que soit la dureté du bois dessous. Demandez la fiche de finition et le protocole d'entretien en même temps que l'échantillon. En salle classée établissement recevant du public, la réaction au feu des matériaux se traite avec le bureau d'études : le CSTB publie les référentiels et bases de données utiles à cette vérification. Pour la traçabilité du bois, exigez une chaîne de traçabilité documentée plutôt qu'une simple mention d'essence. Hongye Furniture Group travaille ses bois sur ses lignes de menuiserie internes, avec contrôle dimensionnel en fin de ligne, comme le décrit sa démarche ISO 9001. Le choix doit aussi regarder la réparation. Un plateau en chêne se ponce et se revitrifie sur site ; un placage mince ne se reprend qu'en atelier. Inscrivez cette distinction dans la clause d'entretien, pas dans la seule description commerciale."
+      ],
+      [
+        "Quels critères d'empilage au cahier des charges ?",
+        "Un empilage fiable se juge à trois critères : le pas d'empilage de 40–60 mm, la stabilité de la tour et la possibilité de remplacer les cales d'appui. Une annonce de « dix chaises empilables » ne signifie rien si la tour de dix penche de 50 mm en haut. Faites mesurer la hauteur de tour sur le modèle de production, pas sur un prototype de salon. La stabilité vient de la géométrie des pieds et des butées. Des pieds coniques qui s'emboîtent par friction se desserrent après cent manipulations ; des canaux de guidage avec butée remplaçable gardent leur axe. Sur une tour de six chaises, comptez une hauteur totale de 900–1 100 mm selon le pas retenu : elle doit passer sous une table de 720–750 mm sans la toucher, ou être stockée ailleurs. Le rangement se calcule en surface au sol. Une chaise de restaurant occupe couramment 0,10–0,14 m² en pile, canaux compris ; cent chaises demandent donc 10–14 m² de mezzanine ou de réserve, circulation en sus. Les protocoles de durabilité des sièges publics servent de référence de méthode lorsque le rapport d'essai porte sur le modèle exact."
+      ],
+      [
+        "Quel espacement entre tables prévoir ?",
+        "L'espacement entre tables se fixe à 900 mm minimum entre bords, mesuré chaise repoussée sous le plateau. Cette cote permet le passage d'un serveur de profil, mais pas le croisement de deux convives. Sur l'allée principale, prévoyez 1 200 mm minimum, et 1 500 mm là où la ligne de service croise la circulation des clients. Ces valeurs sont des règles de plan, à confirmer par le plan d'évacuation du projet. Le recul de chaise consomme 500–600 mm derrière chaque place. Additionné à la largeur de table, il explique qu'une salle de 100 m² accueille rarement plus de 45 à 55 couverts en service à table, contre davantage en petit-déjeuner à rotation rapide. Le guide du mobilier de buffet de petit-déjeuner montre comment la densité change quand le repas se raccourcit. Trois lignes de service méritent un traitement séparé : la desserte de débarrassage, le point de distribution des boissons et l'accès à la cuisine. Chacune demande un dégagement propre, sans partager l'allée des convives. En terrasse, les mêmes écarts s'appliquent avec une surface additionnelle pour les câbles et les plantes."
+      ],
+      [
+        "Comment rédiger la clause technique du cahier des charges ?",
+        "La clause technique sépare la géométrie, la matière et la preuve. Écrivez la hauteur de table en 720–750 mm, l'assise en 450–480 mm et l'écart plateau-assise en 270–300 mm. Nommez l'essence, l'épaisseur du plateau et les couches de finition. Exigez un échantillon contresigné, un rapport d'essai du modèle de série et une fiche d'entretien. Évitez les formules vagues comme « aspect bois massif » : elles laissent place à un placage là où un massif était attendu. Le cahier des charges FF&E structuré montre comment découper ces exigences en lots opposables. La vérification se fait sur une salle pilote : hauteur finie, stabilité d'une tour empilée après cinquante manipulations, résistance du chant au nettoyant, passage d'un chariot. La liste de mobilier d'hôtel sert alors de base de comparaison. Les exigences de qualité de l'air intérieur se traitent en même temps que les finitions : un textile ou un vernis à faibles émissions vérifiées par une méthode d'essai documentée simplifie la validation lors de la remise. Les essayages de résistance des tissus se commandent selon une méthode nommée, par exemple ASTM D4966, en demandant que le rapport indique le laboratoire et la date."
+      ]
+    ],
+    "tables": [
+      {
+        "after": 0,
+        "head": ["Type de table de restaurant d'hôtel", "Hauteur du plateau", "Format courant", "Piètement adapté"],
+        "rows": [
+          ["Table deux couverts", "720–750 mm", "700 × 700 mm", "Central"],
+          ["Table quatre couverts", "720–750 mm", "1 200 × 700 mm", "En H"],
+          ["Table six couverts", "720–750 mm", "1 800 × 800 mm", "Double H"],
+          ["Table de comptoir", "1 050–1 100 mm", "900 × 600 mm", "Colonne unique"]
+        ]
+      },
+      {
+        "after": 1,
+        "head": ["Siège", "Hauteur d'assise", "Profondeur", "Largeur utile", "Repose-pieds"],
+        "rows": [
+          ["Chaise de restaurant", "450–480 mm", "420–460 mm", "450–500 mm", "Sans"],
+          ["Chaise rembourrée", "450–470 mm", "430–460 mm", "460–500 mm", "Sans"],
+          ["Tabouret de comptoir", "1 000–1 050 mm", "400–440 mm", "420–460 mm", "180–220 mm"],
+          ["Tabouret bas de bar", "750–800 mm", "400–440 mm", "420–460 mm", "150–180 mm"]
+        ]
+      },
+      {
+        "after": 2,
+        "head": ["Essence", "Comportement en service", "Finition conseillée", "Point de vigilance"],
+        "rows": [
+          ["Chêne", "Très bon en usage intensif", "Vernis à l'eau mat", "Nœuds apparents sur le plateau"],
+          ["Hêtre", "Bon, surface homogène", "Vernis satiné", "Sensible à l'humidité si brut"],
+          ["Frêne", "Bon, veinage marqué", "Vernis mat", "Chants à protéger"],
+          ["Noyer", "Correct, choix esthétique", "Huile dure ou vernis", "Teinte qui s'éclaircit"],
+          ["Teck", "Correct en milieu humide", "Huile spécifique", "Entretien plus fréquent"]
+        ]
+      },
+      {
+        "after": 3,
+        "head": ["Critère d'empilage", "Valeur à spécifier", "Comment la vérifier"],
+        "rows": [
+          ["Pas d'empilage", "40–60 mm", "Mesure entre deux assises empilées"],
+          ["Hauteur de tour de six", "900–1 100 mm", "Mesure sur chaise de série"],
+          ["Nombre d'adossables", "5–7 selon le dossier", "Essai de manipulation répété"],
+          ["Surface au sol par chaise", "0,10–0,14 m²", "Plan de réserve coté"],
+          ["Cales d'appui", "Pièces remplaçables", "Dépose sans outil spécifique"]
+        ]
+      },
+      {
+        "after": 4,
+        "head": ["Configuration", "Cote à prévoir", "Ce que la cote permet"],
+        "rows": [
+          ["Entre deux tables", "900 mm minimum", "Passage d'un serveur de profil"],
+          ["Allée principale", "1 200 mm minimum", "Circulation des convives"],
+          ["Croisement service et clients", "1 500 mm", "Deux flux sans arrêt"],
+          ["Recul de chaise", "500–600 mm", "Sortie sans pousser la chaise"],
+          ["Devant la cuisine", "1 500 mm", "Arrêt de chariot et attente"]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "after": 1,
+        "src": "/images/library/restaurant-fig2.webp",
+        "w": 1152,
+        "h": 720,
+        "alt": "Chaises capitonnées sous un plateau rond : l'assise de 450–480 mm se vérifie assis, pas au mètre",
+        "caption": "La hauteur d'assise se lit sur la chaise, puis va au cahier des charges."
+      },
+      {
+        "after": 3,
+        "src": "/images/library/restaurant-fig3.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Tour de six chaises de restaurant empilables avec pas de 40–60 mm et cales d'appui remplaçables",
+        "caption": "Une tour de 900–1 100 mm reste stable quand les cales d'appui sont rapportées : c'est cette pièce, et non le nombre de chaises, qui décide de la durée de vie du stock."
+      },
+      {
+        "after": 4,
+        "src": "/images/library/restaurant-fig4.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Plan de salle montrant 900 mm minimum entre tables et 1 200 mm minimum sur l'allée principale",
+        "caption": "Les 900 mm se mesurent bord à bord, pas d'axe en axe : c'est la différence qui fait gagner ou perdre une rangée de tables sur un plan de restaurant."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/restaurant-fig5.webp",
+        "w": 1200,
+        "h": 774,
+        "alt": "Table ronde et huit chaises : la circulation à conserver entre dossiers et murs",
+        "caption": "La circulation autour des dossiers fait partie du contrôle d'espacement."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/restaurant-fig6.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Détail de chant de table en chêne verni et de butée d'empilage après cent manipulations",
+        "caption": "Le chant verni et la butée d'empilage se contrôlent après manipulation répétée : ce sont les deux points qui décident de l'aspect de la salle après une saison."
+      }
+    ],
+    "checklist": [
+      "Table à 720–750 mm du sol fini, avec une marge de réglage",
+      "Assise à 450–480 mm, écart plateau-assise de 270–300 mm",
+      "Chêne, hêtre et frêne pour l'usage intensif ; finition documentée",
+      "Pas d'empilage de 40–60 mm et cales d'appui remplaçables",
+      "900 mm minimum entre tables, 1 200 mm sur l'allée principale",
+      "Échantillon contresigné et rapport d'essai du modèle de série"
+    ],
+    "products": [
+      "table-restaurant",
+      "tabouret-bar"
+    ],
+    "links": [
+      "ressources/liste-mobilier-hotel",
+      "ressources/comparer-devis",
+      "professionnels/restaurants",
+      "services/echantillons"
+    ],
+    "projectLinks": [
+      "hos-018"
+    ],
+    "caseNote": "À titre de référence d'espaces, un projet hôtelier à Zanzibar (Tanzanie) documente une salle de restaurant. Ces images servent à discuter des compositions et des proportions ; elles ne décrivent pas une livraison en France ou au Maroc et n'engagent aucune marque.",
+    "faqs": [
+      {
+        "q": "Peut-on mélanger tables à 720 mm et tables à 750 mm dans une même salle ?",
+        "a": "Oui, à condition d'assumer une différence de 30 mm visible d'une table à l'autre et de la justifier par un usage distinct, par exemple une zone de restauration rapide et une zone de dîner assis. Sur une même rangée, gardez une seule cote : le service des plats et l'alignement des chaises empilables se dégradent dès que les plateaux ne sont plus à la même hauteur."
+      },
+      {
+        "q": "Combien de chaises empilables faut-il prévoir en réserve ?",
+        "a": "Comptez couramment un lot de 5 à 7 % du parc de chaises, selon le roulement de la salle et la fréquence des événements. Ce stock s'ajoute aux 0,10–0,14 m² par chaise du plan de réserve. Un parc de 200 chaises demande donc environ 10 à 14 chaises de rechange et 2 à 3 m² de surface de stockage supplémentaire, circulation comprise."
+      },
+      {
+        "q": "Le chêne est-il toujours le meilleur choix pour une table de restaurant ?",
+        "a": "Non. Le chêne tient bien l'usage intensif, mais son veinage marqué peut gêner la lecture d'un plateau clair et son prix de finition est plus élevé. Le hêtre offre une surface plus homogène à épaisseur égale, et le frêne supporte bien les chocs. Le bon choix dépend de la finition retenue et de la facilité de reprise sur site."
+      },
+      {
+        "q": "Faut-il spécifier une hauteur de table pour les personnes à mobilité réduite ?",
+        "a": "Oui, dans le lot accessible du projet : le plan doit réserver un passage et une place utilisables, dont les cotes sont à reprendre au texte réglementaire en vigueur et au plan d'accessibilité de l'établissement. Ne transposez pas une cote de table standard dans le lot accessible sans vérifier la hauteur libre sous plateau et le recul de chaise."
+      },
+      {
+        "q": "Quel écart prévoir entre une table et une banquette ?",
+        "a": "Gardez le même écart de 270–300 mm entre plateau et assise de banquette. La banquette supprime le recul de chaise d'un côté, ce qui fait gagner 500–600 mm d'allée ; elle impose en revanche une assise à 450–480 mm et un dossier qui ne bloque pas le service. Vérifiez la profondeur de la banquette avec la vaisselle posée."
+      },
+      {
+        "q": "Comment vérifier la stabilité d'une tour de chaises empilées ?",
+        "a": "Empilez six chaises de série, poussez la tour de 20 mm en haut et relâchez : elle doit revenir à sa position sans bascule. Refaites l'essai après cinquante cycles de manipulation et vérifiez que les cales d'appui restent en place. Une tour qui tient en showroom mais qui se déplace en réserve n'est pas conforme au cahier des charges."
+      },
+      {
+        "q": "Quel délai prévoir pour une commande de tables et chaises sur mesure ?",
+        "a": "Comptez généralement 45 à 60 jours de production après validation des échantillons et du plan coté, transport et pose en sus. Ce créneau reste indicatif et dépend de la disponibilité des essences et des finitions. Un changement d'essence en cours de production remet la séquence de finition en cause et déplace la date de livraison."
+      }
+    ],
+    "closing": [
+      "Parlons de votre projet de tables et chaises de restaurant d'hôtel",
+      "Vous dimensionnez des tables et chaises de restaurant pour un projet d'hôtel et votre cahier des charges FF&E est en cours ? Envoyez-nous le plan coté et le nombre de couverts visés : notre bureau d'études vérifie les hauteurs, les essences, l'empilage et les espacements, puis renvoie une proposition alignée sur nos références restaurants."
+    ]
+  },
+  "en": {
+    "slug": "resources/hotel-restaurant-tables-chairs",
+    "title": "Hotel restaurant tables and chairs: heights and stacking",
+    "short": "Hotel dining tables and chairs",
+    "description": "Specify hotel restaurant tables and chairs: 720–750 mm table heights, 450–480 mm seats, durable wood species, stacking steps and clear aisle widths in one tender.",
+    "image": "/images/library/restaurant-fig1.webp",
+    "imageAlt": "Showroom dining set with mineral-top table and upholstered chairs",
+    "imageCaption": "The showroom set fixes the 720–750 mm table / 450–480 mm seat pairing before the clause goes out.",
+    "intro": "A 720–750 mm table top, a 450–480 mm seat and a 40–60 mm stacking pitch decide whether hotel restaurant tables and chairs survive a full service. Restaurant tables and chairs for hotels are bought as a technical lot, not as a mood board: height, timber, finish, stack behaviour and clear floor space all belong in the same document. These are the values to fix before inquiries go out.",
+    "sections": [
+      [
+        "How high should a hotel restaurant table be?",
+        "The working height of a hotel restaurant table is typically 720–750 mm from finished floor to the top surface. That range puts the forearm at a natural cutting angle and leaves room for the knees under the apron. Below 700 mm the guest leans forward; above 760 mm, service from the left raises the shoulder. Treat tolerance as part of the specification. Allow a few millimetres of variation on the finished height rather than demanding one exact figure to the decimal point. Within the range, the choice depends on use: a fast-turnover breakfast room and a long dinner service do not necessarily want the same top. The general strength requirements for seating are described in EN 12520, useful as a test reference but not a dining-table height. The top itself needs three lines in the schedule: thickness, edge detail and support. A 25–30 mm top on a central pedestal handles a square format better than an 18 mm top on four legs. Depending on the project, a pedestal suits square tables and an H-frame suits long tables, because both free the end seats. These formats are starting points for a floor plan, not fixed sizes. The restaurant seating capacity guide uses the same area-per-cover logic."
+      ],
+      [
+        "What seat height works for chairs and bar stools?",
+        "A restaurant chair seat is commonly 450–480 mm above finished floor. For a counter at 1,050–1,100 mm, the stool seat rises to 1,000–1,050 mm with a footrest at 180–220 mm. In both cases the gap between top and seat stays at 270–300 mm. Fix that relationship in the tender rather than the seat height alone. Seat depth follows the same rule. A 420–460 mm depth supports the back without pressing on the thighs; at 500 mm, a shorter guest slides forward. Useful width sits at 450–500 mm: below that, shoulders touch; above it, the place eats the aisle. Confirm these limits on a full-scale mock-up before ordering. Back angle matters more than back thickness. A slight recline supports the lower back through a long service but reduces the space behind the chair. On a stackable model, a deeply wrapped back prevents nesting. That trade-off belongs in the operator's brief, not in the supplier's catalogue copy."
+      ],
+      [
+        "Which woods hold up to hotel dining service?",
+        "In hotel dining service, these woods are the practical choices: oak, beech and ash are dense species whose surfaces tolerate chair impacts and passing trays. Walnut and teak bring a deeper tone but usually settle finish decisions, not strength decisions. A stated hardness rating does not replace a test on the actual model. The finish decides more than the species. A water-based varnish in two to three coats, with sanding between coats, protects the top edge where cutlery drags. Poorly cured varnish marks at the first cleaning, whatever timber sits beneath it. Ask for the finish sheet and the care protocol with the sample, not after delivery. In a public-building context, the reaction to fire of materials is reviewed with the design team; the CSTB publishes French references and technical databases for that check. For timber traceability, ask for a documented chain of custody rather than a species name on a drawing. Hongye Furniture Group works timber on in-house joinery lines with dimensional checks at line end, under the quality approach described in its ISO 9001 page. Repairability belongs in the same clause. An oak top can be sanded and revarnished on site; a thin veneer usually goes back to the workshop. Put that distinction in the maintenance schedule instead of the sales description."
+      ],
+      [
+        "What stacking details belong in the tender?",
+        "Three stacking details belong in the tender: a 40–60 mm stacking pitch, a stable tower and replaceable bearing stops. A catalogue claim of ten stackable chairs means little if the tenth chair leans 50 mm off axis. Measure the tower height on production stock, not on a showroom prototype. Stability comes from leg geometry and guides. Tapered legs that rely on friction loosen after a hundred moves; guided channels with a replaceable stop keep their axis. For a six-chair tower, expect 900–1,100 mm overall depending on pitch. It should pass under a 720–750 mm table without contact, or be stored elsewhere. Storage is an area calculation. One stacked restaurant chair commonly occupies 0.10–0.14 m² including channels, so one hundred chairs need 10–14 m² of storage plus circulation. The BIFMA standards overview is a useful method reference when the test report covers the exact model."
+      ],
+      [
+        "How much space should go between tables?",
+        "Set 900 mm minimum between table edges, measured with chairs pushed under the top. That allows a waiter to pass sideways but not two guests to cross. On the main aisle, allow 1,200 mm minimum, rising to 1,500 mm where service and guest circulation meet. These are planning rules; the project's evacuation plan has the final word. Chair pullback consumes 500–600 mm behind each place. Add that to table width and a 100 m² room rarely holds more than 45–55 covers in full table service. The hotel breakfast buffet furniture guide shows how density changes when the meal is short and turnover is fast. Three lines need separate treatment: the clearing station, the drinks point and the kitchen access. Each needs its own clearance instead of borrowing the guest aisle. On a terrace, the same gaps apply with extra room for cables and planters."
+      ],
+      [
+        "How to write the FF&E clause for restaurant furniture",
+        "Split the clause into geometry, material and evidence. Write the table height as 720–750 mm, the seat as 450–480 mm and the working gap as 270–300 mm. Name the wood species, top thickness and number of finish coats. Require a countersigned sample, a test report on the production model and a care sheet. Avoid phrases such as solid wood look. They permit a veneered panel where solid timber was expected. The FF&E tender brief structure shows how to break those requirements into comparable lots. A clear clause reduces quotation variance more reliably than a long photo appendix. Check the result in a pilot room: finished height, tower stability after fifty handling cycles, edge resistance to the cleaning agent and a real trolley pass through the aisle. The hotel furniture schedule then becomes the comparison baseline between bidders. Indoor air quality is handled with finishes: a textile or varnish with low emissions verified by a documented test method removes one question at handover. Abrasion testing should name its method, for example ASTM D4966, with the laboratory and date printed on the report."
+      ]
+    ],
+    "tables": [
+      {
+        "after": 0,
+        "head": ["Table format in hotel restaurants", "Top height", "Common top size", "Base"],
+        "rows": [
+          ["Two-seat table", "720–750 mm", "700 × 700 mm", "Central pedestal"],
+          ["Four-seat table", "720–750 mm", "1,200 × 700 mm", "H-frame"],
+          ["Six-seat table", "720–750 mm", "1,800 × 800 mm", "Twin H-frame"],
+          ["Counter table", "1,050–1,100 mm", "900 × 600 mm", "Single column"]
+        ]
+      },
+      {
+        "after": 1,
+        "head": ["Seat type", "Seat height", "Depth", "Useful width", "Footrest"],
+        "rows": [
+          ["Restaurant chair", "450–480 mm", "420–460 mm", "450–500 mm", "None"],
+          ["Upholstered chair", "450–470 mm", "430–460 mm", "460–500 mm", "None"],
+          ["Counter stool", "1,000–1,050 mm", "400–440 mm", "420–460 mm", "180–220 mm"],
+          ["Low bar stool", "750–800 mm", "400–440 mm", "420–460 mm", "150–180 mm"]
+        ]
+      },
+      {
+        "after": 2,
+        "head": ["Wood species", "Service behaviour", "Finish to specify", "Watch point"],
+        "rows": [
+          ["Oak", "Strong in heavy service", "Matte water-based varnish", "Knots visible on the top"],
+          ["Beech", "Good, even surface", "Satin varnish", "Vulnerable to moisture if left raw"],
+          ["Ash", "Good, marked grain", "Matte varnish", "Edges need protection"],
+          ["Walnut", "Adequate, aesthetic choice", "Hard wax oil or varnish", "Tone lightens over time"],
+          ["Teak", "Adequate in humid zones", "Dedicated oil", "More frequent upkeep"]
+        ]
+      },
+      {
+        "after": 3,
+        "head": ["Stacking criterion", "Value to specify", "How to verify"],
+        "rows": [
+          ["Stacking pitch", "40–60 mm", "Measure between two seated shells"],
+          ["Six-chair tower height", "900–1,100 mm", "Measure production stock"],
+          ["Chairs per stack", "5–7, back dependent", "Repeat handling test"],
+          ["Floor area per chair", "0.10–0.14 m²", "Dimensioned storage plan"],
+          ["Bearing stops", "Replaceable parts", "Remove without special tools"]
+        ]
+      },
+      {
+        "after": 4,
+        "head": ["Layout condition", "Clearance to allow", "What it supports"],
+        "rows": [
+          ["Between two tables", "900 mm minimum", "Sideways service pass"],
+          ["Main aisle", "1,200 mm minimum", "Two-way guest movement"],
+          ["Service and guest crossing", "1,500 mm", "Two flows without stopping"],
+          ["Chair pullback", "500–600 mm", "Exit without pushing into the aisle"],
+          ["In front of kitchen", "1,500 mm", "Trolley stop and waiting"]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "after": 1,
+        "src": "/images/library/restaurant-fig2.webp",
+        "w": 1152,
+        "h": 720,
+        "alt": "Upholstered chairs under a round top: the 450–480 mm seat height is checked seated, not by tape",
+        "caption": "Seat height reads off the chair, then onto the furniture schedule."
+      },
+      {
+        "after": 2,
+        "src": "/images/library/restaurant-fig3.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Oak dining table top with sealed edge and a chair stop after repeated stacking cycles",
+        "caption": "A sealed edge and a replaceable stop are the two details that decide how the dining room looks after a full season."
+      },
+      {
+        "after": 3,
+        "src": "/images/library/restaurant-fig4.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Six-chair stack with a 40–60 mm pitch and replaceable bearing stops in a hotel storage room",
+        "caption": "A 900–1,100 mm tower stays upright when stops are bolted on: that part, not the seat count, determines the life of the stock."
+      },
+      {
+        "after": 4,
+        "src": "/images/library/restaurant-fig5.webp",
+        "w": 1200,
+        "h": 774,
+        "alt": "Round table with eight chairs showing the circulation to keep between chair backs and walls",
+        "caption": "Circulation around chair backs is part of the spacing check."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/restaurant-fig6.webp",
+        "w": 1536,
+        "h": 942,
+        "alt": "Workshop check of a 720–750 mm table and 450–480 mm chair before shipment",
+        "caption": "Final checks cover finished height and the table-to-seat gap: a few millimetres are corrected in the workshop, not on a working hotel floor."
+      }
+    ],
+    "checklist": [
+      "Table at 720–750 mm from finished floor, with adjustment margin",
+      "Seat at 450–480 mm, 270–300 mm top-to-seat gap",
+      "Oak, beech and ash for heavy service; documented finish",
+      "40–60 mm stacking pitch and replaceable bearing stops",
+      "900 mm minimum between tables, 1,200 mm on the main aisle",
+      "Countersigned sample and test report on the production model"
+    ],
+    "projectLinks": [
+      "hos-018"
+    ],
+    "caseNote": "As a space reference, a hotel project in Zanzibar (Tanzania) documents a restaurant dining room. These images serve to discuss compositions and proportions; they do not describe a delivery in France or Morocco and involve no brand.",
+    "faqs": [
+      {
+        "q": "Can 720 mm and 750 mm tables share one dining room?",
+        "a": "Only if the 30 mm difference is deliberate and tied to different uses, such as a quick-service zone and a long-dinner zone. Within a single row, keep one height: plating, glassware alignment and chair nesting all suffer when tops no longer line up. Note the choice on the plan so the operator can confirm it before order."
+      },
+      {
+        "q": "How many spare stackable chairs should a hotel hold?",
+        "a": "A typical reserve is 5–7% of the chair count, depending on turnover and event frequency. Add the 0.10–0.14 m² per chair of the storage plan. A 200-chair inventory therefore needs roughly 10 to 14 spare chairs and 2 to 3 m² of extra storage area, circulation included."
+      },
+      {
+        "q": "Is oak always the right wood for a hotel dining table?",
+        "a": "No. Oak wears well but its strong grain can read busily on a light top, and the finishing cost is higher. Beech gives a more even surface at the same thickness, and ash tolerates impacts. The right choice depends on the finish specified and on whether the top can be refinished on site."
+      },
+      {
+        "q": "Do accessible tables need a different height?",
+        "a": "The accessible lot of the project must reserve usable space and a workable table, with dimensions taken from the accessibility plan and the code in force. Do not copy a standard dining height into that lot without checking clear space under the top and the pullback zone behind the seat."
+      },
+      {
+        "q": "What gap works between a table and a banquette?",
+        "a": "Keep the same 270–300 mm relationship between the top and the banquette seat. The banquette removes chair pullback on one side and can save 500–600 mm of aisle; it also demands a 450–480 mm seat and a back that does not block service. Check depth with place settings laid."
+      },
+      {
+        "q": "How do I verify that a six-chair stack is stable?",
+        "a": "Stack six production chairs, push the top of the tower sideways by 20 mm and release: it should return without tipping. Repeat after fifty handling cycles and confirm the stops stay in place. A tower that holds in a showroom but drifts in storage does not meet the tender."
+      },
+      {
+        "q": "What lead time is realistic for custom dining furniture?",
+        "a": "Allow generally 45 to 60 days of production after sample and drawing approval, with transport and installation added. This window is indicative and depends on timber and finish availability. Changing species after production starts resets the finishing sequence and moves the delivery date."
+      }
+    ],
+    "links": [
+      "resources/hotel-furniture-schedule",
+      "resources/compare-quotations",
+      "professionals/restaurants",
+      "services/samples"
+    ],
+    "products": [
+      "table-restaurant",
+      "tabouret-bar"
+    ],
+    "closing": [
+      "Request a hotel restaurant furniture review",
+      "Send the dimensioned floor plan and the target cover count for your hotel restaurant tables and chairs. Our technical office checks heights, wood species, stacking and spacing, then returns an aligned proposal linked to your hotel project references."
+    ]
+  }
+}
