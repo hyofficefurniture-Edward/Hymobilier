@@ -3891,6 +3891,158 @@
         "url": "https://hymobilier.com/projets/off-015/",
         "relationship": "group project context only; not model supply evidence"
       }
+    },
+    {
+      "id": "collections/hyfk-a2262",
+      "source": "https://hymobilier.com/collections/hyfk-a2262/",
+      "title": "Fauteuil de direction Hongye HYFK-A2262",
+      "summary": "Un modèle à dossier haut pour préparer un bureau de direction. Comparez le passage des accoudoirs sous le plateau avant de choisir.",
+      "model": "HYFK-A2262",
+      "entityType": "manufacturer-model",
+      "manufacturerSource": "https://www.hyofficefurniture.com/Luxury-Office-Executive-Chair-with-Arms-pd42858879.html",
+      "image": "/images/manufacturer-models/hyfk-a2262.jpg",
+      "sections": [
+        [
+          "Identité et source",
+          "Le catalogue du fabricant Hongye identifie ce produit par le modèle HYFK-A2262."
+        ],
+        [
+          "Bureau de direction",
+          "Prévoyez le recul derrière le bureau et le passage des accoudoirs. Validez l’encombrement sur un plan et la position assise avec un échantillon."
+        ],
+        [
+          "Configuration et documents",
+          "Les dimensions, matériaux, mécanismes et pièces incluses doivent être confirmés pour la version proposée. Demandez fiche technique, échantillon, emballage et responsabilités de montage avant commande."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Comment vérifier la référence ?",
+          "a": "Demandez que le code HYFK-A2262 figure sur le devis, la fiche technique et la confirmation de l’échantillon."
+        },
+        {
+          "q": "La photo confirme-t-elle toutes les options ?",
+          "a": "Non. Elle montre une présentation du fabricant. La finition, le piètement et les réglages sont à confirmer pour la pièce retenue ; prix, stock et délais restent soumis à une proposition."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
+    },
+    {
+      "id": "collections/hyof-arico-a",
+      "source": "https://hymobilier.com/collections/hyof-arico-a/",
+      "title": "Siège de réunion à dossier haut Hongye HYOF-Arico-A",
+      "summary": "La référence Arico-A permet de préparer une sélection pour une salle de réunion. Mesurez le nombre de places et l’espace autour de la table.",
+      "model": "HYOF-Arico-A",
+      "entityType": "manufacturer-model",
+      "manufacturerSource": "https://www.hyofficefurniture.com/high-back-conference-chair-pd43833989.html",
+      "image": "/images/manufacturer-models/hyof-arico-a.jpg",
+      "sections": [
+        [
+          "Identité et source",
+          "Le catalogue du fabricant Hongye identifie ce produit par le modèle HYOF-Arico-A."
+        ],
+        [
+          "Implantation autour de la table",
+          "Relevez la hauteur libre sous la table, l’entraxe entre places et le passage derrière les sièges. Faites confirmer les dimensions du siège retenu avant de fixer les quantités."
+        ],
+        [
+          "Configuration et documents",
+          "Les dimensions, matériaux, mécanismes et pièces incluses doivent être confirmés pour la version proposée. Demandez fiche technique, échantillon, emballage et responsabilités de montage avant commande."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Comment vérifier la référence ?",
+          "a": "Demandez que le code HYOF-Arico-A figure sur le devis, la fiche technique et la confirmation de l’échantillon."
+        },
+        {
+          "q": "La photo confirme-t-elle toutes les options ?",
+          "a": "Non. Elle montre une présentation du fabricant. La finition, le piètement et les réglages sont à confirmer pour la pièce retenue ; prix, stock et délais restent soumis à une proposition."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
+    },
+    {
+      "id": "collections/hy-hm7372l",
+      "source": "https://hymobilier.com/collections/hy-hm7372l/",
+      "title": "Siège de bureau pour espace de réunion Hongye HY-HM7372L",
+      "summary": "La référence HY-HM7372L est présentée avec plusieurs configurations de piètement. Sélectionnez une version précise pour votre espace de travail.",
+      "model": "HY-HM7372L",
+      "entityType": "manufacturer-model",
+      "manufacturerSource": "https://www.hyofficefurniture.com/Executive-Chair-Swivel-Leather-Height-Adjustable-for-Office-pd521327938.html",
+      "image": "/images/manufacturer-models/hy-hm7372l.jpg",
+      "sections": [
+        [
+          "Identité et source",
+          "Le catalogue du fabricant Hongye identifie ce produit par le modèle HY-HM7372L."
+        ],
+        [
+          "Choisir le piètement",
+          "La photographie montre un piètement sans roulettes. Elle ne confirme pas toutes les versions annoncées dans le catalogue. Faites identifier le piètement, la rotation et les réglages de la pièce proposée sur le devis."
+        ],
+        [
+          "Configuration et documents",
+          "Les dimensions, matériaux, mécanismes et pièces incluses doivent être confirmés pour la version proposée. Demandez fiche technique, échantillon, emballage et responsabilités de montage avant commande."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Comment vérifier la référence ?",
+          "a": "Demandez que le code HY-HM7372L figure sur le devis, la fiche technique et la confirmation de l’échantillon."
+        },
+        {
+          "q": "La photo confirme-t-elle toutes les options ?",
+          "a": "Non. Elle montre une présentation du fabricant. La finition, le piètement et les réglages sont à confirmer pour la pièce retenue ; prix, stock et délais restent soumis à une proposition."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
+    },
+    {
+      "id": "collections/hy-hma702",
+      "source": "https://hymobilier.com/collections/hy-hma702/",
+      "title": "Fauteuil pour espace d’accueil Hongye HY-HMA702",
+      "summary": "Un modèle pour étudier un espace d’accueil ou une zone de discussion. La photographie jaune est une référence visuelle, pas une confirmation de finition disponible.",
+      "model": "HY-HMA702",
+      "entityType": "manufacturer-model",
+      "manufacturerSource": "https://www.hyofficefurniture.com/Executive-Office-Chair-High-Back-Swivel-Yellow-Leather-Chair-pd541943938.html",
+      "image": "/images/manufacturer-models/hy-hma702.jpg",
+      "sections": [
+        [
+          "Identité et source",
+          "Le catalogue du fabricant Hongye identifie ce produit par le modèle HY-HMA702."
+        ],
+        [
+          "Accueil et circulation",
+          "Comparez l’encombrement du fauteuil avec le passage des visiteurs et les tables d’appoint. Confirmez la teinte sur échantillon et demandez une notice d’entretien pour le revêtement sélectionné."
+        ],
+        [
+          "Configuration et documents",
+          "Les dimensions, matériaux, mécanismes et pièces incluses doivent être confirmés pour la version proposée. Demandez fiche technique, échantillon, emballage et responsabilités de montage avant commande."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Comment vérifier la référence ?",
+          "a": "Demandez que le code HY-HMA702 figure sur le devis, la fiche technique et la confirmation de l’échantillon."
+        },
+        {
+          "q": "La photo confirme-t-elle toutes les options ?",
+          "a": "Non. Elle montre une présentation du fabricant. La finition, le piètement et les réglages sont à confirmer pour la pièce retenue ; prix, stock et délais restent soumis à une proposition."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
     }
   ]
 }
