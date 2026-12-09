@@ -1384,6 +1384,58 @@
       "visibility": "public"
     },
     {
+      "id": "resources/hotel-room-wardrobe-depth-storage",
+      "source": "https://hymobilier.com/en/resources/hotel-room-wardrobe-depth-storage/",
+      "title": "Hotel room wardrobes: choosing depth and storage",
+      "summary": "A depth of 550–600 mm, 900 mm of clear space and a rail at 1,700–1,800 mm above finished floor: these three dimensions, not the look of the door, decide whether a hotel room wardrobe works for the full life of the property. Wardrobes are read in the tender as a technical lot: geometry, internal layout, clearances and finish evidence. Here are the values to write before the room plan is approved.",
+      "sections": [
+        [
+          "What depth should a hotel room wardrobe have?",
+          "A hotel room wardrobe is usually 550 to 600 mm deep, measured overall and excluding handles. At 550 mm, a hanger fits without the sleeve rubbing the door; at 600 mm, an open suitcase fits on the low shelf without sticking out. Below 550 mm clothing is compressed; above 600 mm the wardrobe takes floor area without adding usable space.\n\nUseful depth is not the same as advertised depth. An 8–18 mm back and a 16–20 mm front reduce the internal dimension by 30–40 mm: a wardrobe advertised at 600 mm often offers only 560–570 mm of clear depth. This is the dimension that takes hangers and luggage. Ask for it on the detail drawing.\n\nDepth goes together with storage type. A full hanging cupboard works at 550 mm; a mixed wardrobe with hanging space and shelves benefits from 600 mm, because deep shelves become unreachable at the back."
+        ],
+        [
+          "Hanging rail, shelves or drawers: how should storage be arranged?",
+          "Plan hanging, shelves and drawers together: allow 45–60 mm of useful width per hanger and keep a low shelf 400–500 mm deep for an open suitcase. A 500–600 mm module commonly takes 8 to 11 hangers on one rail; beyond that, widen the module or use a double rail.\n\nThe double rail is the most common compromise in a standard room. Place the lower rail at 1,000–1,100 mm above finished floor for shirts and trousers, and the upper rail at 1,700–1,800 mm for long garments. A single level leaves the bottom of the module empty: that is a market choice, not a manufacturing defect.\n\nShould shelves be adjustable? On a hotel wardrobe, fixed or notched shelves are preferable, with a cutting sheet handed over at delivery. Drawers sit at the bottom of the module, on soft-close runners, with a height of 120–160 mm per box."
+        ],
+        [
+          "How much clearance is needed in front of the wardrobe?",
+          "Clearance in front of a hotel room wardrobe should stay at 900 mm minimum, measured with the door open and a suitcase standing in the passage. This allows the door to open to 90 degrees, a guest to hang clothing without hitting the bed, and a housekeeping trolley to pass. Below that, the door and bed compete for the same square metre.\n\nMeasure clearance in the worst case: door open to 90 degrees, suitcase open on the floor, guest changing clothes. An empty room plan always shows 100 to 200 mm more than reality. With a sliding door, clearance drops to 750–900 mm, but the rail travel has to be reserved.\n\nThe wardrobe’s position relative to the room entrance matters as much as the dimension. A wardrobe behind the door requires the threshold to be crossed before it can be opened; better to place it against a side wall. Accessible layouts follow the project’s approved accessibility plan; usual values are not copied into it. The ADA Accessibility Standards describe the scope of these requirements, with application left to the design team; in the United Kingdom, Approved Document M sets out the equivalent."
+        ],
+        [
+          "How many modules per room, and how wide?",
+          "Count on 500–600 mm per module, with one or two modules in a standard room and two in a suite. A single room can use one mixed module; a shared double room needs two separate modules, each with its own rail, to keep personal items apart.\n\nModule width is limited by the door and the rail. At 500 mm the door stays light and the rail carries the load; at 600 mm a few more hangers fit, but the hinge works harder. Beyond that, two separate modules are better: a hinge replaced on one does not take the other out of service.\n\nHeight is commonly set at 1,800–2,200 mm above finished floor, up to 2,400 mm in a suite. Above 2,200 mm the top shelf is reachable only with a step stool and becomes seasonal storage. The carcass is fixed to the wall, with a technical shim at the base to even out floor irregularities."
+        ],
+        [
+          "Which materials and finishes for intensive hotel use?",
+          "For intensive hotel use, specify an 16–20 mm panel and a finish whose abrasion class is named. High-pressure laminate stands up to hangers rubbing and daily touch-up; wood veneer gives a warmer door but requires a defined cleaning product and a touch-up protocol.\n\nHardware matters as much as the panel. A controlled-opening hinge and a loaded runner are specified by number of cycles, with a report for the production model, not a neighbouring product. The hanging rail is specified by diameter and allowable load; a thin rail bends with a dozen heavy hangers.\n\nReaction to fire is handled with the design team, together with panel, finish and adhesive: a compliant panel is not enough if the veneer or glue is not. The CSTB publishes useful references for this check in France, and tests are ordered by a named method, with laboratory and date on the report. Indoor air quality belongs in the same file: a GREENGUARD-certified finish simplifies handover validation, provided the certificate matches the exact product in the lot. Hongye Furniture Group runs its joinery on in-house lines."
+        ],
+        [
+          "How to write the tender clause?",
+          "The technical clause separates geometry, internal layout and evidence. State overall depth 550–600 mm, useful depth 510–570 mm, clearance 900 mm minimum, upper rail 1,700–1,800 mm above finished floor and module width 500–600 mm. Name the panel, finish, hinge and runner. Require a countersigned sample, a cutting sheet and a test report for the production model.\n\nAvoid vague phrases such as “wood look” or “hotel style”: they leave room for a substitute where a material was expected. Each value should appear only once in the file — text, table and FAQ — to prevent interpretation gaps. A dimensioned room plan accompanies the clause and fixes the 900 mm clearance. The structured FF&E tender brief shows how to split these volumes into enforceable lots.\n\nVerification takes place in a mock-up room: useful depth measured, rail at the right height, door open to 90 degrees, suitcase standing in the passage, stain cleaned on the sample. This step comes before the series order and is repeated after the first wardrobes are delivered. Production lead time is generally 45 to 60 days after approval of samples and the dimensioned plan, with transport and installation added."
+        ]
+      ],
+      "checklist": [
+        "A hotel room wardrobe is commonly 550–600 mm deep overall, excluding handles.",
+        "Clearance in front stays at 900 mm minimum, measured with the door open and a suitcase on the floor.",
+        "A hanging rail sits at 1,700–1,800 mm above finished floor; a double level adds a lower rail at 1,000–1,100 mm.",
+        "Module width is 500–600 mm; beyond that the door becomes heavy and the rail bends under load.",
+        "A hanger uses 45–60 mm of useful width: that dimension, not catalogue width, gives the real number of places.",
+        "In a hotel room, useful internal depth — not overall depth — decides whether an open suitcase and hangers fit together; 20 mm less at the back or front costs a row of storage."
+      ],
+      "questions": [],
+      "scope": "resources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/en/resources/hotel-furniture-schedule/",
+        "https://hymobilier.com/en/resources/compare-quotations/",
+        "https://hymobilier.com/en/collections/hotel-guestroom-set/",
+        "https://hymobilier.com/en/collections/buffet-storage/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/hotel-room",
       "source": "https://hymobilier.com/en/references/hotel-room/",
       "title": "A guestroom composition reference",

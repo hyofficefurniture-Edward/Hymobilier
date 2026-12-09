@@ -8,3 +8,21 @@
 .project-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding-top:0;padding-bottom:20px}.project-controls label{font-size:13px}.project-controls p{grid-column:1/-1}.project-intro{padding-top:0;padding-bottom:25px}.home-projects{background:#eeeae1}.home-project-region{margin-top:35px}.home-project-region>h3{font-family:Georgia,serif;font-size:30px}.project-card[hidden],.project-region[hidden]{display:none}.home-projects .card{background:#faf8f3}@media(max-width:800px){.project-controls{grid-template-columns:1fr}.header nav{gap:18px}}
 
 .project-gallery figure{margin:0;min-width:0}.project-gallery figcaption{padding:16px 20px}.project-gallery img{height:auto;object-fit:contain}
+
+/* --- Article byline + author card (added 2026-12-05) --- */
+.byline{margin:10px 0 20px;font-size:.94rem;line-height:1.7;color:#4c5b50}
+.byline a{color:#8a6d3b;text-decoration:none;border-bottom:1px solid rgba(138,109,59,.35)}
+.byline time{color:#3f4d44}
+.author-card{max-width:860px;margin:48px auto 0;padding:28px 0 0;border-top:1px solid #e2e6e2}
+.author-card__kicker{margin:0 0 6px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#7c8a82}
+.author-card__name{margin:0 0 4px;font-size:1.25rem}
+.author-card__name a{color:inherit;text-decoration:none;border-bottom:1px solid #c2a378}
+.author-card__role{margin:0 0 10px;font-size:.92rem;color:#4c5b50}
+.author-card__bio{margin:0 0 10px;font-size:.96rem;line-height:1.75;color:#33443b}
+.author-card__links{margin:0;font-size:.92rem}
+.author-card__links a{color:#8a6d3b;text-decoration:none}
+.author-card__links span{margin:0 6px;color:#b9c4bd}
+.author-post-list{list-style:none;padding:0;margin:0}
+.author-post-list li{padding:12px 0;border-bottom:1px solid #e6eae7}
+.author-post-list a{color:#263f35;text-decoration:none}
+.author-post-list a:hover{color:#8a6d3b}
