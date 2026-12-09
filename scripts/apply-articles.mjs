@@ -134,6 +134,7 @@ for (const { file, d } of drafts) {
     image: fr.image || undefined, imageAlt: fr.imageAlt, imageCaption: fr.imageCaption,
     intro: fr.intro, sections: fr.sections, checklist: fr.checklist,
     figures: fr.figures && fr.figures.length ? fr.figures : undefined,
+    heroFigure: fr.heroFigure || undefined,
     tables: fr.tables && fr.tables.length ? fr.tables : undefined,
     closing: fr.closing || undefined,
     faqs: fr.faqs && fr.faqs.length ? fr.faqs : undefined,
@@ -160,6 +161,7 @@ for (const { d } of drafts) {
   if (e.imageAlt) extra.imageAlt = e.imageAlt;
   if (e.imageCaption) extra.imageCaption = e.imageCaption;
   if (e.figures && e.figures.length) extra.figures = e.figures;
+  if (e.heroFigure) extra.heroFigure = e.heroFigure;
   if (e.tables && e.tables.length) extra.tables = e.tables;
   if (e.closing) extra.closing = e.closing;
   if (e.caseNote) extra.caseNote = e.caseNote;

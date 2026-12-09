@@ -1,0 +1,712 @@
+{
+  "batch": "2026-12-09",
+  "topic": "Armoires de chambre d’hôtel : profondeur et rangement / Hotel room wardrobes: depth and storage",
+  "audience": "Acheteurs FF&E, exploitants d’hôtel, architectes d’intérieur et bureaux d’études qui rédigent le cahier des charges des armoires de chambre.",
+  "searchIntent": "Trouver les cotes à inscrire au cahier des charges d’une armoire de chambre d’hôtel : profondeur hors tout 550–600 mm, profondeur utile 510–570 mm, dégagement 900 mm, barre haute 1 700–1 800 mm, largeur de module 500–600 mm.",
+  "duplicateCheck": "Distinct de ressources/profondeur-meubles-chambre et de ressources/liste-mobilier-hotel. Angle ici : l’armoire de chambre comme lot technique — géométrie, répartition intérieure, dégagements et preuves de finition.",
+  "factsPolicy": "Aucun prix ni remise. Les cotes sont des repères de conception à vérifier sur chambre témoin et avec le modèle de série. Les organismes cités (ADA, Approved Document M, BIFMA, CSTB, GREENGUARD, ISO) le sont comme repères de méthode, sans certification revendiquée sur un produit donné.",
+  "caseIds": [
+    "HOS-018"
+  ],
+  "casePermissionCheck": {
+    "HOS-018": {
+      "verdict": "Permission gate only; no case card rendered in this article."
+    }
+  },
+  "author": "Claire Lefèvre",
+  "status": "draft-not-published",
+  "publishIntent": "ready",
+  "reviewStatus": "approved",
+  "reviewedAt": "2026-12-09",
+  "expectedUrls": {
+    "fr": "https://hymobilier.com/ressources/armoires-chambre-hotel/",
+    "en": "https://hymobilier.com/en/resources/hotel-room-wardrobe-depth-storage/"
+  },
+  "sources": [
+    "type: \"工厂细节"
+  ],
+  "routeMapping": {
+    "ressources/armoires-chambre-hotel": "resources/hotel-room-wardrobe-depth-storage"
+  },
+  "fr": {
+    "slug": "ressources/armoires-chambre-hotel",
+    "title": "Armoires de chambre d'hôtel : choisir profondeur et rangement",
+    "short": "Armoires de chambre d’hôtel",
+    "description": "Profondeur 550–600 mm, dégagement de 900 mm, arbitrage penderie et étagères : les cotes d'une armoire de chambre d'hôtel à fixer au cahier des charges FF&E.",
+    "image": "/images/library/fr350-armoire-s1.webp",
+    "imageAlt": "Armoire vitrée encastrée dans une suite témoin, penderie et tiroirs alignés le long du mur",
+    "imageCaption": "Fig 1. La suite témoin fixe la profondeur de 550–600 mm et le dégagement de 900 mm avant la rédaction du cahier des charges.",
+    "heroFigure": {
+      "src": "/images/library/fr350-armoire-s1.webp",
+      "w": 1600,
+      "h": 1003,
+      "alt": "Armoire vitrée encastrée dans une suite témoin, penderie et tiroirs alignés le long du mur",
+      "caption": "Fig 1. La suite témoin fixe la profondeur de 550–600 mm et le dégagement de 900 mm avant la rédaction du cahier des charges."
+    },
+    "intro": "Une profondeur de 550–600 mm, un dégagement de 900 mm et une barre à 1 700–1 800 mm du sol fini : ce sont ces trois cotes, et non le dessin de la façade, qui décident si l'armoire de chambre d'hôtel sert pendant toute la durée d'exploitation. Les armoires se lisent au cahier des charges comme un lot technique : géométrie, répartition intérieure, dégagements et preuves de finition. Voici les valeurs à écrire avant de valider le plan de chambre.",
+    "sections": [
+      [
+        "Quelle profondeur choisir pour une armoire de chambre d'hôtel ?",
+        [
+          "La profondeur d'une armoire de chambre d'hôtel se tient couramment entre 550 et 600 mm, mesurée hors tout, poignées exclues. À 550 mm, une barre de penderie reçoit un cintre sans que la manche frotte contre la porte ; à 600 mm, une valise ouverte se range sur l'étagère basse sans déborder. En dessous de 550 mm, le vêtement est comprimé ; au-delà de 600 mm, l'armoire mange la surface de la chambre sans gain d'usage.",
+          "La profondeur utile se distingue de la profondeur commerciale. Un dos de 8–18 mm et une façade de 16–20 mm réduisent la cote intérieure de 30–40 mm : une armoire annoncée à 600 mm n'offre souvent que 560–570 mm de fond libre. C'est cette cote qui reçoit les cintres et les bagages. Demandez-la sur le plan de détail.",
+          "La profondeur se combine avec le type de rangement. Une penderie pleine travaille à 550 mm ; un module mixte penderie et étagères gagne à être porté à 600 mm, car les étagères profondes deviennent inaccessibles au fond.",
+          "Ces valeurs sont des points de départ de plan, à confirmer sur une chambre témoin avec le mobilier réel. La profondeur des meubles de chambre reprend la même logique de cote utile pour les autres éléments de la chambre."
+        ]
+      ],
+      [
+        "Penderie, étagères ou tiroirs : comment répartir le rangement ?",
+        [
+          "La penderie, les étagères et les tiroirs doivent s'articuler : comptez 45–60 mm de largeur utile par cintre et réservez une étagère basse de 400–500 mm de profondeur pour une valise ouverte. Un module de 500–600 mm accueille couramment 8 à 11 cintres sur une barre ; au-delà, il faut élargir le module ou passer au double niveau.",
+          "Le double niveau de penderie est le compromis le plus fréquent en chambre standard. La barre basse se place à 1 000–1 100 mm du sol fini pour les chemises et pantalons, la barre haute à 1 700–1 800 mm pour les vêtements longs. Un seul niveau laisse le bas du module vide : c'est un choix de marché, pas un défaut de fabrication.",
+          "Les étagères se règlent-elles ? Sur une armoire d'hôtel, mieux vaut des étagères fixes ou à crans, avec une fiche de découpe remise à la livraison. Les tiroirs se placent en bas de module, sur glissières à fermeture contrôlée, avec une hauteur de 120–160 mm par bac.",
+          "Le choix dépend du positionnement de l'établissement. Un hôtel d'affaires privilégie le double niveau ; un hôtel de séjour long augmente la part des étagères. La liste de mobilier d'hôtel sert de base de comparaison entre offres, en gardant une seule profondeur par type d'armoire."
+        ]
+      ],
+      [
+        "Quel dégagement prévoir devant l'armoire ?",
+        [
+          "Le dégagement devant une armoire de chambre d'hôtel doit rester à 900 mm minimum, mesuré porte ouverte et valise posée dans le passage. Cette cote permet d'ouvrir la porte à 90 degrés, de pendre un vêtement sans heurter le lit et de laisser passer le chariot d'étage. En dessous, porte et lit se disputent le même mètre carré.",
+          "Le dégagement se mesure dans l'état le plus défavorable : porte ouverte à 90 degrés, valise ouverte au sol, guest en train de changer de vêtement. Un plan de chambre vide donne toujours 100 à 200 mm de plus que la réalité. Sur une porte coulissante, le dégagement tombe à 750–900 mm, mais la course des rails doit être réservée.",
+          "La position de l'armoire par rapport à la porte d'entrée compte autant que la cote. Une armoire derrière la porte impose de franchir le seuil avant de l'ouvrir ; mieux vaut l'adosser à un mur latéral. Les dispositions accessibles relèvent du plan d'accessibilité approuvé du projet ; les valeurs courantes ne s'y copient pas telles quelles. Les ADA Accessibility Standards décrivent le champ de ces exigences, dont l'application reste au bureau d'études ; au Royaume-Uni, l'Approved Document M en décrit l'équivalent."
+        ]
+      ],
+      [
+        "Combien de modules prévoir par chambre et de quelle largeur ?",
+        [
+          "Le nombre de modules d'une armoire de chambre d'hôtel se calcule sur une largeur de 500–600 mm par module, avec un à deux modules en chambre standard et deux en suite. Une chambre simple se contente d'un module mixte ; une chambre double partagée demande deux modules distincts, chacun avec sa barre, pour éviter le mélange des effets personnels.",
+          "La largeur du module est limitée par la porte et par la barre. À 500 mm, la porte reste légère et la barre supporte la charge ; à 600 mm, on gagne quelques cintres mais la charnière travaille davantage. Au-delà, mieux vaut deux modules séparés : une charnière remplacée sur l'un ne met pas l'autre hors service.",
+          "La hauteur se fixe couramment à 1 800–2 200 mm du sol fini, jusqu'à 2 400 mm en suite. Au-dessus de 2 200 mm, l'étagère haute n'est atteignable qu'avec un marchepied : elle devient un stockage saisonnier. Le caisson se fixe au mur, avec une cale technique en pied pour compenser les irrégularités du sol.",
+          "Ces volumes se confirment au plan et au nombre de clés. Le guide d'implantation du mobilier de chambre montre comment articuler armoires, lit et bureau dans une chambre."
+        ]
+      ],
+      [
+        "Quels matériaux et finitions pour un usage hôtelier intensif ?",
+        [
+          "Pour un usage hôtelier intensif, l'armoire se spécifie sur un panneau de 16–20 mm et une finition dont la classe d'abrasion est nommée. Un stratifié haute pression supporte le frottement des cintres et la reprise quotidienne ; un placage bois apporte une façade plus chaude mais exige un produit d'entretien défini et un protocole de retouche.",
+          "Les ferrures comptent autant que le panneau. Une charnière à ouverture contrôlée et une glissière sous charge sont spécifiées par nombre de cycles, avec un rapport BIFMA du modèle de série et non d'un produit voisin. La barre de penderie se demande en diamètre et en charge admissible ; une barre fine ploie avec une dizaine de cintres lourds.",
+          "La réaction au feu se traite avec le bureau d'études, en même temps que panneau, finition et colle : un panneau conforme ne suffit pas si le placage ou l'adhésif ne l'est pas. Le CSTB publie les référentiels utiles à cette vérification en France, et les essais se commandent par une méthode nommée, avec laboratoire et date sur le rapport. La qualité de l'air intérieur entre dans le même dossier : une finition certifiée GREENGUARD simplifie la validation à la remise, à condition que le certificat corresponde au produit exact du lot. Hongye Furniture Group travaille ses menuiseries sur des lignes internes."
+        ]
+      ],
+      [
+        "Comment rédiger la clause technique du cahier des charges ?",
+        [
+          "La clause technique sépare la géométrie, la répartition intérieure et la preuve. Écrivez la profondeur hors tout en 550–600 mm, la profondeur utile en 510–570 mm, le dégagement en 900 mm minimum, la barre haute en 1 700–1 800 mm du sol fini et la largeur de module en 500–600 mm. Nommez le panneau, la finition, la charnière et la glissière. Exigez un échantillon contresigné, une fiche de découpe et un rapport d'essai du modèle de série.",
+          "Évitez les formules vagues comme « aspect bois » ou « style hôtelier » : elles laissent place à un substitut là où un matériau était attendu. Chaque valeur doit apparaître une seule fois dans le dossier — texte, tableau et FAQ — pour éviter les écarts d'interprétation. Un plan de chambre coté accompagne la clause et fixe les 900 mm de dégagement. Le cahier des charges FF&E structuré montre comment découper ces volumes en lots opposables.",
+          "La vérification se fait en chambre témoin : profondeur utile mesurée, barre à la bonne hauteur, porte ouverte à 90 degrés, valise posée dans le passage, tache nettoyée sur l'échantillon. Cette étape précède la commande de la série et se répète après livraison des premières armoires. Le délai de production se situe généralement dans une fenêtre de 45 à 60 jours après validation des échantillons et du plan coté, transport et pose en sus."
+        ]
+      ]
+    ],
+    "tables": [
+      {
+        "after": 0,
+        "head": [
+          "Type d'armoire chambre hotel",
+          "Profondeur hors tout (courante)",
+          "Profondeur utile",
+          "Usage principal"
+        ],
+        "rows": [
+          [
+            "Penderie simple",
+            "550 mm",
+            "510–520 mm",
+            "Vêtements suspendus"
+          ],
+          [
+            "Module mixte",
+            "600 mm",
+            "560–570 mm",
+            "Penderie et étagères"
+          ],
+          [
+            "Module à tiroirs",
+            "550 mm",
+            "510–520 mm",
+            "Effets personnels"
+          ],
+          [
+            "Armoire suite",
+            "600 mm",
+            "560–570 mm",
+            "Valise et rangement long"
+          ]
+        ]
+      },
+      {
+        "after": 1,
+        "head": [
+          "Configuration",
+          "Barre haute",
+          "Barre basse",
+          "Étagère / tiroir",
+          "Place pour valise"
+        ],
+        "rows": [
+          [
+            "Penderie simple",
+            "1 700–1 800 mm",
+            "—",
+            "Étiquette haute",
+            "Non"
+          ],
+          [
+            "Double penderie",
+            "1 700–1 800 mm",
+            "1 000–1 100 mm",
+            "—",
+            "Non"
+          ],
+          [
+            "Mixte",
+            "1 700–1 800 mm",
+            "—",
+            "2 étagères",
+            "Oui, en bas"
+          ],
+          [
+            "Suite avec tiroirs",
+            "1 700–1 800 mm",
+            "—",
+            "2 tiroirs 120–160 mm",
+            "Oui, en bas"
+          ]
+        ]
+      },
+      {
+        "after": 2,
+        "head": [
+          "Configuration",
+          "Dégagement à prévoir",
+          "Ce que la cote permet"
+        ],
+        "rows": [
+          [
+            "Porte battante",
+            "900 mm minimum",
+            "Ouverture et changement de vêtement"
+          ],
+          [
+            "Porte coulissante",
+            "750–900 mm",
+            "Ouverture sans recul"
+          ],
+          [
+            "Passage du chariot d'étage",
+            "900 mm minimum",
+            "Circulation du personnel"
+          ],
+          [
+            "Devant le lit",
+            "750–900 mm",
+            "Accès des deux côtés"
+          ],
+          [
+            "Distance à la porte d'entrée",
+            "Selon plan",
+            "Ouverture sans franchissement"
+          ]
+        ]
+      },
+      {
+        "after": 3,
+        "head": [
+          "Type de chambre",
+          "Modules",
+          "Largeur par module",
+          "Hauteur hors tout",
+          "Rangement visé"
+        ],
+        "rows": [
+          [
+            "Chambre simple",
+            "1",
+            "500–600 mm",
+            "1 800–2 000 mm",
+            "Cintres et valise"
+          ],
+          [
+            "Chambre double",
+            "2",
+            "500–600 mm",
+            "1 800–2 000 mm",
+            "Deux zones séparées"
+          ],
+          [
+            "Suite",
+            "2–3",
+            "500–600 mm",
+            "2 200–2 400 mm",
+            "Rangement long"
+          ],
+          [
+            "Chambre familière",
+            "2",
+            "500–600 mm",
+            "1 800–2 000 mm",
+            "Étagères basses"
+          ]
+        ]
+      },
+      {
+        "after": 5,
+        "head": [
+          "Ligne de la clause",
+          "Valeur à fixer",
+          "Vérification"
+        ],
+        "rows": [
+          [
+            "Profondeur hors tout",
+            "550–600 mm",
+            "Mesure sur l'armoire de série"
+          ],
+          [
+            "Profondeur utile",
+            "510–570 mm",
+            "Mesure dos et façade déduits"
+          ],
+          [
+            "Dégagement",
+            "900 mm minimum",
+            "Plan de chambre coté"
+          ],
+          [
+            "Barre haute",
+            "1 700–1 800 mm",
+            "Mesure du sol fini"
+          ],
+          [
+            "Largeur de module",
+            "500–600 mm",
+            "Plan de détail"
+          ],
+          [
+            "Panneau et ferrures",
+            "Épaisseur et cycles nommés",
+            "Rapport et échantillon contresignés"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "after": 0,
+        "src": "/images/library/fr350-armoire-s2.webp",
+        "w": 772,
+        "h": 665,
+        "alt": "Chambre d'hôtel livrée avec niche d'armoire et poste de travail intégrés dans le même linéaire mural",
+        "caption": "Fig 2. La cote se prend à l'intérieur, dos et façade déduits : c'est elle qui donne la place réellement utilisable."
+      },
+      {
+        "after": 1,
+        "src": "/images/library/fr350-armoire-s3.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Double barre de penderie et étagère basse dans une armoire de chambre d'hôtel",
+        "caption": "Fig 3. Le double niveau place la barre basse à 1 000–1 100 mm et la barre haute à 1 700–1 800 mm du sol fini."
+      },
+      {
+        "after": 2,
+        "src": "/images/library/fr350-armoire-s4.webp",
+        "w": 1536,
+        "h": 932,
+        "alt": "Commode quatre tiroirs et chevêtres dans une chambre témoin, même finition que l'armoire",
+        "caption": "Fig 4. Le dégagement se vérifie sur le mobilier posé : commode, chevêtres et armoire partagent la même finition et la même profondeur de plan."
+      },
+      {
+        "after": 3,
+        "src": "/images/library/fr350-armoire-s5.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Deux modules d'armoire de 500–600 mm de large installés dans une chambre double",
+        "caption": "Fig 5. Deux modules séparés gardent la porte légère et permettent une maintenance sans démontage complet."
+      },
+      {
+        "after": 4,
+        "src": "/images/library/fr350-armoire-s6.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Échantillons de panneaux, de placages et de ferrures d'armoire posés en atelier",
+        "caption": "Fig 6. Les échantillons contresignés restent la seule preuve opposable : la finition vue en showroom peut venir d'une autre collection."
+      }
+    ],
+    "checklist": [
+      "La profondeur d'une armoire de chambre d'hôtel se tient couramment à 550–600 mm, hors tout, poignées non comprises.",
+      "Le dégagement devant l'armoire reste à 900 mm minimum, mesuré à la porte ouverte et valise posée à terre.",
+      "Une penderie accueille une barre haute à 1 700–1 800 mm du sol fini ; le double niveau ajoute une barre basse à 1 000–1 100 mm.",
+      "La largeur d'un module se tient à 500–600 mm ; au-delà, la porte devient lourde et la barre ploie sous la charge.",
+      "Un cintre occupe 45–60 mm de largeur utile : c'est cette cote, et non la largeur cataloguée, qui donne le nombre de places réelles.",
+      "Point différenciant : dans une chambre d'hôtel, c'est la profondeur utile intérieure — et non la profondeur hors tout — qui décide si une valise ouverte et des cintres tiennent ensemble ; 20 mm de fond ou de dos en moins font perdre une rangée de rangement."
+    ],
+    "products": [
+      "ensemble-chambre-hotel",
+      "buffet-rangement"
+    ],
+    "links": [
+      "ressources/liste-mobilier-hotel",
+      "ressources/comparer-devis"
+    ],
+    "faqs": [
+      {
+        "q": "Peut-on mélanger penderie simple et double niveau dans un même étage ?",
+        "a": "Oui, à condition de garder une seule profondeur et une seule largeur de module par type de chambre. Le double niveau place la barre basse à 1 000–1 100 mm et la barre haute à 1 700–1 800 mm du sol fini ; la penderie simple reste à 1 700–1 800 mm. Mélanger les deux dans une même chambre complique la fiche de découpe."
+      },
+      {
+        "q": "Une profondeur de 550 mm suffit-elle pour une valise ouverte ?",
+        "a": "Non. Pour une penderie simple, 550 mm hors tout laissent 510–520 mm de fond utile une fois le dos et la façade déduits : une valise cabine ouverte y tient à peine. Pour un module mixte penderie-étagères, choisissez une profondeur de 600 mm hors tout, soit 560–570 mm utiles, et réservez l'étagère basse."
+      },
+      {
+        "q": "Combien de cintres tient un module de 600 mm ?",
+        "a": "Un cintre occupe 45–60 mm de largeur utile, soit couramment 8 à 11 cintres sur un module de 600 mm. Le nombre exact dépend de l'épaisseur des cintres de l'établissement. Une barre double niveau double ce nombre, à condition que les vêtements ne se chevauchent pas."
+      },
+      {
+        "q": "Faut-il exiger un rapport d'essai pour les charnières ?",
+        "a": "Oui. La charnière et la glissière se spécifient par nombre de cycles, avec un rapport qui nomme le modèle de série, le laboratoire et la date. Un rapport sur un produit voisin ne couvre pas la ferrure livrée. Le bureau d'études valide l'ensemble avant la commande de la série, en même temps que le panneau et la finition."
+      },
+      {
+        "q": "Une armoire joue-t-elle contre la porte d'entrée de la chambre ?",
+        "a": "C'est à éviter. Placez l'armoire sur un mur latéral et gardez 900 mm de dégagement porte ouverte. Si l'armoire se trouve derrière la porte d'entrée, le guest doit franchir le seuil avant de l'ouvrir, et la valise n'a plus où poser. Le plan coté fixe cette relation avant la commande."
+      },
+      {
+        "q": "Quelle hauteur de barre pour un guest de petite taille ?",
+        "a": "La barre haute reste à 1 700–1 800 mm du sol fini pour les vêtements longs, mais le double niveau ajoute une barre à 1 000–1 100 mm pour l'usage courant. C'est cette barre basse qui rend le rangement accessible au quotidien. La hauteur se confirme en chambre témoin avec l'équipe d'étage."
+      },
+      {
+        "q": "Quel délai prévoir pour une commande d'armoires de chambre d'hôtel ?",
+        "a": "Comptez généralement 45 à 60 jours de production après validation des échantillons et du plan coté, transport et pose en sus. Ce créneau reste indicatif et dépend de la disponibilité des panneaux. Un changement de finition en cours de production remet la découpe en cause et déplace la livraison."
+      }
+    ],
+    "closing": [
+      "Parlons de votre projet d'armoires de chambre d'hôtel",
+      "Vous dimensionnez des armoires de chambre d'hôtel et votre cahier des charges FF&E est en cours ? Envoyez-nous le plan coté de la chambre et le nombre de clés : notre bureau d'études vérifie la profondeur utile, la répartition intérieure, les dégagements et les finitions, puis renvoie une proposition alignée sur vos références hôtellerie. Hongye Furniture Group, fondée en 1996, produit sur 300 000 m² d'ateliers, travaille sur des lignes internes avec un contrôle aligné sur ISO 9001 et a livré plus de 1 000 projets dans plus de 50 pays."
+    ]
+  },
+  "en": {
+    "slug": "resources/hotel-room-wardrobe-depth-storage",
+    "title": "Hotel room wardrobes: choosing depth and storage",
+    "short": "Hotel room wardrobes",
+    "description": "Overall depth of 550–600 mm, 900 mm clearance and the hanging-versus-shelf trade-off: the dimensions to fix in an FF&E tender for hotel room wardrobes.",
+    "image": "/images/library/fr350-armoire-s1.webp",
+    "imageAlt": "Glass-fronted wardrobe built into a mock-up suite, hanging rail and drawers aligned along the wall",
+    "imageCaption": "Fig 1. The mock-up suite fixes the 550–600 mm depth and 900 mm clearance before the tender is written.",
+    "heroFigure": {
+      "src": "/images/library/fr350-armoire-s1.webp",
+      "w": 1600,
+      "h": 1003,
+      "alt": "Glass-fronted wardrobe built into a mock-up suite, hanging rail and drawers aligned along the wall",
+      "caption": "Fig 1. The mock-up suite fixes the 550–600 mm depth and 900 mm clearance before the tender is written."
+    },
+    "intro": "A depth of 550–600 mm, 900 mm of clear space and a rail at 1,700–1,800 mm above finished floor: these three dimensions, not the look of the door, decide whether a hotel room wardrobe works for the full life of the property. Wardrobes are read in the tender as a technical lot: geometry, internal layout, clearances and finish evidence. Here are the values to write before the room plan is approved.",
+    "sections": [
+      [
+        "What depth should a hotel room wardrobe have?",
+        "A hotel room wardrobe is usually 550 to 600 mm deep, measured overall and excluding handles. At 550 mm, a hanger fits without the sleeve rubbing the door; at 600 mm, an open suitcase fits on the low shelf without sticking out. Below 550 mm clothing is compressed; above 600 mm the wardrobe takes floor area without adding usable space.\n\nUseful depth is not the same as advertised depth. An 8–18 mm back and a 16–20 mm front reduce the internal dimension by 30–40 mm: a wardrobe advertised at 600 mm often offers only 560–570 mm of clear depth. This is the dimension that takes hangers and luggage. Ask for it on the detail drawing.\n\nDepth goes together with storage type. A full hanging cupboard works at 550 mm; a mixed wardrobe with hanging space and shelves benefits from 600 mm, because deep shelves become unreachable at the back."
+      ],
+      [
+        "Hanging rail, shelves or drawers: how should storage be arranged?",
+        "Plan hanging, shelves and drawers together: allow 45–60 mm of useful width per hanger and keep a low shelf 400–500 mm deep for an open suitcase. A 500–600 mm module commonly takes 8 to 11 hangers on one rail; beyond that, widen the module or use a double rail.\n\nThe double rail is the most common compromise in a standard room. Place the lower rail at 1,000–1,100 mm above finished floor for shirts and trousers, and the upper rail at 1,700–1,800 mm for long garments. A single level leaves the bottom of the module empty: that is a market choice, not a manufacturing defect.\n\nShould shelves be adjustable? On a hotel wardrobe, fixed or notched shelves are preferable, with a cutting sheet handed over at delivery. Drawers sit at the bottom of the module, on soft-close runners, with a height of 120–160 mm per box."
+      ],
+      [
+        "How much clearance is needed in front of the wardrobe?",
+        "Clearance in front of a hotel room wardrobe should stay at 900 mm minimum, measured with the door open and a suitcase standing in the passage. This allows the door to open to 90 degrees, a guest to hang clothing without hitting the bed, and a housekeeping trolley to pass. Below that, the door and bed compete for the same square metre.\n\nMeasure clearance in the worst case: door open to 90 degrees, suitcase open on the floor, guest changing clothes. An empty room plan always shows 100 to 200 mm more than reality. With a sliding door, clearance drops to 750–900 mm, but the rail travel has to be reserved.\n\nThe wardrobe’s position relative to the room entrance matters as much as the dimension. A wardrobe behind the door requires the threshold to be crossed before it can be opened; better to place it against a side wall. Accessible layouts follow the project’s approved accessibility plan; usual values are not copied into it. The ADA Accessibility Standards describe the scope of these requirements, with application left to the design team; in the United Kingdom, Approved Document M sets out the equivalent."
+      ],
+      [
+        "How many modules per room, and how wide?",
+        "Count on 500–600 mm per module, with one or two modules in a standard room and two in a suite. A single room can use one mixed module; a shared double room needs two separate modules, each with its own rail, to keep personal items apart.\n\nModule width is limited by the door and the rail. At 500 mm the door stays light and the rail carries the load; at 600 mm a few more hangers fit, but the hinge works harder. Beyond that, two separate modules are better: a hinge replaced on one does not take the other out of service.\n\nHeight is commonly set at 1,800–2,200 mm above finished floor, up to 2,400 mm in a suite. Above 2,200 mm the top shelf is reachable only with a step stool and becomes seasonal storage. The carcass is fixed to the wall, with a technical shim at the base to even out floor irregularities."
+      ],
+      [
+        "Which materials and finishes for intensive hotel use?",
+        "For intensive hotel use, specify an 16–20 mm panel and a finish whose abrasion class is named. High-pressure laminate stands up to hangers rubbing and daily touch-up; wood veneer gives a warmer door but requires a defined cleaning product and a touch-up protocol.\n\nHardware matters as much as the panel. A controlled-opening hinge and a loaded runner are specified by number of cycles, with a report for the production model, not a neighbouring product. The hanging rail is specified by diameter and allowable load; a thin rail bends with a dozen heavy hangers.\n\nReaction to fire is handled with the design team, together with panel, finish and adhesive: a compliant panel is not enough if the veneer or glue is not. The CSTB publishes useful references for this check in France, and tests are ordered by a named method, with laboratory and date on the report. Indoor air quality belongs in the same file: a GREENGUARD-certified finish simplifies handover validation, provided the certificate matches the exact product in the lot. Hongye Furniture Group runs its joinery on in-house lines."
+      ],
+      [
+        "How to write the tender clause?",
+        "The technical clause separates geometry, internal layout and evidence. State overall depth 550–600 mm, useful depth 510–570 mm, clearance 900 mm minimum, upper rail 1,700–1,800 mm above finished floor and module width 500–600 mm. Name the panel, finish, hinge and runner. Require a countersigned sample, a cutting sheet and a test report for the production model.\n\nAvoid vague phrases such as “wood look” or “hotel style”: they leave room for a substitute where a material was expected. Each value should appear only once in the file — text, table and FAQ — to prevent interpretation gaps. A dimensioned room plan accompanies the clause and fixes the 900 mm clearance. The structured FF&E tender brief shows how to split these volumes into enforceable lots.\n\nVerification takes place in a mock-up room: useful depth measured, rail at the right height, door open to 90 degrees, suitcase standing in the passage, stain cleaned on the sample. This step comes before the series order and is repeated after the first wardrobes are delivered. Production lead time is generally 45 to 60 days after approval of samples and the dimensioned plan, with transport and installation added."
+      ]
+    ],
+    "tables": [
+      {
+        "after": 0,
+        "head": [
+          "Wardrobe type",
+          "Overall depth (common)",
+          "Useful depth",
+          "Main use"
+        ],
+        "rows": [
+          [
+            "Single hanging cupboard",
+            "550 mm",
+            "510–520 mm",
+            "Hanging clothes"
+          ],
+          [
+            "Mixed module",
+            "600 mm",
+            "560–570 mm",
+            "Hanging and shelves"
+          ],
+          [
+            "Drawer module",
+            "550 mm",
+            "510–520 mm",
+            "Personal items"
+          ],
+          [
+            "Suite wardrobe",
+            "600 mm",
+            "560–570 mm",
+            "Suitcase and long storage"
+          ]
+        ]
+      },
+      {
+        "after": 1,
+        "head": [
+          "Configuration",
+          "Upper rail",
+          "Lower rail",
+          "Shelf / drawer",
+          "Space for suitcase"
+        ],
+        "rows": [
+          [
+            "Single hanging",
+            "1,700–1,800 mm",
+            "—",
+            "High label shelf",
+            "No"
+          ],
+          [
+            "Double hanging",
+            "1,700–1,800 mm",
+            "1,000–1,100 mm",
+            "—",
+            "No"
+          ],
+          [
+            "Mixed",
+            "1,700–1,800 mm",
+            "—",
+            "2 shelves",
+            "Yes, at bottom"
+          ],
+          [
+            "Suite with drawers",
+            "1,700–1,800 mm",
+            "—",
+            "2 drawers 120–160 mm",
+            "Yes, at bottom"
+          ]
+        ]
+      },
+      {
+        "after": 2,
+        "head": [
+          "Configuration",
+          "Clearance to allow",
+          "What the dimension provides"
+        ],
+        "rows": [
+          [
+            "Hinged door",
+            "900 mm minimum",
+            "Opening and changing clothes"
+          ],
+          [
+            "Sliding door",
+            "750–900 mm",
+            "Opening without setback"
+          ],
+          [
+            "Housekeeping trolley route",
+            "900 mm minimum",
+            "Staff circulation"
+          ],
+          [
+            "In front of the bed",
+            "750–900 mm",
+            "Access from both sides"
+          ],
+          [
+            "Distance to room door",
+            "Per plan",
+            "Opening without crossing the threshold"
+          ]
+        ]
+      },
+      {
+        "after": 3,
+        "head": [
+          "Type of room",
+          "Modules",
+          "Width per module",
+          "Overall height",
+          "Storage target"
+        ],
+        "rows": [
+          [
+            "Single room",
+            "1",
+            "500–600 mm",
+            "1,800–2,000 mm",
+            "Hangers and suitcase"
+          ],
+          [
+            "Double room",
+            "2",
+            "500–600 mm",
+            "1,800–2,000 mm",
+            "Two separate zones"
+          ],
+          [
+            "Suite",
+            "2–3",
+            "500–600 mm",
+            "2,200–2,400 mm",
+            "Long storage"
+          ],
+          [
+            "Family room",
+            "2",
+            "500–600 mm",
+            "1,800–2,000 mm",
+            "Low shelves"
+          ]
+        ]
+      },
+      {
+        "after": 5,
+        "head": [
+          "Tender line",
+          "Value to fix",
+          "Verification"
+        ],
+        "rows": [
+          [
+            "Overall depth",
+            "550–600 mm",
+            "Measurement on the production wardrobe"
+          ],
+          [
+            "Useful depth",
+            "510–570 mm",
+            "Measurement with back and front deducted"
+          ],
+          [
+            "Clearance",
+            "900 mm minimum",
+            "Dimensioned room plan"
+          ],
+          [
+            "Upper rail",
+            "1,700–1,800 mm",
+            "Measurement from finished floor"
+          ],
+          [
+            "Module width",
+            "500–600 mm",
+            "Detail drawing"
+          ],
+          [
+            "Panel and hardware",
+            "Named thickness and cycles",
+            "Report and countersigned sample"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "after": 0,
+        "src": "/images/library/fr350-armoire-s2.webp",
+        "w": 772,
+        "h": 665,
+        "alt": "Hotel room fitted with a wardrobe niche and worktop integrated in the same wall run",
+        "caption": "The dimension is taken inside, with back and front deducted: that is the space actually usable."
+      },
+      {
+        "after": 1,
+        "src": "/images/library/fr350-armoire-s3.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Double hanging rail and low shelf inside a hotel room wardrobe",
+        "caption": "The double level places the lower rail at 1,000–1,100 mm and the upper rail at 1,700–1,800 mm above finished floor."
+      },
+      {
+        "after": 2,
+        "src": "/images/library/fr350-armoire-s4.webp",
+        "w": 1536,
+        "h": 932,
+        "alt": "Four-drawer chest and bedside tables in a mock-up room, finished like the wardrobe",
+        "caption": "Clearance is checked on furniture in place: chest, bedside tables and wardrobe share the same finish and plan depth."
+      },
+      {
+        "after": 3,
+        "src": "/images/library/fr350-armoire-s5.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Two 500–600 mm wide wardrobe modules installed in a double room",
+        "caption": "Two separate modules keep the door light and allow maintenance without full dismantling."
+      },
+      {
+        "after": 4,
+        "src": "/images/library/fr350-armoire-s6.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Panel, veneer and wardrobe hardware samples laid out in the workshop",
+        "caption": "Countersigned samples remain the only enforceable evidence: the finish seen in a showroom may come from another collection."
+      }
+    ],
+    "checklist": [
+      "A hotel room wardrobe is commonly 550–600 mm deep overall, excluding handles.",
+      "Clearance in front stays at 900 mm minimum, measured with the door open and a suitcase on the floor.",
+      "A hanging rail sits at 1,700–1,800 mm above finished floor; a double level adds a lower rail at 1,000–1,100 mm.",
+      "Module width is 500–600 mm; beyond that the door becomes heavy and the rail bends under load.",
+      "A hanger uses 45–60 mm of useful width: that dimension, not catalogue width, gives the real number of places.",
+      "In a hotel room, useful internal depth — not overall depth — decides whether an open suitcase and hangers fit together; 20 mm less at the back or front costs a row of storage."
+    ],
+    "links": [
+      "resources/hotel-furniture-schedule",
+      "resources/compare-quotations"
+    ],
+    "faqs": [
+      {
+        "q": "Can a single hanging rail and a double rail be mixed on the same floor?",
+        "a": "Yes, provided one depth and one module width are kept for each room type. The double rail places the lower bar at 1,000–1,100 mm and the upper bar at 1,700–1,800 mm above finished floor; a single rail stays at 1,700–1,800 mm. Mixing both in one room complicates the cutting sheet."
+      },
+      {
+        "q": "Is 550 mm deep enough for an open suitcase?",
+        "a": "No. For a single hanging cupboard, 550 mm overall leaves 510–520 mm of useful depth once the back and front are deducted: an open cabin case barely fits. For a mixed hanging-and-shelf module, choose 600 mm overall, or 560–570 mm useful, and reserve the low shelf."
+      },
+      {
+        "q": "How many hangers fit in a 600 mm module?",
+        "a": "A hanger takes 45–60 mm of useful width, so a 600 mm module commonly holds 8 to 11 hangers. The exact number depends on the hangers used by the property. A double rail doubles that number, provided garments do not overlap."
+      },
+      {
+        "q": "Should a test report be required for hinges?",
+        "a": "Yes. Hinges and runners are specified by number of cycles, with a report naming the production model, laboratory and date. A report on a neighbouring product does not cover the hardware delivered. The design team approves the whole set before the series order, together with the panel and finish."
+      },
+      {
+        "q": "Can a wardrobe sit against the room entrance door?",
+        "a": "It should be avoided. Place the wardrobe on a side wall and keep 900 mm clearance with the door open. If the wardrobe sits behind the room door, the guest has to cross the threshold before opening it and the suitcase has nowhere to go. The dimensioned plan fixes that relationship before ordering."
+      },
+      {
+        "q": "What rail height suits a shorter guest?",
+        "a": "The upper rail stays at 1,700–1,800 mm above finished floor for long garments, but the double rail adds a bar at 1,000–1,100 mm for everyday use. That lower bar makes storage accessible day to day. Height is confirmed in a mock-up room with the housekeeping team."
+      },
+      {
+        "q": "What lead time should be allowed for hotel room wardrobes?",
+        "a": "Allow generally 45 to 60 days of production after approval of samples and the dimensioned plan, with transport and installation added. This window is indicative and depends on panel availability. Changing the finish during production resets the cutting sequence and moves the delivery date."
+      }
+    ],
+    "closing": [
+      "Let’s talk about your hotel room wardrobe project",
+      "Sizing wardrobes for hotel rooms with an FF&E tender in progress? Send us the dimensioned room plan and the key count: our technical office checks useful depth, internal layout, clearances and finishes, then returns a proposal aligned with your hotel references. Hongye Furniture Group, founded in 1996, produces across 300,000 m² of workshops, works on in-house lines with controls aligned with ISO 9001, and has delivered more than 1,000 projects in over 50 countries."
+    ],
+    "products": [
+      "ensemble-chambre-hotel",
+      "buffet-rangement"
+    ]
+  }
+}
