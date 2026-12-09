@@ -3750,6 +3750,120 @@
       "visibility": "public",
       "updated": "2026-10-21",
       "evidenceSource": "https://hyeducationfurniture.com/american-university-in-baghdad-education-project-by-hongye-furniture.html"
+    },
+    {
+      "id": "collections/hyfk-a2218",
+      "source": "https://hymobilier.com/en/collections/hyfk-a2218/",
+      "title": "Hongye executive office chair HYFK-A2218",
+      "summary": "Manufacturer-identified model: configuration, sample and documentation for a workplace furniture enquiry.",
+      "manufacturerSource": "https://www.hyofficefurniture.com/Ergonomic-High-Back-Executive-Manager-Desk-Chair-pd45858879.html",
+      "model": "HYFK-A2218",
+      "entityType": "manufacturer-model",
+      "image": "/images/manufacturer-models/hyfk-a2218.jpg",
+      "sections": [
+        [
+          "Identity and configuration",
+          "Reference HYFK-A2218 is identified in the Hongye catalogue. Confirm dimensions, materials and included parts for the quoted configuration."
+        ],
+        [
+          "Trial and layout",
+          "Check arm clearance, desk height and circulation using a sample. Commercial presentation does not establish a medical benefit."
+        ],
+        [
+          "Documents and responsibilities",
+          "Request specifications, cleaning guidance, applicable tests and replacement parts. Agree quantities, destination, packing and assembly without assuming unverified certificates or lead times."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Which model is identified?",
+          "a": "The manufacturer page identifies model HYFK-A2218. Confirm the code in the quotation and sample."
+        },
+        {
+          "q": "Are price and stock guaranteed?",
+          "a": "No. Availability, configuration and delivery conditions must be confirmed for your enquiry."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/en/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
+    },
+    {
+      "id": "collections/hysd-zy8573h",
+      "source": "https://hymobilier.com/en/collections/hysd-zy8573h/",
+      "title": "Hongye executive office chair HYSD-ZY8573H",
+      "summary": "Manufacturer-identified model: configuration, sample and documentation for a workplace furniture enquiry.",
+      "manufacturerSource": "https://www.hyofficefurniture.com/luxury-high-back-leather-office-chair-for-workspace.html",
+      "model": "HYSD-ZY8573H",
+      "entityType": "manufacturer-model",
+      "image": "/images/manufacturer-models/hysd-zy8573h.png",
+      "sections": [
+        [
+          "Identity and configuration",
+          "Reference HYSD-ZY8573H is identified in the Hongye catalogue. Confirm dimensions, materials and included parts for the quoted configuration."
+        ],
+        [
+          "Trial and layout",
+          "Check arm clearance, desk height and circulation using a sample. Commercial presentation does not establish a medical benefit."
+        ],
+        [
+          "Documents and responsibilities",
+          "Request specifications, cleaning guidance, applicable tests and replacement parts. Agree quantities, destination, packing and assembly without assuming unverified certificates or lead times."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Which model is identified?",
+          "a": "The manufacturer page identifies model HYSD-ZY8573H. Confirm the code in the quotation and sample."
+        },
+        {
+          "q": "Are price and stock guaranteed?",
+          "a": "No. Availability, configuration and delivery conditions must be confirmed for your enquiry."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/en/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
+    },
+    {
+      "id": "collections/hysd-zy8578h",
+      "source": "https://hymobilier.com/en/collections/hysd-zy8578h/",
+      "title": "Hongye executive office chair HYSD-ZY8578H",
+      "summary": "Manufacturer-identified model: configuration, sample and documentation for a workplace furniture enquiry.",
+      "manufacturerSource": "https://www.hyofficefurniture.com/executive-ribbed-leather-office-chair-for-modern-workspace.html",
+      "model": "HYSD-ZY8578H",
+      "entityType": "manufacturer-model",
+      "image": "/images/manufacturer-models/hysd-zy8578h.png",
+      "sections": [
+        [
+          "Identity and configuration",
+          "Reference HYSD-ZY8578H is identified in the Hongye catalogue. Confirm dimensions, materials and included parts for the quoted configuration."
+        ],
+        [
+          "Trial and layout",
+          "Check arm clearance, desk height and circulation using a sample. Commercial presentation does not establish a medical benefit."
+        ],
+        [
+          "Documents and responsibilities",
+          "Request specifications, cleaning guidance, applicable tests and replacement parts. Agree quantities, destination, packing and assembly without assuming unverified certificates or lead times."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Which model is identified?",
+          "a": "The manufacturer page identifies model HYSD-ZY8578H. Confirm the code in the quotation and sample."
+        },
+        {
+          "q": "Are price and stock guaranteed?",
+          "a": "No. Availability, configuration and delivery conditions must be confirmed for your enquiry."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/en/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
     }
   ]
 }

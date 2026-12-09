@@ -3777,6 +3777,120 @@
       "visibility": "public",
       "updated": "2026-10-21",
       "evidenceSource": "https://hyeducationfurniture.com/american-university-in-baghdad-education-project-by-hongye-furniture.html"
+    },
+    {
+      "id": "collections/hyfk-a2218",
+      "source": "https://hymobilier.com/collections/hyfk-a2218/",
+      "title": "Fauteuil de direction Hongye HYFK-A2218",
+      "summary": "Modèle identifié par le fabricant : préparation de la configuration, échantillon et documentation pour votre espace de travail.",
+      "manufacturerSource": "https://www.hyofficefurniture.com/Ergonomic-High-Back-Executive-Manager-Desk-Chair-pd45858879.html",
+      "model": "HYFK-A2218",
+      "entityType": "manufacturer-model",
+      "image": "/images/manufacturer-models/hyfk-a2218.jpg",
+      "sections": [
+        [
+          "Identité et configuration",
+          "La référence HYFK-A2218 provient du catalogue Hongye. Les dimensions, matériaux et pièces incluses sont à confirmer pour la configuration proposée."
+        ],
+        [
+          "Essai et implantation",
+          "Vérifiez les bras, la hauteur du poste et la circulation avec un échantillon. La présentation commerciale ne garantit pas un bénéfice médical."
+        ],
+        [
+          "Documents et responsabilités",
+          "Demandez fiche technique, entretien, essais applicables et disponibilité des pièces. Définissez quantités, destination, emballage et montage ; aucun certificat ou délai non vérifié n’est promis."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Quel modèle est présenté ?",
+          "a": "La fiche du fabricant identifie le modèle HYFK-A2218. Confirmez ce code dans le devis et sur l’échantillon."
+        },
+        {
+          "q": "Le prix et le stock sont-ils garantis ?",
+          "a": "Non. Disponibilité, configuration et conditions de livraison sont confirmées pour votre demande."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
+    },
+    {
+      "id": "collections/hysd-zy8573h",
+      "source": "https://hymobilier.com/collections/hysd-zy8573h/",
+      "title": "Fauteuil de direction Hongye HYSD-ZY8573H",
+      "summary": "Modèle identifié par le fabricant : préparation de la configuration, échantillon et documentation pour votre espace de travail.",
+      "manufacturerSource": "https://www.hyofficefurniture.com/luxury-high-back-leather-office-chair-for-workspace.html",
+      "model": "HYSD-ZY8573H",
+      "entityType": "manufacturer-model",
+      "image": "/images/manufacturer-models/hysd-zy8573h.png",
+      "sections": [
+        [
+          "Identité et configuration",
+          "La référence HYSD-ZY8573H provient du catalogue Hongye. Les dimensions, matériaux et pièces incluses sont à confirmer pour la configuration proposée."
+        ],
+        [
+          "Essai et implantation",
+          "Vérifiez les bras, la hauteur du poste et la circulation avec un échantillon. La présentation commerciale ne garantit pas un bénéfice médical."
+        ],
+        [
+          "Documents et responsabilités",
+          "Demandez fiche technique, entretien, essais applicables et disponibilité des pièces. Définissez quantités, destination, emballage et montage ; aucun certificat ou délai non vérifié n’est promis."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Quel modèle est présenté ?",
+          "a": "La fiche du fabricant identifie le modèle HYSD-ZY8573H. Confirmez ce code dans le devis et sur l’échantillon."
+        },
+        {
+          "q": "Le prix et le stock sont-ils garantis ?",
+          "a": "Non. Disponibilité, configuration et conditions de livraison sont confirmées pour votre demande."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
+    },
+    {
+      "id": "collections/hysd-zy8578h",
+      "source": "https://hymobilier.com/collections/hysd-zy8578h/",
+      "title": "Fauteuil de direction Hongye HYSD-ZY8578H",
+      "summary": "Modèle identifié par le fabricant : préparation de la configuration, échantillon et documentation pour votre espace de travail.",
+      "manufacturerSource": "https://www.hyofficefurniture.com/executive-ribbed-leather-office-chair-for-modern-workspace.html",
+      "model": "HYSD-ZY8578H",
+      "entityType": "manufacturer-model",
+      "image": "/images/manufacturer-models/hysd-zy8578h.png",
+      "sections": [
+        [
+          "Identité et configuration",
+          "La référence HYSD-ZY8578H provient du catalogue Hongye. Les dimensions, matériaux et pièces incluses sont à confirmer pour la configuration proposée."
+        ],
+        [
+          "Essai et implantation",
+          "Vérifiez les bras, la hauteur du poste et la circulation avec un échantillon. La présentation commerciale ne garantit pas un bénéfice médical."
+        ],
+        [
+          "Documents et responsabilités",
+          "Demandez fiche technique, entretien, essais applicables et disponibilité des pièces. Définissez quantités, destination, emballage et montage ; aucun certificat ou délai non vérifié n’est promis."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Quel modèle est présenté ?",
+          "a": "La fiche du fabricant identifie le modèle HYSD-ZY8578H. Confirmez ce code dans le devis et sur l’échantillon."
+        },
+        {
+          "q": "Le prix et le stock sont-ils garantis ?",
+          "a": "Non. Disponibilité, configuration et conditions de livraison sont confirmées pour votre demande."
+        }
+      ],
+      "relatedCase": {
+        "url": "https://hymobilier.com/projets/off-015/",
+        "relationship": "group project context only; not model supply evidence"
+      }
     }
   ]
 }
