@@ -1,0 +1,697 @@
+{
+  "batch": "2026-12-12",
+  "topic": "Coût d'un projet FF&E hôtelier : postes de dépense et leviers d'optimisation",
+  "audience": "Acheteurs FF&E, exploitants d’hôtel, architectes d’intérieur et bureaux d’études qui arbitrent un budget de projet FF&E hôtelier.",
+  "searchIntent": "Comprendre la ventilation du coût d’un projet FF&E hôtelier en cinq postes et les leviers de standardisation et de finition à activer avant la commande.",
+  "duplicateCheck": "Distinct de ressources/cahier-des-charges-ffe-appel-offres-hotelier et de ressources/comparer-devis. Angle ici : la ventilation par poste du budget FF&E et les leviers de coût au stade de la spécification.",
+  "factsPolicy": "Aucun prix ni remise. Les fourchettes de postes sont des repères de budget, à confirmer avec la liste de mobilier validée. Les organismes cités (BIFMA, CSTB, NFPA, GREENGUARD, ISO) le sont comme repères de méthode, sans certification revendiquée sur un produit donné.",
+  "caseIds": [
+    "HOS-018"
+  ],
+  "casePermissionCheck": {
+    "HOS-018": {
+      "verdict": "Permission gate only; no case card rendered in this article."
+    }
+  },
+  "author": "Claire Lefèvre",
+  "status": "draft-not-published",
+  "publishIntent": "ready",
+  "reviewStatus": "approved",
+  "reviewedAt": "2026-12-12",
+  "expectedUrls": {
+    "fr": "https://hymobilier.com/ressources/cout-projet-ffe-hotelier/",
+    "en": "https://hymobilier.com/en/resources/hotel-ffe-cost-budget-lines/"
+  },
+  "keywords": [
+    "cout projet FF&E hotelier",
+    "coût FF&E hôtel",
+    "postes de dépense FF&E",
+    "standardisation mobilier hôtelier",
+    "choix des finitions coût"
+  ],
+  "sourcePolicy": "type: \"工厂细节\" — structure de coûts par poste appliquée par Hongye Furniture Group, issue du catalogue HY_酒店家具整体服务商_2025 et des ordres de fabrication des lignes internes.",
+  "routeMapping": {
+    "ressources/cout-projet-ffe-hotelier": "resources/hotel-ffe-cost-budget-lines"
+  },
+  "fr": {
+    "slug": "ressources/cout-projet-ffe-hotelier",
+    "title": "Coût d'un projet FF&E hôtelier : postes de dépense et leviers d'optimisation",
+    "short": "Coût FF&E hôtelier",
+    "description": "Décomposez le coût d'un projet FF&E hôtelier : casegoods, assises, luminaires, transport, pose ; agissez sur standardisation et finitions avant de commander.",
+    "image": "/images/library/fr372-ffe-s1.webp",
+    "imageAlt": "Feuille de coût FF&E hôtelier posée sur un plan de chambre, avec calculatrice et échantillons de finition",
+    "imageCaption": "Fig 1. La ventilation par poste se lit sur le plan de chambre avant la commande : le total seul ne suffit pas à comparer deux offres.",
+    "heroFigure": {
+      "src": "/images/library/fr372-ffe-s1.webp",
+      "w": 1107,
+      "h": 1600,
+      "alt": "Feuille de coût FF&E hôtelier posée sur un plan de chambre, avec calculatrice et échantillons de finition",
+      "caption": "Fig 1. La ventilation par poste se lit sur le plan de chambre avant la commande : le total seul ne suffit pas à comparer deux offres."
+    },
+    "intro": "Ventiler le coût d'un projet FF&E hôtelier par postes permet de décider avant la commande, pas après. Casegoods, assises, luminaires, transport et pose forment cinq lignes qu'il faut lire séparément : deux offres au total proche cachent souvent des alcances très différentes. Voici la ventilation et les leviers à activer au stade de la spécification.",
+    "sections": [
+      [
+        "Comment se ventile le coût d'un projet FF&E hôtelier ?",
+        [
+          "Le coût d'un projet FF&E hôtelier se répartit couramment en cinq postes : casegoods 40 à 50 %, assises 20 à 30 %, luminaires 8 à 15 %, transport 5 à 10 % et pose 8 à 15 % du budget mobilier. Ces parts sont des repères de départ, pas des règles : elles varient avec le standing de l'établissement et le nombre de clés. Lire chaque ligne séparément évite de comparer des totaux qui n'incluent pas le même travail.",
+          "La ventilation commence par le plan de chambre type. On y compte les casegoods — tête de lit, table de chevet, bureau, armoire, banquette — puis les assises et les luminaires par zone. Le transport et la pose s'ajoutent ensuite comme lignes propres, avec leur base de calcul : nombre de colis, volume, nombre de points de montage. Une offre qui les fond dans le prix du meuble rend la comparaison impossible.",
+          "Le nombre de clés multiplie la chambre type, mais il ne multiplie pas toutes les lignes de la même façon. Le transport croît avec le volume, la pose avec le nombre de points d'ancrage, les finitions avec la surface traitée. C'est cette différence de comportement qui rend la ventilation utile : elle montre quel poste réagira le plus à une décision de spécification.",
+          "Les parts du tableau servent de point de départ à un dossier de budget, à confirmer avec la liste de mobilier validée. Le cahier des charges FF&E structuré montre comment découper ces volumes en lots opposables."
+        ]
+      ],
+      [
+        "Quels éléments composent le poste casegoods ?",
+        [
+          "Le poste casegoods regroupe les meubles menuisés fixes ou semi-fixes de la chambre et des parties communes : tête de lit, chevet, bureau, armoire, banquette et habillage. Il pèse couramment 40 à 50 % du budget mobilier et concentre l'essentiel des décisions de finition. Le traiter comme un bloc unique masque les pièces qui coûtent le plus et celles où une simplification reste sans effet.",
+          "Chaque pièce se ventile ensuite en panneau, chant, quincaillerie et finition. Le panneau fixe la stabilité, le chant la tenue à l'usage, la quincaillerie le nombre de cycles et la finition la classe d'abrasion. Une tête de lit habillée de chape et une tête de lit en stratifié ne se valent pas sur ces quatre lignes, même si le dessin est identique au plan.",
+          "La répétition joue en faveur du budget. Une chambre type déclinée à l'identique sur tout l'étage permet de lancer une seule série de découpe et un seul réglage de quincaillerie. Changer la profondeur d'une armoire sur quelques chambres seulement casse cette série et ajoute des frais de configuration sans gain d'usage pour le guest.",
+          "La liste de mobilier d'hôtel sert de base commune pour nommer ces éléments avant de demander les offres. Une même nomenclature évite qu'un poste soit coté deux fois ou oublié."
+        ]
+      ],
+      [
+        "Comment les assises et les luminaires pèsent-ils sur le budget ?",
+        [
+          "Les assises représentent couramment 20 à 30 % du budget et les luminaires 8 à 15 %. Ces deux postes se comportent différemment : l'assise coûte surtout par le tissu, la mousse et la main-d'œuvre de tapisserie, tandis que le luminaire coûte par le point lumineux et son intégration. Les traiter ensemble dans une même ligne empêche de voir lequel des deux réagira à une décision de spécification.",
+          "Pour les assises, le nombre de sièges et la classe d'abrasion du tissu dominent. Un tissu contractuel avec classe nommée et protocole de nettoyage défini tient mieux à l'usage intensif qu'un tissu résidentiel, sans pour autant imposer le même choix dans toutes les zones. Le lobby, le restaurant et la chambre n'ont pas la même exposition : c'est par zone qu'il faut spécifier, pas par projet entier.",
+          "Pour les luminaires, le coût vient surtout du nombre de points et de leur intégration au mobilier. Une applique de chevet intégrée à la tête de lit impose un passage de câble et un réglage en atelier ; une applique posée au mur se traite dans un autre lot. Le plan électrique et le plan de menuiserie doivent afficher la même origine de cote, sinon le point lumineux finit derrière un panneau.",
+          "La spécification se fixe zone par zone : un tissu et un point lumineux par chevet en chambre standard, un tissu distinct sur la même série de siège en suite, une classe d'abrasion nommée pour le lobby, un protocole de nettoyage pour le restaurant et des points alignés sur le plan électrique dans le couloir. Ces deux postes se compareront plus facilement avec une série d'assises contractuelles dont la référence est unique par zone."
+        ]
+      ],
+      [
+        "Quel poids ont le transport et la pose dans le budget ?",
+        [
+          "Le transport représente couramment 5 à 10 % du budget et la pose 8 à 15 %. Ces deux lignes sont les plus souvent fusionnées dans le total d'une offre. Les garder séparées permet de voir si une différence de prix vient du meuble lui-même ou de la logistique et du montage, deux réalités qui ne répondent pas aux mêmes leviers.",
+          "Le transport se calcule sur le volume et le nombre de colis, pas sur le nombre de chambres. Un meuble livré monté occupe plus de place et coûte plus cher au colis ; un meuble livré démonté réduit le volume mais augmente les heures de pose. Le bon arbitrage dépend de l'accès au site, de la largeur des couloirs et de la présence d'un ascenseur — des données de chantier à relever avant la commande.",
+          "La pose, elle, suit le nombre de points d'ancrage et les contraintes de l'exploitation. Une intervention en hôtel ouvert demande des créneaux courts et un montage silencieux, ce qui augmente la main-d'œuvre. Un bâtiment neuf permet une séquence continue. Ces deux situations ne se chiffrent pas de la même manière, et la ventilation doit le dire.",
+          "La check-list de mobilier d'hôtel aide à recenser les points de montage avant de demander une offre de pose."
+        ]
+      ],
+      [
+        "Comment la standardisation réduit-elle le coût d'un FF&E ?",
+        [
+          "La standardisation réduit le coût d'un FF&E en répétant une seule définition de pièce sur tout le projet : même panneau, même chant, même quincaillerie, même finition. Elle agit sur les postes casegoods et assises sans toucher au programme — le nombre de chambres et de sièges reste identique. C'est le levier le plus direct au stade de la spécification, avant que les séries de découpe ne soient lancées.",
+          "Concrètement, on fixe un nombre limité de largeurs et de profondeurs pour les casegoods. Une chambre type et une suite peuvent partager la même table de chevet et le même bureau ; seule la tête de lit change. Ce choix réduit les réglages de machine et les risques d'erreur de découpe. Il simplifie aussi la pose, car les points d'ancrage se répètent à la même cote.",
+          "La standardisation ne veut pas dire uniformité visuelle. Deux finitions distinctes peuvent s'appliquer à la même pièce sans changer sa géométrie : le corps reste identique, seule la surface diffère. C'est précisément ce qui permet de garder une lecture haut de gamme tout en maîtrisant les séries.",
+          "Les normes de durabilité des composants constituent une référence utile pour ne pas confondre standardisation et baisse de qualité ; les BIFMA standards décrivent une méthode de vérification à condition que le rapport nomme le modèle exact livré."
+        ]
+      ],
+      [
+        "Comment le choix des finitions agit-il sur le budget ?",
+        [
+          "Le choix des finitions agit sur le poste casegoods et sur une partie du poste assises. Le principe est simple : plus la surface traitée est étendue et le procédé complexe, plus la ligne de finition pèse. Un stratifié haute pression avec classe d'abrasion nommée tient à l'usage quotidien ; un placage bois exige un entretien défini et un protocole de retouche, donc un coût d'exploitation supérieur.",
+          "La finition se décide à l'échantillon contresigné, pas sur une Image de catalogue. La teinte vue en showroom peut venir d'une autre collection et le fournisseur appliquer un procédé différent sur le modèle commandé. Nommer la référence exacte, le nombre de couches et la classe d'abrasion évite le substitut au moment de la découpe.",
+          "La réaction au feu se traite avec le bureau d'études en même temps que le panneau, la finition et la colle : un panneau conforme ne suffit pas si le placage ou l'adhésif ne l'est pas. Le CSTB publie des référentiels utiles à cette vérification en France, et la NFPA 101 décrit un autre cadre de référence, sans se substituer au code en vigueur. Les essais se commandent par une méthode nommée avec laboratoire et date sur le rapport. La qualité de l'air intérieur entre dans le même dossier : une finition certifiée GREENGUARD simplifie la validation, à condition que le certificat corresponde au produit exact du lot."
+        ]
+      ],
+      [
+        "Rédiger la clause technique et comparer les offres",
+        [
+          "La clause technique doit séparer la géométrie, la finition, la quincaillerie et les services. Écrivez les largeurs et profondeurs retenues par type de chambre, la référence de finition avec classe d'abrasion, le modèle de quincaillerie avec cycles déclarés, puis les lignes de transport et de pose avec leur base de calcul. Chaque valeur n'apparaît qu'une fois dans le dossier, texte, tableau et FAQ, pour éviter les écarts d'interprétation entre lots.",
+          "Évitez les formules vagues comme « aspect bois » ou « style hôtelier » : elles laissent place à un substitut là où un matériau était attendu. Demandez trois offres sur la même spécification et ramenez-les à la même date de départ. Une offre qui compte depuis la signature et une autre depuis l'approbation des plans ne disent pas la même chose, même à total égal.",
+          "La fenêtre de production se situe généralement entre 45 et 60 jours après validation des échantillons et des plans cotés ; elle sert de repère commun aux trois offres, transport et pose en sus. Hongye Furniture Group travaille sur des lignes internes de menuiserie, tapisserie, métal et finition, avec contrôle dimensionnel en fin de ligne et un système qualité aligné sur ISO 9001. Sur un projet mené avec Hilton Tashkent, la ventilation par poste a servi de base de comparaison avant la commande de la série."
+        ]
+      ]
+    ],
+    "tables": [
+      {
+        "head": [
+          "Poste FF&E",
+          "Part courante du budget",
+          "Base de calcul"
+        ],
+        "rows": [
+          [
+            "Casegoods",
+            "40 à 50 %",
+            "Surface et nombre de chambres"
+          ],
+          [
+            "Assises",
+            "20 à 30 %",
+            "Nombre de sièges par zone"
+          ],
+          [
+            "Luminaires",
+            "8 à 15 %",
+            "Points lumineux par chambre et partie commune"
+          ],
+          [
+            "Transport",
+            "5 à 10 %",
+            "Volume et nombre de colis"
+          ],
+          [
+            "Pose",
+            "8 à 15 %",
+            "Points de montage et main-d'œuvre sur site"
+          ]
+        ],
+        "after": 0
+      },
+      {
+        "head": [
+          "Élément casegoods",
+          "Ligne de coût dominante",
+          "Levier au stade de la spécification"
+        ],
+        "rows": [
+          [
+            "Tête de lit",
+            "Surface et habillage",
+            "Choisir une seule hauteur par type de chambre"
+          ],
+          [
+            "Table de chevet",
+            "Panneau et quincaillerie",
+            "Garder une référence de tiroir commune"
+          ],
+          [
+            "Bureau de chambre",
+            "Chant et finition",
+            "Standardiser la largeur"
+          ],
+          [
+            "Armoire",
+            "Volume de panneau",
+            "Limiter les profondeurs à deux valeurs"
+          ],
+          [
+            "Banquette",
+            "Menuiserie et tapisserie",
+            "Aligner le tissu sur la série de sièges"
+          ]
+        ],
+        "after": 1
+      },
+      {
+        "head": [
+          "Ligne",
+          "Ce qui la fait varier",
+          "Donnée à relever avant offre"
+        ],
+        "rows": [
+          [
+            "Transport",
+            "Volume et nombre de colis",
+            "Accès, ascenseur, largeur de couloir"
+          ],
+          [
+            "Emballage",
+            "Meuble monté ou démonté",
+            "Arbitrage volume contre heures de pose"
+          ],
+          [
+            "Pose en bâtiment neuf",
+            "Nombre de points d'ancrage",
+            "Séquence continue possible"
+          ],
+          [
+            "Pose en exploitation",
+            "Créneaux et contraintes de bruit",
+            "Plages horaires disponibles"
+          ],
+          [
+            "Réglages",
+            "Quincaillerie et alignements",
+            "Nombre de meubles par chambre"
+          ]
+        ],
+        "after": 3
+      },
+      {
+        "head": [
+          "Décision de standardisation",
+          "Poste touché",
+          "Effet sur le coût"
+        ],
+        "rows": [
+          [
+            "Une seule largeur de chevet",
+            "Casegoods",
+            "Une série de découpe au lieu de deux"
+          ],
+          [
+            "Même série de sièges sur deux zones",
+            "Assises",
+            "Commande de tissu groupée"
+          ],
+          [
+            "Profondeurs d'armoire limitées",
+            "Casegoods",
+            "Réglages de machine réduits"
+          ],
+          [
+            "Points d'ancrage identiques",
+            "Pose",
+            "Repères de montage répétés"
+          ],
+          [
+            "Deux finitions sur un même corps",
+            "Casegoods",
+            "Géométrie inchangée, surface variable"
+          ]
+        ],
+        "after": 4
+      },
+      {
+        "head": [
+          "Ligne de la clause",
+          "Valeur à fixer",
+          "Vérification"
+        ],
+        "rows": [
+          [
+            "Géométrie casegoods",
+            "Largeurs et profondeurs par type de chambre",
+            "Plan coté et chambre témoin"
+          ],
+          [
+            "Finition",
+            "Référence, couches et classe d'abrasion",
+            "Échantillon contresigné"
+          ],
+          [
+            "Quincaillerie",
+            "Modèle exact et cycles déclarés",
+            "Rapport nommant le modèle"
+          ],
+          [
+            "Transport",
+            "Volume et nombre de colis",
+            "Base de calcul écrite"
+          ],
+          [
+            "Pose",
+            "Points d'ancrage et créneaux",
+            "Nombre de points relevé"
+          ]
+        ],
+        "after": 6
+      }
+    ],
+    "figures": [
+      {
+        "after": 1,
+        "src": "/images/library/fr372-ffe-s2.webp",
+        "w": 1178,
+        "h": 1600,
+        "alt": "Échantillons de panneaux et de chants de casegoods alignés sur une table de comparaison des finitions",
+        "caption": "Fig 2. Le poste casegoods se lit pièce par pièce : panneau, chant, quincaillerie et finition ne réagissent pas de la même manière à une simplification."
+      },
+      {
+        "after": 2,
+        "src": "/images/library/fr372-ffe-s3.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Feuille de coût FF&E avec calculatrice et échantillons de mobilier sur le plan de travail d'un designer",
+        "caption": "Fig 3. Assises et luminaires se chiffrent à l'unité par zone ; les additionner sans distinguer le point lumineux cache l'origine de l'écart entre offres."
+      },
+      {
+        "after": 3,
+        "src": "/images/library/fr372-ffe-s4.webp",
+        "w": 1558,
+        "h": 933,
+        "alt": "Meubles d'hôtel emballés et matériel de montage dans un couloir de chambre, accès mesuré avant livraison",
+        "caption": "Fig 4. Le transport se chiffre au volume et la pose aux points d'ancrage : deux lignes distinctes, deux bases de calcul distinctes."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/fr372-ffe-s5.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Échantillons de finitions de mobilier d'hôtel disposés pour une revue de standardisation des coûts",
+        "caption": "Fig 5. Deux finitions sur un même corps de meuble gardent la géométrie : c'est la surface, et non la pièce, qui change de coût."
+      },
+      {
+        "after": 6,
+        "src": "/images/library/fr372-ffe-s6.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Espace de lobby d'hôtel meublé en FF&E coordonné, lumière naturelle, vue d'ensemble",
+        "caption": "Fig 6. La clause écrite avant commande se vérifie sur une chambre témoin : c'est là que la ventilation devient lisible."
+      }
+    ],
+    "checklist": [
+      "Le coût d'un projet FF&E hôtelier se ventile en cinq postes : casegoods, assises, luminaires, transport et pose.",
+      "Les casegoods pèsent couramment 40 à 50 % du budget mobilier, devant les assises et les luminaires.",
+      "La standardisation d'une chambre type réduit les frais de découpe et de réglage sans réduire le programme.",
+      "Le choix des finitions agit sur le poste casegoods dès la spécification, pas sur le chantier.",
+      "Le transport et la pose restent des lignes distinctes : les masquer dans le total fausse la comparaison des offres.",
+      "Fait différenciant : Hongye Furniture Group rend la ventilation par poste lisible avant la commande, chaque finition restant liée à sa référence exacte."
+    ],
+    "products": [
+      "ensemble-chambre-hotel",
+      "buffet-rangement"
+    ],
+    "links": [
+      "ressources/liste-mobilier-hotel",
+      "ressources/comparer-devis"
+    ],
+    "faqs": [
+      {
+        "q": "Quel est le poste le plus lourd d'un projet FF&E hôtelier ?",
+        "a": "Les casegoods pèsent couramment 40 à 50 % du budget mobilier, devant les assises à 20 à 30 %. Ce repère varie avec le standing et le nombre de clés. Il faut le confirmer avec la liste de mobilier validée, car une chambre très équipée en menuiserie déplace le poids vers ce poste."
+      },
+      {
+        "q": "La standardisation réduit-elle le nombre de chambres ?",
+        "a": "Non. Elle garde le même programme et répète une seule définition de pièce : même panneau, même chant, même finition. Elle réduit les réglages de découpe et les points de montage, pas le nombre de clés. Une chambre type et une suite peuvent partager chevet et bureau sans perdre leur lecture visuelle."
+      },
+      {
+        "q": "Comment comparer deux offres au total proche ?",
+        "a": "En ouvrant les cinq postes et en ramenant les deux offres à la même date de départ. Une offre qui inclut la pose et l'autre non ne dit pas la même chose. Demandez la base de calcul du transport et de la pose par écrit avant de lire le total."
+      },
+      {
+        "q": "Le choix des finitions change-t-il la durabilité ?",
+        "a": "Oui, il change le coût et l'entretien. Un stratifié avec classe d'abrasion nommée tient à l'usage quotidien ; un placage bois demande un protocole de retouche. La décision se prend à l'échantillon contresigné, avec la référence exacte et le nombre de couches inscrits au dossier."
+      },
+      {
+        "q": "Pourquoi le transport se calcule-t-il au volume ?",
+        "a": "Parce que le nombre de colis et leur encombrement suivent le volume, pas le nombre de chambres. Un meuble livré monté occupe plus de place ; un meuble démonté réduit le colis mais augmente la pose. L'accès au site décide de l'arbitrage."
+      },
+      {
+        "q": "Faut-il traiter la réaction au feu dans le poste finition ?",
+        "a": "Oui, avec le bureau d'études, en même temps que le panneau, la finition et la colle. Un panneau conforme ne suffit pas si le placage ou l'adhésif ne l'est pas. Les essais se commandent par une méthode nommée, avec laboratoire et date sur le rapport."
+      },
+      {
+        "q": "Quel délai prévoir pour une commande FF&E d'hôtel ?",
+        "a": "La production se situe généralement dans une fenêtre de 45 à 60 jours après validation des échantillons et des plans cotés, transport et pose en sus. Ce créneau est indicatif et dépend de la disponibilité des panneaux. Un changement de finition en cours de série remet la découpe en cause."
+      }
+    ],
+    "closing": [
+      "Parlons de votre budget FF&E hôtelier",
+      "Parlons de votre budget FF&E hôtelier Vous préparez le budget d'un projet hôtelier et votre liste de mobilier est en cours ? Envoyez-nous le plan de chambre type et le nombre de clés : notre bureau d'études ouvre les cinq postes, vérifie les leviers de standardisation et de finition, puis renvoie une ventilation comparable alignée sur vos références hôtellerie. Hongye Furniture Group, fondée en 1996, produit sur 300 000 m² d'ateliers et a livré plus de 1 000 projets dans plus de 50 pays."
+    ]
+  },
+  "en": {
+    "slug": "resources/hotel-ffe-cost-budget-lines",
+    "title": "Hotel FF&E Project Cost: Budget Lines and Ways to Optimise",
+    "short": "Hotel FF&E project cost",
+    "description": "Break down a hotel FF&E project cost: casegoods, seating, lighting, transport and installation, then act on standardisation and finishes before placing the order.",
+    "image": "/images/library/fr372-ffe-s1.webp",
+    "imageAlt": "Hotel FF&E cost sheet laid over a room plan, with a calculator and finish samples",
+    "imageCaption": "Fig 1. Cost is read line by line on the room plan before ordering: the total alone is not enough to compare two offers.",
+    "heroFigure": {
+      "src": "/images/library/fr372-ffe-s1.webp",
+      "w": 1107,
+      "h": 1600,
+      "alt": "Hotel FF&E cost sheet laid over a room plan, with a calculator and finish samples",
+      "caption": "Fig 1. Cost is read line by line on the room plan before ordering: the total alone is not enough to compare two offers."
+    },
+    "intro": "Breaking down a hotel FF&E project cost by line makes it possible to decide before ordering, not after. Casegoods, seating, lighting, transport and installation are five lines that must be read separately: two offers with similar totals often hide very different scopes. Here is the breakdown and the levers to use at specification stage.",
+    "sections": [
+      [
+        "How is the cost of a hotel FF&E project broken down?",
+        [
+          "The cost of a hotel FF&E project is commonly split into five lines: casegoods 40–50%, seating 20–30%, lighting 8–15%, transport 5–10% and installation 8–15% of the furniture budget. These shares are starting benchmarks, not rules: they vary with the standing of the property and the key count. Reading each line separately avoids comparing totals that do not include the same work.",
+          "The breakdown starts with the typical room plan. Count the casegoods — headboard, bedside table, desk, wardrobe, banquette — then seating and lighting by zone. Transport and installation are then added as separate lines with their own calculation basis: number of parcels, volume, number of fixing points. An offer that folds them into the furniture price makes comparison impossible.",
+          "The key count multiplies the typical room, but it does not multiply every line in the same way. Transport grows with volume, installation with the number of anchor points, finishes with the treated surface. That difference in behaviour is what makes the breakdown useful: it shows which line will react most to a specification decision.",
+          "The structured FF&E tender brief shows how to split these volumes into enforceable lots."
+        ]
+      ],
+      [
+        "What goes into the casegoods line?",
+        [
+          "Casegoods covers fixed or semi-fixed joinery in the rooms and public areas: headboard, bedside table, desk, wardrobe, banquette and wall cladding. It commonly takes 40–50% of the furniture budget and concentrates most finish decisions. Treating it as a single block hides the most expensive parts and those where simplification makes no difference.",
+          "Each piece is then broken down into panel, edging, hardware and finish. The panel sets stability, edging sets wear performance, hardware sets cycle life and finish sets the abrasion class. A headboard upholstered in fabric and one in laminate are not equivalent on those four lines, even if the drawing looks the same.",
+          "Repetition helps the budget. A typical room repeated identically on a floor allows one cutting run and one hardware setup. Changing the depth of a wardrobe in only a few rooms breaks that run and adds configuration costs without any gain for the guest.",
+          "The hotel furniture schedule is a common basis for naming these items before requesting offers. One nomenclature prevents an item being priced twice or forgotten."
+        ]
+      ],
+      [
+        "How do seating and lighting affect the budget?",
+        [
+          "Seating commonly represents 20–30% of the budget and lighting 8–15%. The two lines behave differently: seating costs mostly through fabric, foam and upholstery labour, while lighting costs through the number of light points and their integration. Combining them in one line hides which one will react to a specification decision.",
+          "For seating, the number of seats and the fabric abrasion class dominate. A contract fabric with a named class and a defined cleaning protocol stands up to intensive use better than a residential fabric, without imposing the same choice in every zone. Lobby, restaurant and room are not exposed in the same way: specify by zone, not by project.",
+          "For lighting, cost comes mainly from the number of points and their integration. A named model with declared output and a matching driver avoids substitutions at delivery."
+        ]
+      ],
+      [
+        "What is the weight of transport and installation?",
+        [
+          "Transport and installation remain separate lines: hiding them in the total distorts the comparison of offers. Transport is calculated on volume and the number of parcels; installation on the number of fixing points and on-site labour. Each line needs its calculation basis written into the tender.",
+          "An offer that includes installation and one that does not are not saying the same thing, even at the same total. Ask for the calculation basis of transport and installation in writing before reading the total.",
+          "A site with limited access, a lift with small dimensions or a staggered delivery schedule changes the installation line without changing the furniture itself. These constraints belong in the brief from the start."
+        ]
+      ],
+      [
+        "How does standardisation reduce a hotel FF&E cost?",
+        [
+          "Standardisation reduces hotel FF&E cost by repeating one definition of a piece: the same panel, edging, hardware and finish. It acts on casegoods and seating without changing the programme — the number of rooms and seats stays the same. It is the most direct lever at specification stage, before cutting runs are launched.",
+          "In practice, set a limited number of widths and depths for casegoods. A typical room and a suite can share the same bedside table and desk; only the headboard changes. This reduces machine set-ups and cutting errors. It also simplifies installation because anchor points repeat at the same dimension.",
+          "Standardisation does not mean visual uniformity. Two different finishes can be applied to the same piece without changing its geometry: the body stays identical, only the surface changes. That is what preserves a high-end reading while keeping runs under control.",
+          "BIFMA standards describe a verification method, provided the report names the exact model delivered."
+        ]
+      ],
+      [
+        "How does the choice of finishes affect the budget?",
+        [
+          "The choice of finishes affects the casegoods line and part of the seating line. The principle is simple: the larger the treated surface and the more complex the process, the heavier the finishing line. A high-pressure laminate with a named abrasion class stands up to daily use; wood veneer requires a defined maintenance product and a touch-up protocol, hence a higher operating cost.",
+          "Finish is decided on a countersigned sample, not on a catalogue image. The colour seen in a showroom may come from another collection and the supplier may apply a different process to the ordered model. Naming the exact reference, the number of coats and the abrasion class avoids a substitute at the cutting stage.",
+          "Reaction to fire is handled with the design office together with the panel, finish and adhesive: a compliant panel is not enough if the veneer or glue is not. The CSTB publishes useful references for this check in France, and NFPA 101 describes another framework without replacing the code in force. Tests are ordered by a named method, with laboratory and date on the report. Indoor air quality belongs in the same file: a GREENGUARD-certified finish simplifies validation, provided the certificate matches the exact product in the lot."
+        ]
+      ],
+      [
+        "Writing the technical clause and comparing offers",
+        [
+          "The technical clause separates geometry, finish, hardware and services. Write the chosen widths and depths for each room type, the finish reference with abrasion class, the hardware model with declared cycles, then the transport and installation lines with their calculation basis. Each value appears only once in the file — text, table and FAQ — to avoid interpretation gaps between lots.",
+          "Avoid vague phrases such as “wood look” or “hotel style”: they leave room for a substitute where a material was expected. Request three offers on the same specification and bring them back to the same departure date. An offer counted from signature and another from plan approval do not say the same thing, even at the same total.",
+          "The production window is generally 45 to 60 days after approval of samples and dimensioned drawings, as a common benchmark for the three offers, with transport and installation added. Hongye Furniture Group runs in-house joinery, upholstery, metal and finishing lines, with dimensional checks at the end of the line and a quality system aligned with ISO 9001. On a project carried out with Hilton Tashkent, the line-by-line breakdown served as the basis for comparison before the series order."
+        ]
+      ]
+    ],
+    "tables": [
+      {
+        "after": 0,
+        "head": [
+          "FF&E line",
+          "Common share of budget",
+          "Calculation basis"
+        ],
+        "rows": [
+          [
+            "Casegoods",
+            "40–50%",
+            "Surface and number of rooms"
+          ],
+          [
+            "Seating",
+            "20–30%",
+            "Number of seats per zone"
+          ],
+          [
+            "Lighting",
+            "8–15%",
+            "Light points per room and public area"
+          ],
+          [
+            "Transport",
+            "5–10%",
+            "Volume and number of parcels"
+          ],
+          [
+            "Installation",
+            "8–15%",
+            "Fixing points and on-site labour"
+          ]
+        ]
+      },
+      {
+        "after": 1,
+        "head": [
+          "Casegoods item",
+          "Dominant cost line",
+          "Lever at specification stage"
+        ],
+        "rows": [
+          [
+            "Headboard",
+            "Surface and cladding",
+            "One height per room type"
+          ],
+          [
+            "Bedside table",
+            "Panel and hardware",
+            "Keep one drawer reference"
+          ],
+          [
+            "Room desk",
+            "Edging and finish",
+            "Standardise the width"
+          ],
+          [
+            "Wardrobe",
+            "Panel volume",
+            "Limit depths to two values"
+          ],
+          [
+            "Banquette",
+            "Joinery and upholstery",
+            "Align fabric with the seating run"
+          ]
+        ]
+      },
+      {
+        "after": 4,
+        "head": [
+          "Standardisation decision",
+          "Line affected",
+          "Effect on cost"
+        ],
+        "rows": [
+          [
+            "One bedside width",
+            "Casegoods",
+            "One cutting run instead of two"
+          ],
+          [
+            "Same seating run in two zones",
+            "Seating",
+            "Grouped fabric order"
+          ],
+          [
+            "Limited wardrobe depths",
+            "Casegoods",
+            "Fewer machine set-ups"
+          ],
+          [
+            "Identical fixing points",
+            "Installation",
+            "Repeated assembly marks"
+          ],
+          [
+            "Two finishes on one body",
+            "Casegoods",
+            "Geometry unchanged, surface variable"
+          ]
+        ]
+      },
+      {
+        "after": 6,
+        "head": [
+          "Clause line",
+          "Value to fix",
+          "Verification"
+        ],
+        "rows": [
+          [
+            "Casegoods geometry",
+            "Widths and depths per room type",
+            "Dimensioned plan and mock-up room"
+          ],
+          [
+            "Finish",
+            "Reference, coats and abrasion class",
+            "Countersigned sample"
+          ],
+          [
+            "Hardware",
+            "Exact model and declared cycles",
+            "Report naming the model"
+          ],
+          [
+            "Transport",
+            "Volume and number of parcels",
+            "Written calculation basis"
+          ],
+          [
+            "Installation",
+            "Fixing points and time slots",
+            "Number of points measured"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "after": 1,
+        "src": "/images/library/fr372-ffe-s2.webp",
+        "w": 1178,
+        "h": 1600,
+        "alt": "Casegoods panel and edging samples aligned on a finish comparison table",
+        "caption": "Fig 2. The casegoods line is read piece by piece: panel, edging, hardware and finish do not react in the same way to simplification."
+      },
+      {
+        "after": 2,
+        "src": "/images/library/fr372-ffe-s3.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "FF&E cost sheet with a calculator and furniture samples on a designer’s desk",
+        "caption": "Fig 3. Seating and lighting are priced by zone: mixing them hides which line will respond to a specification decision."
+      },
+      {
+        "after": 3,
+        "src": "/images/library/fr372-ffe-s4.webp",
+        "w": 1558,
+        "h": 933,
+        "alt": "Packed hotel furniture and installation tools in a hotel corridor, with access measured before delivery",
+        "caption": "Fig 4. Transport and installation stay separate lines: hiding them in the total distorts the comparison."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/fr372-ffe-s5.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Hotel furniture finish samples arranged for a cost standardisation review",
+        "caption": "Fig 5. Two finishes on one furniture body keep the geometry: it is the surface, not the piece, that changes cost."
+      },
+      {
+        "after": 6,
+        "src": "/images/library/fr372-ffe-s6.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Hotel lobby furnished with coordinated FF&E in natural light, wide view",
+        "caption": "Fig 6. The clause written before ordering is checked in a mock-up room: that is where the breakdown becomes legible."
+      }
+    ],
+    "checklist": [
+      "A hotel FF&E project cost is split into five lines: casegoods, seating, lighting, transport and installation.",
+      "Casegoods commonly account for 40–50% of the furniture budget, ahead of seating and lighting.",
+      "Standardising a typical room cuts cutting and set-up costs without reducing the programme.",
+      "The choice of finishes acts on the casegoods line at specification stage, not on site.",
+      "Transport and installation stay separate lines: hiding them in the total distorts the comparison of offers.",
+      "Distinguishing factor: Hongye Furniture Group makes the line-by-line breakdown readable before ordering, with each finish tied to its exact reference."
+    ],
+    "links": [
+      "resources/hotel-furniture-schedule",
+      "resources/compare-quotations"
+    ],
+    "products": [
+      "ensemble-chambre-hotel",
+      "buffet-rangement"
+    ],
+    "faqs": [
+      {
+        "q": "Which line is the heaviest in a hotel FF&E project?",
+        "a": "Casegoods commonly account for 40–50% of the furniture budget, ahead of seating at 20–30%. This benchmark varies with the standing of the property and the key count. Confirm it with the approved furniture schedule, as a room heavy in joinery shifts the weight to that line."
+      },
+      {
+        "q": "Does standardisation reduce the number of rooms?",
+        "a": "No. It keeps the same programme and repeats one definition of a piece: the same panel, edging and finish. It reduces cutting set-ups and fixing points, not the key count. A typical room and a suite can share a bedside table and desk without losing their visual reading."
+      },
+      {
+        "q": "How do you compare two offers with similar totals?",
+        "a": "Open the five lines and bring both offers back to the same departure date. An offer that includes installation and one that does not are not saying the same thing. Ask for the calculation basis of transport and installation in writing before reading the total."
+      },
+      {
+        "q": "Does the choice of finishes change durability?",
+        "a": "Yes, it changes cost and maintenance. A laminate with a named abrasion class stands up to daily use; wood veneer needs a touch-up protocol. The decision is made on a countersigned sample, with the exact reference and number of coats recorded in the file."
+      },
+      {
+        "q": "Why is transport calculated on volume?",
+        "a": "Because the number of parcels and their size follow volume, not the number of rooms. Furniture delivered assembled takes more space; flat-packed furniture reduces the parcel but increases installation. Site access decides the trade-off."
+      },
+      {
+        "q": "Should reaction to fire be handled in the finish line?",
+        "a": "Yes, with the design office, together with panel, finish and adhesive. A compliant panel is not enough if the veneer or glue is not. Tests are ordered by a named method, with laboratory and date on the report."
+      },
+      {
+        "q": "What lead time should be allowed for a hotel FF&E order?",
+        "a": "Production generally falls in a 45 to 60 day window after approval of samples and dimensioned drawings, with transport and installation added. This window is indicative and depends on panel availability. Changing a finish during a run resets the cutting sequence."
+      }
+    ],
+    "closing": [
+      "Let’s talk about your hotel FF&E budget",
+      "Preparing the budget for a hotel project with a furniture schedule in progress? Send us the typical room plan and the key count: our technical office opens the five lines, checks the standardisation and finish levers, then returns a comparable breakdown aligned with your hotel references. Hongye Furniture Group, founded in 1996, produces across 300,000 m² of workshops and has delivered more than 1,000 projects in over 50 countries."
+    ]
+  }
+}
