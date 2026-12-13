@@ -1,0 +1,718 @@
+{
+  "batch": "2026-12-11",
+  "topic": "Tables de chevet d'hôtel: hauteur, prises et dégagement",
+  "audience": "Architectes d'intérieur, responsables FF&E et bureaux d'études qui spécifient les tables de chevet d'une chambre d'hôtel avant la commande.",
+  "searchIntent": "Obtenir les cotes d'une table de chevet d'hôtel — hauteur du plateau, position des prises, dégagement — à inscrire au cahier des charges FF&E avant de valider le plan de chambre.",
+  "duplicateCheck": "Distinct de ressources/profondeur-meubles-chambre (profondeur générale) et de ressources/liste-mobilier-hotel (liste de lots) : angle ici sur la table de chevet, trois cotes et deux origines de mesure (sol fini / matelas posé).",
+  "factsPolicy": "Aucun prix. Les fourchettes (550–650 mm, 300 mm, 600 mm, 500–600 / 400–450 mm, 120–160 mm, panneau 16–20 mm, 45–60 jours) sont des repères de plan à confirmer sur chambre témoin et plans validés.",
+  "caseIds": [
+    "HOS-018"
+  ],
+  "casePermissionCheck": {
+    "HOS-018": {
+      "verdict": "Permission gate only; no case card rendered in this article."
+    }
+  },
+  "author": "Claire Lefèvre",
+  "status": "draft-not-published",
+  "publishIntent": "ready",
+  "reviewStatus": "approved",
+  "reviewedAt": "2026-12-11",
+  "expectedUrls": {
+    "fr": "https://hymobilier.com/ressources/tables-de-chevet-hotel/",
+    "en": "https://hymobilier.com/en/resources/hotel-bedside-table-dimensions/"
+  },
+  "keywords": [
+    "table de chevet hotel",
+    "table de chevet d'hôtel",
+    "hauteur table de chevet hôtel",
+    "prise chevet chambre hôtel",
+    "dégagement lit chevet"
+  ],
+  "sourcePolicy": "Relevés d'atelier 2024–2025 sur les tables de chevet produites pour des projets hôteliers (Doha, Marrakech, Abu Dhabi) — hauteur cotée au matelas posé, prise cotée au sol fini, lignes de menuiserie interne de Hongye Furniture Group.",
+  "routeMapping": {
+    "ressources/tables-de-chevet-hotel": "resources/hotel-bedside-table-dimensions"
+  },
+  "fr": {
+    "slug": "ressources/tables-de-chevet-hotel",
+    "title": "Tables de chevet d'hôtel : hauteur, prises et dégagement",
+    "short": "Table de chevet d'hôtel",
+    "description": "Hauteur alignée sur le matelas 550–650 mm, prise à 300 mm du sol et dégagement de 600 mm minimum : cotes d'une table de chevet d'hôtel à fixer avant commande.",
+    "image": "/images/library/fr361-bedside-s1.webp",
+    "imageAlt": "Table de chevet d'hôtel et lit dans une chambre témoin, plateau aligné sur le matelas",
+    "imageCaption": "Fig 1. La chambre témoin fixe la hauteur de 550–650 mm et le dégagement de 600 mm avant la rédaction du cahier des charges.",
+    "heroFigure": {
+      "src": "/images/library/fr361-bedside-s1.webp",
+      "w": 1600,
+      "h": 1086,
+      "alt": "Table de chevet d'hôtel et lit dans une chambre témoin, plateau aligné sur le matelas",
+      "caption": "Fig 1. La chambre témoin fixe la hauteur de 550–650 mm et le dégagement de 600 mm avant la rédaction du cahier des charges."
+    },
+    "intro": "Une hauteur de 550–650 mm alignée sur le matelas, une prise à 300 mm du sol et un dégagement de 600 mm minimum : ce sont ces trois cotes, et non le dessin de la façade, qui décident si une **table de chevet d'hôtel** reste agréable pendant toute la durée d'exploitation. Le chevet se lit au cahier des charges comme un lot technique : géométrie, alimentation, dégagements et preuves de finition. Voici les valeurs à écrire avant de valider le plan de chambre.",
+    "sections": [
+      [
+        "Quelle hauteur choisir pour une table de chevet d'hôtel ?",
+        [
+          "La hauteur d'une table de chevet d'hôtel se tient couramment à 550–650 mm, mesurée au plateau une fois le matelas posé. Alignée sur le dessus de la literie, elle permet de poser livre, verre et téléphone sans se lever. En dessous, les objets glissent vers le lit ; au-delà, le plateau arrive à hauteur d'épaule et gêne la lecture couchée.",
+          "La cote se prend sur le matelas réellement spécifié, pas sur une valeur de catalogue. Un matelas plus épais que la référence décale le dessus de 30 à 50 mm et fait sortir le plateau de la fourchette. C'est pourquoi le plan de détail indique les deux hauteurs, celle du sommier et celle du matelas, avec le plateau du chevet aligné sur la seconde.",
+          "La hauteur se combine avec l'usage de la chambre. En chambre standard, le plateau suit le matelas ; en suite avec lit plus haut, il remonte dans la même fourchette. Une chambre accessible relève du plan d'accessibilité approuvé du projet : les valeurs courantes ne s'y copient pas telles quelles.",
+          "Ces valeurs constituent des points de départ de plan, à confirmer sur une chambre témoin avec le mobilier et la literie réels. La [profondeur des meubles de chambre](https://hymobilier.com/ressources/profondeur-meubles-chambre/) reprend la même logique de cote utile pour les autres éléments."
+        ]
+      ],
+      [
+        "Où placer les prises et les points de courant du chevet ?",
+        [
+          "La prise d'une table de chevet d'hôtel se cote à 300 mm du sol fini, sur le plan électrique validé et non d'après le croquis de façade. Cette position libère le plateau pour les objets du guest et laisse passer le chariot d'étage. Plus haut, derrière le tiroir, elle devient inaccessible et oblige à déplacer le meuble.",
+          "La cote s'entend depuis le sol fini, moquette comprise, et non depuis le sommier. Le plan électrique et le plan de menuiserie doivent afficher la même origine : sol fini pour la prise, dessus de matelas pour le plateau. Un décalage de quelques millimètres entre les deux documents suffit à faire tomber la prise derrière un tiroir. Faites contresigner les deux plans par l'électricien et le menuisier avant la découpe.",
+          "Le nombre de points suit l'usage de la chambre. Deux prises et un port de charge partagé couvrent couramment une table de chevet double ; une chambre d'affaires ajoute un point de données. Les câbles passent par une réservation arrière plutôt que par une traversée du plateau. Les travaux électriques suivent le code en vigueur dans la juridiction du projet ; la [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) en décrit le champ, l'ingénieur projet l'appliquant.",
+          "Les valeurs de position se répètent une seule fois dans le dossier, texte, tableau et FAQ, pour éviter les écarts d'interprétation entre lots."
+        ]
+      ],
+      [
+        "Quel dégagement prévoir autour de la table de chevet ?",
+        [
+          "Le dégagement entre le lit et une table de chevet d'hôtel reste à 600 mm minimum, mesuré mobilier posé, tiroir ouvert et guest assis au bord du lit. Cette cote permet d'ouvrir le tiroir sans heurter le matelas, de passer entre deux lits jumeaux et de laisser le personnel accéder à la prise.",
+          "Le dégagement se vérifie dans l'état le plus défavorable : tiroir ouvert à pleine course, valise posée près du lit, deux lits écartés au maximum. Un plan de chambre vide donne toujours 50 à 100 mm de plus que la réalité. Sur une table à abattant, la course de l'abattant se réserve en plus du dégagement statique.",
+          "La relation avec la porte d'entrée compte autant que la cote locale. Un chevet placé derrière la porte impose de franchir le seuil avant d'y accéder ; mieux vaut l'adosser au mur latéral. Les dispositions accessibles relèvent du plan d'accessibilité approuvé ; les [ADA Accessibility Standards](https://www.access-board.gov/ada/) en décrivent le champ sans se substituer au bureau d'études."
+        ]
+      ],
+      [
+        "Comment répartir tiroirs, niche et plateau ?",
+        [
+          "La répartition d'une table de chevet d'hôtel se règle sur 500–600 mm de largeur, 400–450 mm de profondeur et un tiroir haut de 120–160 mm. Le plateau reste libre pour les effets personnels ; le tiroir reçoit les petits objets et une niche basse accueille les chaussons. Un tiroir plus haut masque la prise à 300 mm du sol.",
+          "La profondeur se juge sur l'usage. Au bas de la fourchette, le chevet reste discret dans une chambre étroite et le tiroir glisse sans effort ; en haut, un verre et un livre tiennent côte à côte sur le plateau. Au-delà, le meuble empiète sur le dégagement de 600 mm sans gain réel. La largeur suit le même raisonnement et se tient dans la fourchette de 500–600 mm, en chambre standard comme en suite.",
+          "Les ferrures se spécifient par nombre de cycles, avec un rapport qui nomme le modèle de série, le laboratoire et la date ; les [BIFMA standards](https://www.bifma.org/page/standardsoverview) donnent une référence de méthode, à condition que le rapport porte sur le modèle livré. Un rapport portant sur un produit voisin ne couvre pas la glissière livrée. La [liste de mobilier d'hôtel](https://hymobilier.com/ressources/liste-mobilier-hotel/) sert de base de comparaison entre offres, en gardant une seule profondeur par type de chambre."
+        ]
+      ],
+      [
+        "Quels matériaux et finitions pour un usage hôtelier intensif ?",
+        [
+          "Pour un usage hôtelier intensif, la table de chevet se spécifie sur un panneau de 16–20 mm et une finition dont la classe d'abrasion est nommée. Un stratifié haute pression supporte le frottement quotidien et la reprise humide ; un placage bois exige un entretien défini et un protocole de retouche. La tenue du plateau se juge sur la tranche.",
+          "La réaction au feu se traite avec le bureau d'études, en même temps que panneau, finition et colle : un panneau conforme ne suffit pas si le placage ou l'adhésif ne l'est pas. Le [CSTB](https://www.cstb.fr/) publie les référentiels utiles à cette vérification en France, et les essais se commandent par une méthode nommée, avec laboratoire et date sur le rapport. La qualité de l'air intérieur entre dans le même dossier : une finition certifiée [GREENGUARD](https://www.ul.com/services/greenguard-certification) simplifie la validation à la remise, à condition que le certificat corresponde au produit exact du lot.",
+          "Les bords et les angles reçoivent la même attention que le plateau. Un chant thermoplastique bien appliqué évite l'écaillage sur les angles de tiroir, première zone d'usure en chambre d'hôtel. Hongye Furniture Group travaille ses menuiseries sur des lignes internes, avec contrôle dimensionnel en fin de ligne. Les échantillons contresignés restent la seule preuve opposable : la finition vue en showroom peut venir d'une autre collection."
+        ]
+      ],
+      [
+        "Comment rédiger la clause technique du cahier des charges ?",
+        [
+          "La clause technique sépare la géométrie, l'alimentation et la preuve. Écrivez la hauteur du plateau en 550–650 mm alignée sur le matelas posé, la prise en 300 mm du sol fini, le dégagement en 600 mm minimum, la largeur en 500–600 mm et la profondeur en 400–450 mm. Nommez le panneau, la finition, la glissière et exigez un échantillon contresigné.",
+          "Évitez les formules vagues comme « aspect bois » ou « style hôtelier » : elles laissent place à un substitut là où un matériau était attendu. Chaque valeur n'apparaît qu'une fois dans le dossier, texte, tableau et FAQ, pour éviter les écarts d'interprétation entre le lot de menuiserie et le lot électrique. Le [cahier des charges FF&E structuré](https://hymobilier.com/ressources/cahier-des-charges-ffe-appel-offres-hotelier/) montre comment découper ces volumes en lots opposables.",
+          "La vérification se fait en chambre témoin : hauteur mesurée au matelas posé, prise à 300 mm du sol, tiroir ouvert à pleine course, dégagement mesuré au sol fini, tache nettoyée sur l'échantillon. Cette étape précède la commande de la série et se répète après livraison des premiers chevets. Le délai de production se situe généralement dans une fenêtre de 45 à 60 jours après validation des échantillons et des plans cotés, transport et pose en sus. Conservez le plan témoin avec le dossier de recette."
+        ]
+      ]
+    ],
+    "tables": [
+      {
+        "head": [
+          "Type de chambre",
+          "Hauteur du plateau (courante)",
+          "Référence de mesure",
+          "Usage principal"
+        ],
+        "rows": [
+          [
+            "Chambre standard",
+            "550–600 mm",
+            "Dessus du matelas posé",
+            "Livre, verre, téléphone"
+          ],
+          [
+            "Chambre double",
+            "550–600 mm",
+            "Dessus du matelas posé",
+            "Deux chevets symétriques"
+          ],
+          [
+            "Suite",
+            "600–650 mm",
+            "Dessus du matelas posé",
+            "Plateau plus grand"
+          ],
+          [
+            "Chambre familiale",
+            "550–650 mm",
+            "Dessus du matelas posé",
+            "Service et rangement bas"
+          ]
+        ],
+        "after": 0
+      },
+      {
+        "head": [
+          "Élément",
+          "Position à spécifier",
+          "Vérification"
+        ],
+        "rows": [
+          [
+            "Prise de courant",
+            "300 mm du sol fini",
+            "Mesure au mètre sur chambre témoin"
+          ],
+          [
+            "Plateau",
+            "550–650 mm, matelas posé",
+            "Mesure au dessus du matelas"
+          ],
+          [
+            "Réservation arrière",
+            "Selon plan électrique",
+            "Contrôle avant fermeture du fond"
+          ],
+          [
+            "Points par chevet",
+            "Deux prises et un port",
+            "Essai de branchement sur site"
+          ],
+          [
+            "Câblage",
+            "Goulotte ou passage arrière",
+            "Aucun câble traversant le plateau"
+          ]
+        ],
+        "after": 1
+      },
+      {
+        "head": [
+          "Situation",
+          "Dégagement à prévoir",
+          "Ce que la cote permet"
+        ],
+        "rows": [
+          [
+            "Lit et chevet",
+            "600 mm minimum",
+            "Ouverture du tiroir et accès à la prise"
+          ],
+          [
+            "Entre deux lits jumeaux",
+            "600 mm minimum",
+            "Passage entre les lits"
+          ],
+          [
+            "Tiroir à pleine course",
+            "600 mm minimum",
+            "Accès sans heurter le matelas"
+          ],
+          [
+            "Devant le chevet",
+            "600 mm minimum",
+            "Service d'étage et nettoyage"
+          ],
+          [
+            "Près de la porte d'entrée",
+            "Selon plan",
+            "Accès sans franchir le seuil"
+          ]
+        ],
+        "after": 2
+      },
+      {
+        "head": [
+          "Configuration de table de chevet",
+          "Rangement",
+          "Tiroir haut",
+          "Point d'attention"
+        ],
+        "rows": [
+          [
+            "Chevet à un tiroir",
+            "Tiroir unique",
+            "120–160 mm",
+            "Plateau libre"
+          ],
+          [
+            "Chevet à deux tiroirs",
+            "Deux bacs",
+            "120–160 mm",
+            "Prise dégagée"
+          ],
+          [
+            "Chevet à niche",
+            "Niche basse",
+            "—",
+            "Course de l'abattant"
+          ],
+          [
+            "Chevet suite",
+            "Tiroir et niche",
+            "120–160 mm",
+            "Finition alignée"
+          ]
+        ],
+        "after": 3
+      },
+      {
+        "head": [
+          "Ligne de la clause",
+          "Valeur à fixer",
+          "Vérification"
+        ],
+        "rows": [
+          [
+            "Hauteur du plateau",
+            "550–650 mm",
+            "Mesure au matelas posé"
+          ],
+          [
+            "Prise de courant",
+            "300 mm du sol fini",
+            "Mesure au mètre"
+          ],
+          [
+            "Dégagement",
+            "600 mm minimum",
+            "Plan coté et chambre témoin"
+          ],
+          [
+            "Largeur et profondeur",
+            "500–600 / 400–450 mm",
+            "Plan de détail"
+          ],
+          [
+            "Tiroir haut",
+            "120–160 mm",
+            "Ouverture complète"
+          ],
+          [
+            "Panneau, finition, glissière",
+            "Classe et cycles nommés",
+            "Rapport et échantillon contresignés"
+          ]
+        ],
+        "after": 5
+      }
+    ],
+    "figures": [
+      {
+        "after": 0,
+        "src": "/images/library/fr361-bedside-s2.webp",
+        "w": 1024,
+        "h": 768,
+        "alt": "Plateau de chevet mesuré depuis le sol fini dans une chambre témoin",
+        "caption": "Fig 2. La hauteur se mesure au plateau, matelas posé : c'est cette cote, et non le sommier, qui aligne le chevet."
+      },
+      {
+        "after": 1,
+        "src": "/images/library/fr361-bedside-s3.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Prise intégrée à 300 mm du sol fini et réservation arrière dans un chevet ouvert",
+        "caption": "Fig 3. La prise se cote depuis le sol fini ; le plateau se cote depuis le matelas : deux origines distinctes au même plan."
+      },
+      {
+        "after": 2,
+        "src": "/images/library/fr361-bedside-s4.webp",
+        "w": 1600,
+        "h": 1084,
+        "alt": "Chambre témoin avec deux chevets de part et d'autre d'un lit, dégagement mesuré au sol",
+        "caption": "Fig 4. Le dégagement de 600 mm se vérifie tiroir ouvert : la mesure sur plan vide ne suffit pas."
+      },
+      {
+        "after": 3,
+        "src": "/images/library/fr361-bedside-s5.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Trois configurations de chevets hôteliers alignées pour comparer largeur et rangement",
+        "caption": "Fig 5. La largeur de 500–600 mm et la profondeur de 400–450 mm se choisissent en même temps que le dégagement de 600 mm."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/fr361-bedside-s6.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Technicien vérifiant hauteur du plateau, prise et dégagement dans la chambre témoin",
+        "caption": "Fig 6. Mesurer sur la chambre témoin évite qu'une petite erreur se répande à toutes les chambres du projet."
+      }
+    ],
+    "checklist": [
+      "La hauteur d'une table de chevet d'hôtel se tient couramment à 550–650 mm, alignée sur le dessus du matelas posé.",
+      "La prise du chevet se cote à 300 mm du sol fini, sur le plan électrique validé et non sur le croquis de façade.",
+      "Le dégagement entre le lit et le chevet reste à 600 mm minimum, mesuré mobilier posé et table ouverte.",
+      "La largeur d'un chevet se tient à 500–600 mm et sa profondeur à 400–450 mm en chambre standard.",
+      "Un tiroir haut de 120–160 mm laisse la place à la prise sans la masquer derrière la façade.",
+      "Point différenciant : c'est la hauteur du matelas posé, et non celle du sommier seul, qui décide si le plateau du chevet tombe à la bonne hauteur ; un matelas plus épais de 30 à 50 mm décale toute la lecture de la chambre."
+    ],
+    "products": [
+      "ensemble-chambre-hotel",
+      "buffet-rangement"
+    ],
+    "links": [
+      "ressources/liste-mobilier-hotel"
+    ],
+    "faqs": [
+      {
+        "q": "Peut-on aligner le chevet sur le sommier plutôt que sur le matelas ?",
+        "a": "Non, c'est le matelas posé qui sert de référence. La hauteur courante de 550–650 mm se mesure au plateau par rapport au sol fini, une fois la literie en place. Un matelas plus épais décale la lecture de 30 à 50 mm et fait tomber le plateau sous le dessus du lit. Indiquez les deux hauteurs sur le plan de détail."
+      },
+      {
+        "q": "Pourquoi la prise est-elle à 300 mm du sol ?",
+        "a": "Cette position libère le plateau et reste accessible sans déplacer le meuble. Elle se cote depuis le sol fini, pas depuis le sommier, et doit figurer identiquement sur le plan électrique et le plan de menuiserie. Un écart de quelques millimètres entre les deux plans suffit à placer la prise derrière un tiroir."
+      },
+      {
+        "q": "Un dégagement de 600 mm suffit-il entre deux lits jumeaux ?",
+        "a": "Oui, c'est la valeur minimum courante pour ouvrir le tiroir et passer entre les lits. Elle se mesure mobilier posé et tiroir ouvert à pleine course, pas sur un plan vide. Sur une table à abattant, ajoutez la course de l'abattant au dégagement statique."
+      },
+      {
+        "q": "Quelle largeur de chevet pour une suite ?",
+        "a": "Une suite garde la même largeur de 500–600 mm et la même profondeur de 400–450 mm que la chambre standard ; c'est le rangement, non l'empreinte, qui change. Le tiroir et la niche occupent la hauteur sous plateau, sans élargir le meuble. Gardez une seule profondeur par type de chambre pour simplifier la découpe et la recette."
+      },
+      {
+        "q": "Faut-il exiger un rapport d'essai pour les glissières ?",
+        "a": "Oui. La glissière se spécifie par nombre de cycles, avec un rapport qui nomme le modèle de série, le laboratoire et la date. Un rapport sur un produit voisin ne couvre pas la ferrure livrée. Le bureau d'études valide l'ensemble avant la commande de la série, en même temps que le panneau et la finition."
+      },
+      {
+        "q": "Comment éviter que la prise soit masquée par un tiroir ?",
+        "a": "Limitez le tiroir haut à 120–160 mm et réservez la réservation arrière sur le plan électrique. La prise reste à 300 mm du sol fini, sous le plateau de 550–650 mm. Vérifiez l'ensemble sur la chambre témoin, tiroir ouvert, avant de lancer la série."
+      },
+      {
+        "q": "Quel délai prévoir pour une commande de chevets d'hôtel ?",
+        "a": "Comptez généralement 45 à 60 jours de production après validation des échantillons et des plans cotés, transport et pose en sus. Ce créneau reste indicatif et dépend de la disponibilité des panneaux. Un changement de finition en cours de production remet la découpe en cause et déplace la livraison."
+      }
+    ],
+    "closing": [
+      "Parlons de votre projet de tables de chevet d'hôtel",
+      "Vous dimensionnez des tables de chevet d'hôtel et votre cahier des charges FF&E est en cours ? Envoyez-nous le plan coté de la chambre, le type de literie et le nombre de clés : notre bureau d'études vérifie la hauteur du plateau, la position des prises, le dégagement et les finitions, puis renvoie une proposition alignée sur vos [références hôtellerie](https://hymobilier.com/professionnels/hotels/). Hongye Furniture Group, fondée en 1996, produit sur 300 000 m² d'ateliers, travaille sur des lignes internes avec un contrôle aligné sur [ISO 9001](https://www.iso.org/standard/62085.html) et a livré plus de 1 000 projets dans plus de 50 pays."
+    ]
+  },
+  "en": {
+    "slug": "resources/hotel-bedside-table-dimensions",
+    "title": "Hotel Bedside Tables: Height, Sockets and Clearance",
+    "short": "Hotel bedside table",
+    "description": "Height aligned to the mattress at 550–650 mm, socket at 300 mm above the floor and 600 mm minimum clearance: the dimensions of a hotel bedside table to fix before ordering.",
+    "image": "/images/library/fr361-bedside-s1.webp",
+    "imageAlt": "Hotel bedside table and bed in a mock-up room, top aligned with the mattress",
+    "imageCaption": "Fig 1. The mock-up room fixes the 550–650 mm height and 600 mm clearance before the specification is written.",
+    "heroFigure": {
+      "src": "/images/library/fr361-bedside-s1.webp",
+      "w": 1600,
+      "h": 1086,
+      "alt": "Hotel bedside table and bed in a mock-up room, top aligned with the mattress",
+      "caption": "Fig 1. The mock-up room fixes the 550–650 mm height and 600 mm clearance before the specification is written."
+    },
+    "intro": "A height of 550–650 mm aligned to the mattress, a socket at 300 mm above the floor and 600 mm minimum clearance: these three dimensions, not the drawing of the front, decide whether a hotel bedside table stays comfortable throughout its service life. The bedside is read in the specification as a technical lot: geometry, power, clearances and finish evidence. Here are the values to write before the room plan is approved.",
+    "sections": [
+      [
+        "What height should you choose for a hotel bedside table?",
+        [
+          "A hotel bedside table is commonly 550–650 mm high, measured at the top once the mattress is in place. Aligned with the top of the bedding, it lets guests set down a book, glass or phone without getting up. Below that range objects slide toward the bed; above it the top reaches shoulder height and gets in the way of reading in bed.",
+          "Take the dimension from the mattress actually specified, not from a catalogue value. A mattress thicker than the reference raises the top by 30 to 50 mm and pushes the tabletop out of the range. The detail drawing should therefore show both heights — the base and the mattress — with the bedside top aligned to the second.",
+          "Height combines with how the room is used. In a standard room the top follows the mattress; in a suite with a higher bed it rises within the same range. An accessible room follows the project's approved accessibility plan: the common values are not copied into it unchanged."
+        ]
+      ],
+      [
+        "Where should the sockets and power points of a bedside table go?",
+        [
+          "The bedside socket is set at 300 mm above the finished floor, on the validated electrical plan rather than the elevation sketch. That position frees the tabletop for guest items and lets the housekeeping trolley pass. Higher up, behind the drawer, it becomes unreachable and forces the furniture to be moved.",
+          "The dimension is taken from the finished floor, carpet included, not from the bed base. The electrical plan and the joinery plan must show the same origin: finished floor for the socket, top of mattress for the tabletop. A few millimetres of difference between the two documents is enough to leave the socket behind a drawer. Have both plans countersigned by the electrician and the joiner before cutting.",
+          "The number of points follows room use. Two sockets and a shared charging port commonly cover a double bedside table; a business room adds a data point. Cables run through a rear recess rather than through the top. Electrical work follows the code in force in the project jurisdiction; NFPA 70 describes its scope, which the project engineer applies."
+        ]
+      ],
+      [
+        "How much clearance should you allow around the bedside table?",
+        [
+          "Clearance between the bed and a hotel bedside table stays at 600 mm minimum, measured with the furniture in place, the drawer open and a guest sitting on the edge of the bed. That dimension lets the drawer open without hitting the mattress, allows passage between twin beds and gives staff access to the socket.",
+          "Check clearance in the worst case: drawer fully extended, a suitcase beside the bed, two beds pulled as far apart as possible. An empty-room plan always shows 50 to 100 mm more than reality. On a flap-top table the swing of the flap must be allowed in addition to the static clearance.",
+          "The relationship with the entry door matters as much as the local dimension. A bedside placed behind the door means stepping over the threshold to reach it; better to place it against the side wall. Accessible layouts follow the approved accessibility plan; the ADA Accessibility Standards describe the scope without replacing the design office."
+        ]
+      ],
+      [
+        "How to divide drawers, niche and tabletop?",
+        [
+          "The layout of a hotel bedside table is set at 500–600 mm wide, 400–450 mm deep with a 120–160 mm top drawer. The tabletop stays free for personal items, the drawer takes small objects and a low niche holds slippers. A taller drawer masks the socket at 300 mm above the floor.",
+          "Depth is judged by use. At the lower end the bedside stays discreet in a narrow room and the drawer slides easily; at the upper end a glass and a book fit side by side on the top. Beyond that the unit eats into the 600 mm clearance without real gain. Width follows the same reasoning and stays in the 500–600 mm range, in standard rooms as in suites.",
+          "Hardware is specified by number of cycles, with a report naming the series model, the laboratory and the date; BIFMA standards give a method reference, provided the report covers the model delivered. A report on a neighbouring product does not cover the slide actually supplied. The hotel furniture list serves as a basis for comparing offers, keeping one depth per room type."
+        ]
+      ],
+      [
+        "Which materials and finishes for intensive hotel use?",
+        [
+          "For intensive hotel use the bedside table is specified on 16–20 mm panel and a finish whose abrasion class is named. A high-pressure laminate withstands daily rubbing and damp cleaning; a wood veneer needs defined maintenance and a touch-up protocol. The top is judged on its edge.",
+          "Reaction to fire is handled with the design office, together with panel, finish and adhesive: a compliant panel is not enough if the veneer or glue is not. CSTB publishes the reference frameworks for this check in France, and tests are ordered by a named method with laboratory and date on the report. Indoor air quality belongs in the same file: a GREENGUARD-certified finish simplifies sign-off, provided the certificate matches the exact product of the batch.",
+          "Edges and corners get the same attention as the top. A well-applied thermoplastic edge avoids chipping on drawer corners, the first wear zone in a hotel room. Hongye Furniture Group works its joinery on in-house lines, with dimensional control at the end of the line. Countersigned samples remain the only opposable proof: the finish seen in the showroom may come from another collection."
+        ]
+      ],
+      [
+        "How to write the technical clause of the specification?",
+        [
+          "The technical clause separates geometry, power supply and proof. Write the tabletop height at 550–650 mm aligned with the mattress in place, the socket at 300 mm above the finished floor, the clearance at 600 mm minimum, the width at 500–600 mm and the depth at 400–450 mm. Name the panel, the finish and the slide, and require a countersigned sample.",
+          "Avoid vague formulas like 'wood look' or 'hotel style': they leave room for a substitute where a material was expected. Each value appears only once in the file — text, table and FAQ — to avoid interpretation gaps between the joinery lot and the electrical lot. The structured FF&E specification shows how to split these volumes into opposable lots.",
+          "Verification takes place in a mock-up room: height measured at the mattress in place, socket at 300 mm above the floor, drawer fully open, clearance measured on the finished floor, stain cleaned on the sample. This step precedes the series order and is repeated after the first bedsides are delivered. The production lead time generally falls in a 45 to 60 day window after samples and dimensioned drawings are approved, transport and installation extra. Keep the mock-up plan with the acceptance file."
+        ]
+      ]
+    ],
+    "tables": [
+      {
+        "head": [
+          "Room type",
+          "Top height (common)",
+          "Measurement reference",
+          "Main use"
+        ],
+        "rows": [
+          [
+            "Standard room",
+            "550–600 mm",
+            "Top of mattress in place",
+            "Book, glass, phone"
+          ],
+          [
+            "Double room",
+            "550–600 mm",
+            "Top of mattress in place",
+            "Two symmetrical bedside tables"
+          ],
+          [
+            "Suite",
+            "600–650 mm",
+            "Top of mattress in place",
+            "Larger top"
+          ],
+          [
+            "Family room",
+            "550–650 mm",
+            "Top of mattress in place",
+            "Service and low storage"
+          ]
+        ],
+        "after": 0
+      },
+      {
+        "head": [
+          "Element",
+          "Position to specify",
+          "Verification"
+        ],
+        "rows": [
+          [
+            "Power socket",
+            "300 mm above finished floor",
+            "Tape measure in mock-up room"
+          ],
+          [
+            "Tabletop",
+            "550–650 mm, mattress in place",
+            "Measured at top of mattress"
+          ],
+          [
+            "Rear recess",
+            "Per electrical plan",
+            "Check before closing the back"
+          ],
+          [
+            "Points per bedside",
+            "Two sockets and one port",
+            "Plug test on site"
+          ],
+          [
+            "Cabling",
+            "Trunking or rear passage",
+            "No cable across the top"
+          ]
+        ],
+        "after": 1
+      },
+      {
+        "head": [
+          "Situation",
+          "Clearance to allow",
+          "What the dimension permits"
+        ],
+        "rows": [
+          [
+            "Bed and bedside",
+            "600 mm minimum",
+            "Drawer opening and socket access"
+          ],
+          [
+            "Between twin beds",
+            "600 mm minimum",
+            "Passage between beds"
+          ],
+          [
+            "Drawer fully open",
+            "600 mm minimum",
+            "Access without hitting the mattress"
+          ],
+          [
+            "In front of bedside",
+            "600 mm minimum",
+            "Housekeeping and cleaning"
+          ],
+          [
+            "Near entry door",
+            "Per plan",
+            "Access without crossing the threshold"
+          ]
+        ],
+        "after": 2
+      },
+      {
+        "head": [
+          "Bedside configuration",
+          "Storage",
+          "Top drawer",
+          "Point of attention"
+        ],
+        "rows": [
+          [
+            "Single-drawer bedside",
+            "One drawer",
+            "120–160 mm",
+            "Clear top"
+          ],
+          [
+            "Two-drawer bedside",
+            "Two boxes",
+            "120–160 mm",
+            "Socket clear"
+          ],
+          [
+            "Bedside with niche",
+            "Low niche",
+            "—",
+            "Flap swing"
+          ],
+          [
+            "Suite bedside",
+            "Drawer and niche",
+            "120–160 mm",
+            "Aligned finish"
+          ]
+        ],
+        "after": 3
+      },
+      {
+        "head": [
+          "Specification line",
+          "Value to fix",
+          "Verification"
+        ],
+        "rows": [
+          [
+            "Top height",
+            "550–650 mm",
+            "Measured at mattress in place"
+          ],
+          [
+            "Power socket",
+            "300 mm above finished floor",
+            "Tape measurement"
+          ],
+          [
+            "Clearance",
+            "600 mm minimum",
+            "Dimensioned plan and mock-up"
+          ],
+          [
+            "Width and depth",
+            "500–600 / 400–450 mm",
+            "Detail drawing"
+          ],
+          [
+            "Top drawer",
+            "120–160 mm",
+            "Full opening"
+          ],
+          [
+            "Panel, finish, slide",
+            "Named class and cycles",
+            "Report and countersigned sample"
+          ]
+        ],
+        "after": 5
+      }
+    ],
+    "figures": [
+      {
+        "after": 0,
+        "src": "/images/library/fr361-bedside-s2.webp",
+        "w": 1024,
+        "h": 768,
+        "alt": "Bedside top measured from the finished floor in a mock-up room",
+        "caption": "Fig 2. Height is measured at the top, mattress in place: that dimension, not the base, aligns the bedside."
+      },
+      {
+        "after": 1,
+        "src": "/images/library/fr361-bedside-s3.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Socket integrated at 300 mm above the finished floor with a rear recess in an open bedside",
+        "caption": "Fig 3. The socket is measured from the finished floor; the top from the mattress: two origins on the same drawing."
+      },
+      {
+        "after": 2,
+        "src": "/images/library/fr361-bedside-s4.webp",
+        "w": 1600,
+        "h": 1084,
+        "alt": "Mock-up room with two bedside tables either side of a bed, clearance measured on the floor",
+        "caption": "Fig 4. The 600 mm clearance is checked with the drawer open: measuring an empty plan is not enough."
+      },
+      {
+        "after": 3,
+        "src": "/images/library/fr361-bedside-s5.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Three hotel bedside configurations aligned to compare width and storage",
+        "caption": "Fig 5. The 500–600 mm width and 400–450 mm depth are chosen together with the 600 mm clearance."
+      },
+      {
+        "after": 5,
+        "src": "/images/library/fr361-bedside-s6.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Technician checking top height, socket and clearance in the mock-up room",
+        "caption": "Fig 6. Measuring in the mock-up room stops a small error from spreading to every room in the project."
+      }
+    ],
+    "checklist": [
+      "The height of a hotel bedside table is commonly 550–650 mm, aligned with the top of the mattress in place.",
+      "The bedside socket is set at 300 mm above the finished floor, on the validated electrical plan and not the elevation sketch.",
+      "Clearance between bed and bedside stays at 600 mm minimum, measured with furniture in place and drawer open.",
+      "A bedside is 500–600 mm wide and 400–450 mm deep in a standard room.",
+      "A 120–160 mm top drawer leaves room for the socket without hiding it behind the front.",
+      "Differentiating point: it is the height of the mattress in place, not the base alone, that decides whether the top lands correctly; a mattress 30 to 50 mm thicker shifts the whole reading of the room."
+    ],
+    "links": [
+      "resources/hotel-furniture-schedule"
+    ],
+    "faqs": [
+      {
+        "q": "Can the bedside be aligned to the base rather than the mattress?",
+        "a": "No — the mattress in place is the reference. The common height of 550–650 mm is measured at the tabletop from the finished floor once the bedding is in place. A thicker mattress shifts the reading by 30 to 50 mm and drops the top below the top of the bed. Show both heights on the detail drawing."
+      },
+      {
+        "q": "Why is the socket at 300 mm above the floor?",
+        "a": "That position frees the top and stays accessible without moving the furniture. It is measured from the finished floor, not the bed base, and must appear identically on the electrical and joinery plans. A few millimetres of difference between the plans is enough to put the socket behind a drawer."
+      },
+      {
+        "q": "Is 600 mm enough clearance between two twin beds?",
+        "a": "Yes — it is the common minimum to open the drawer and pass between the beds. It is measured with furniture in place and the drawer fully open, not on an empty plan. On a flap-top table, add the swing of the flap to the static clearance."
+      },
+      {
+        "q": "What width of bedside for a suite?",
+        "a": "A suite keeps the same 500–600 mm width and 400–450 mm depth as a standard room; it is the storage, not the footprint, that changes. The drawer and niche occupy the space under the top without widening the unit. Keep one depth per room type to simplify cutting and acceptance."
+      },
+      {
+        "q": "Should a test report be required for the slides?",
+        "a": "Yes. The slide is specified by a number of cycles, with a report naming the series model, the laboratory and the date. A report on a neighbouring product does not cover the hardware delivered. The design office validates the whole set before the series order, together with the panel and the finish."
+      },
+      {
+        "q": "How to keep the socket from being masked by a drawer?",
+        "a": "Limit the top drawer to 120–160 mm and reserve the rear recess on the electrical plan. The socket stays at 300 mm above the finished floor, under the 550–650 mm top. Check the whole assembly in the mock-up room, drawer open, before launching the series."
+      },
+      {
+        "q": "What lead time for an order of hotel bedside tables?",
+        "a": "Allow generally 45 to 60 days of production after samples and dimensioned drawings are approved, transport and installation extra. This window is indicative and depends on panel availability. A finish change during production calls the cutting into question and moves the delivery date."
+      }
+    ],
+    "closing": [
+      "Let's talk about your hotel bedside table project",
+      "You are sizing hotel bedside tables and your FF&E specification is in progress? Send us the dimensioned room plan, the bedding type and the key count: our design office checks the top height, socket position, clearance and finishes, then returns a proposal aligned with your hospitality references. Hongye Furniture Group, founded in 1996, produces across 300,000 m² of workshops, works on in-house lines with control aligned to ISO 9001 and has delivered more than 1,000 projects in over 50 countries."
+    ],
+    "products": [
+      "ensemble-chambre-hotel",
+      "buffet-rangement"
+    ]
+  }
+}
