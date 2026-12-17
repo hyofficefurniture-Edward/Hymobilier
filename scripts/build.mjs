@@ -11,7 +11,9 @@ const seoMeta={
  'ressources/cout-projet-ffe-hotelier':{keywords:"cout projet FF&E hotelier, coût FF&E hôtel, postes de dépense FF&E, standardisation mobilier hôtelier, choix des finitions coût"},
  'resources/hotel-ffe-cost-budget-lines':{keywords:'hotel FF&E project cost, FF&E budget breakdown, casegoods cost, hotel furniture standardisation, FF&E finishes cost'},
  "ressources/chaises-restaurant-hotel":{keywords:"chaises restaurant hotel, chaise de restaurant d'hôtel, hauteur d'assise chaise restaurant, chaise empilable hôtel, finitions chaise contract",ogDescription:"Guide de spécification des chaises de restaurant d'hôtel pour architectes et responsables FF&E : assise, stabilité, empilement et finitions."},
- 'resources/hotel-restaurant-chairs':{keywords:'hotel restaurant chairs, restaurant chair seat height, stackable hotel chair, contract chair finishes, hotel restaurant furniture'}
+ 'resources/hotel-restaurant-chairs':{keywords:'hotel restaurant chairs, restaurant chair seat height, stackable hotel chair, contract chair finishes, hotel restaurant furniture'},
+ "ressources/bureaux-chambre-hotel":{keywords:"bureau chambre hôtel, hauteur bureau hôtel, bureau de chambre, prises bureau hôtel, dégagement chaise bureau",ogDescription:"Hauteur, profondeur, prises et dégagement : les quatre décisions à verrouiller avant de commander les bureaux de chambre d'hôtel."},
+ 'resources/hotel-room-desk-height-sockets':{keywords:'hotel room desk, hotel desk height, hotel room desk sockets, desk chair clearance hotel, hotel bedroom desk'}
 };
 const projectRefs=JSON.parse(fs.readFileSync(path.join(root,'src/project-library.json'),'utf8'));
 const assetMap=JSON.parse(fs.readFileSync(path.join(root,'src/asset-map.json'),'utf8'));

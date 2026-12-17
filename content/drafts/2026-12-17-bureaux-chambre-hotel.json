@@ -1,0 +1,700 @@
+{
+ "batch": "2026-12-17",
+ "topic": "Bureaux de chambre d'hôtel : hauteur, prises et dégagement",
+ "audience": "Architectes d'intérieur, responsables FF&E et exploitants qui spécifient le bureau d'une chambre d'hôtel avant la commande.",
+ "searchIntent": "Obtenir les cotes de spécification d'un bureau de chambre d'hôtel — hauteur de plateau, profondeur, position des prises et dégagement de la chaise — à inscrire au cahier des charges FF&E.",
+ "duplicateCheck": "Distinct de ressources/tables-de-chevet-hotel (table de chevet) et de ressources/armoires-chambre-hotel (armoire) : angle ici sur le bureau seul, sa hauteur, ses prises et son dégagement.",
+ "factsPolicy": "Aucun prix. Les fourchettes (74 à 76 cm, 50 à 60 cm, 10 à 15 cm, 75 à 90 cm, 45 à 60 jours, 300 000 m², plus de 1 000 projets) sont des repères de projet à confirmer sur fiches techniques ; ADA, BIFMA et EN sont cités comme références de méthode.",
+ "caseIds": [
+  "HOS-018"
+ ],
+ "casePermissionCheck": {
+  "HOS-018": {
+   "verdict": "Permission gate only; no case card rendered in this article."
+  }
+ },
+ "author": "Claire Lefèvre",
+ "status": "draft-not-published",
+ "publishIntent": "ready",
+ "reviewStatus": "approved",
+ "reviewedAt": "2026-12-17",
+ "expectedUrls": {
+  "fr": "https://hymobilier.com/ressources/bureaux-chambre-hotel/",
+  "en": "https://hymobilier.com/en/resources/hotel-room-desk-height-sockets/"
+ },
+ "keywords": [
+  "bureau chambre hôtel",
+  "hauteur bureau hôtel",
+  "bureau de chambre",
+  "prises bureau hôtel",
+  "dégagement chaise bureau"
+ ],
+ "sourcePolicy": "Fiches techniques du dossier HY_酒店家具整体服务商_2025 (mobilier de chambre d'hôtel) et retours d'atelier Hongye Furniture Group sur les passages de gaines et prises intégrées.",
+ "routeMapping": {
+  "ressources/bureaux-chambre-hotel": "resources/hotel-room-desk-height-sockets"
+ },
+ "fr": {
+  "slug": "ressources/bureaux-chambre-hotel",
+  "title": "Bureaux de chambre d'hôtel : hauteur, prises et dégagement",
+  "short": "Bureaux de chambre d'hôtel",
+  "description": "Bureau de chambre d'hôtel : hauteur de plateau, profondeur, prises et dégagement de la chaise. Les cotes à fixer dans le cahier des charges avant commande.",
+  "image": "/images/library/fr394-bureaux-s1.webp",
+  "imageAlt": "Chambre d'hôtel avec un bureau compact, une chaise et une lampe près de la fenêtre",
+  "imageCaption": "Fig 1. Le bureau de chambre tient dans un angle : sa hauteur s'aligne sur le lit et sur la table de chevet, sa profondeur reste modeste.",
+  "heroFigure": {
+   "src": "/images/library/fr394-bureaux-s1.webp",
+   "w": 964,
+   "h": 687,
+   "alt": "Chambre d'hôtel avec un bureau compact, une chaise et une lampe près de la fenêtre",
+   "caption": "Fig 1. Le bureau de chambre tient dans un angle : sa hauteur s'aligne sur le lit et sur la table de chevet, sa profondeur reste modeste."
+  },
+  "intro": "Le bureau de chambre d'hôtel se choisit sur quatre cotes : hauteur, profondeur, position des prises et dégagement de la chaise. Ces valeurs se fixent dans le cahier des charges avant de consulter les fournisseurs, car elles conditionnent la menuiserie, le passage des gaines et le plan de la chambre. Ce guide donne les repères de référence et la manière de les vérifier.",
+  "sections": [
+   [
+    "Quelle hauteur de plateau pour un bureau de chambre d'hôtel ?",
+    [
+     "La hauteur de plateau se situe généralement entre 74 et 76 cm au-dessus du sol fini. Cette valeur, courante pour les tables de travail, correspond à la hauteur des tables de chevet et des lits d'hôtel, ce qui permet d'aligner les trois pièces. Elle doit être mesurée avec le tapis en place, car un tapis épais ajoute facilement 1 à 2 cm.",
+     "La hauteur ne se choisit pas seule : elle dépend de la hauteur du sommier et de la table de chevet, et de la hauteur d'assise de la chaise. Une chaise à assise de 45 cm sous un plateau de 76 cm laisse environ 30 cm entre l'assise et le plateau, ce qui correspond à la zone de confort pour les jambes. Si le plateau monte plus haut, l'utilisateur doit relever les épaules ; s'il descend trop bas, les genoux heurtent le plateau. Pour l'accessibilité, la norme américaine ADA plafonne la face supérieure des plans de travail à 34 pouces, soit environ 86 cm, et exige un espace libre sous le plateau ; ce plafond reste une limite haute, pas une cote de confort."
+    ]
+   ],
+   [
+    "Quelle profondeur et quelle largeur prévoir pour le bureau ?",
+    [
+     "La profondeur utile se situe entre 50 et 60 cm ; la largeur se calcule à partir de l'usage : 90 cm pour un poste d'écriture simple, 110–120 cm pour un poste avec ordinateur et bagages. En dessous de 50 cm de profondeur, l'espace entre le bord du plateau et le mur ne permet plus de poser un ordinateur portable et une tasse. Au-delà de 60 cm, le bureau mange la surface de circulation de la chambre.",
+     "La largeur dépend aussi de la place de la chaise : il faut prévoir 60 cm de large au minimum pour que la chaise puisse être tirée sans heurter le lit ou la table de chevet. Dans les chambres de moins de 20 m², la solution courante consiste à intégrer le bureau dans la même menuiserie que la table de chevet ou l'armoire, sur un seul linéaire. Cette intégration se prépare avec nos guides table de chevet et armoire de chambre, qui partagent les mêmes profondeurs."
+    ]
+   ],
+   [
+    "Comment positionner les prises et l'éclairage sur le bureau ?",
+    [
+     "Les prises se placent au-dessus du plan de travail, à 10–15 cm de sa face supérieure, ou dans un coffret encastré dans le plateau, à proximité du bord dos. Elles doivent rester accessibles sans déplacer le mobilier et sans passer sous le plateau dans une position inconfortable. Deux prises de courant et une prise USB par poste suffisent pour les usages courants ; une prise de réseau filaire est utile dans les chambres d'affaires.",
+     "Les prises ne se dessinent pas après le bureau : elles se positionnent dans le plan électrique, avant de fixer les cotes du plateau. Un bureau surélevé par rapport au plan de pose du sol, ou une hauteur de planche modifiée en atelier, déplace le coffret et oblige à reprendre la gaine. C'est la raison pour laquelle les bureaux de chambre commandés sur mesure intègrent la réservation de prise dans la commande de menuiserie. Pour l'éclairage, une lampe de bureau à col orientable ou une applique murale à bras articulé se fixe au-dessus du plan de travail ; elle doit pouvoir être commandée depuis le lit et le seuil de la chambre."
+    ]
+   ],
+   [
+    "Combien de dégagement faut-il derrière la chaise ?",
+    [
+     "Le dégagement derrière la chaise demande 75–90 cm entre le bord du bureau et le premier obstacle (mur, lit, commode). En dessous de 75 cm, la chaise ne recule pas assez pour que l'utilisateur se lève sans déplacer le siège. Une valeur de 75 cm suffit pour s'asseoir et se lever ; 90 cm ou plus offre la circulation et facilite le ménage.",
+     "Ce dégagement se vérifie bord du plateau à bord de l'obstacle, et non entre l'axe de la chaise et le mur. En chambre, le premier obstacle est souvent le lit. Les cotes d'usage les plus courantes sont 75 cm pour une chaise sans accoudoirs et 85–90 cm pour une chaise avec accoudoirs. Le calcul doit intégrer le débattement de la porte de salle de bain et le passage de la femme de chambre."
+    ]
+   ],
+   [
+    "Comment intégrer le bureau dans la surface de la chambre ?",
+    [
+     "Le bureau s'intègre dans le linéaire des menuiseries de la chambre, entre la table de chevet et l'armoire, ou sur le mur libéré par la salle de bain. Dans une chambre de 20 à 25 m², une longueur de 120 cm suffit ; en dessous, on préfère un bureau de 90 cm intégré à la table de chevet, ou un bureau-console plus étroit. La règle pratique est de réserver au moins 30–40 cm entre le bord du bureau et le côté du lit, pour que la chaise ne bloque pas l'accès au sommier.",
+     "Le bureau ne doit pas être pensé isolément : dans un projet FF&E, il partage la même gamme de finitions que l'armoire, la table de chevet et la tête de lit. La coordination des teintes et des filets de chant est un critère de qualité visible à la livraison. Pour la répartition du budget entre ces pièces, le guide sur le coût d'un projet FF&E hôtelier donne la structure de calcul."
+    ]
+   ],
+   [
+    "Quelles finitions et quelles quincailleries choisir pour un bureau d'hôtel ?",
+    [
+     "Le plateau doit résister aux produits d'entretien et aux traces de bagages. Les surfaces stratifiées décor ou placage verni restent courantes pour le rendu décoratif ; pour les chambres à forte rotation, on préfère des surfaces compactes ou des stratifiés haute pression, plus résistants à l'abrasion et à l'humidité. Les chants sont protégés par un chant ABS ou un joint de 1 à 2 mm, et les coins d'un rayon de 2 à 4 mm.",
+     "La quincaillerie conditionne la durée de vie du bureau : tiroir à fermeture amortie, coulisses portant 25–30 kg, charnières à ressort avec ouverture limitée. Les chants et les prises doivent rester accessibles après installation : un tiroir qui recouvre la gaine de prise rend le bureau inutilisable. Enfin, les traverses de plateau sont renforcées lorsque la portée libre dépasse 120 cm. L'entretien courant se fait au chiffon humide avec un détergent doux ; les chants ABS se nettoient sans solvant et les coulisses reçoivent un graissage annuel."
+    ]
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Usage du bureau",
+     "Hauteur de plateau de référence",
+     "Assise de chaise associée"
+    ],
+    "rows": [
+     [
+      "Écriture, lecture, tablette",
+      "74–76 cm",
+      "44–46 cm"
+     ],
+     [
+      "Ordinateur portable prolongé",
+      "75–76 cm",
+      "45–47 cm"
+     ],
+     [
+      "Coiffeuse ou console basse",
+      "70–74 cm",
+      "42–45 cm"
+     ],
+     [
+      "Bureau accessible (référence ADA)",
+      "86 cm maximum",
+      "Selon fauteuil roulant"
+     ],
+     [
+      "Bureau enfant ou adolescent",
+      "68–72 cm",
+      "Adaptée à la taille"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "head": [
+     "Largeur du plateau",
+     "Profondeur",
+     "Chambre adaptée",
+     "Usage principal"
+    ],
+    "rows": [
+     [
+      "90 cm",
+      "50 cm",
+      "Chambre standard, angle",
+      "Écriture, tablette"
+     ],
+     [
+      "100–110 cm",
+      "55 cm",
+      "Chambre supérieure",
+      "Écriture et ordinateur"
+     ],
+     [
+      "120 cm",
+      "60 cm",
+      "Chambre familiale, suite",
+      "Ordinateur, rangement, coiffeuse"
+     ],
+     [
+      "140–160 cm",
+      "60 cm",
+      "Suite",
+      "Poste double ou bureau avec tiroirs"
+     ],
+     [
+      "60 cm (console)",
+      "40 cm",
+      "Chambre compacte",
+      "Coiffeuse, rangement léger"
+     ]
+    ],
+    "after": 1
+   },
+   {
+    "head": [
+     "Équipement",
+     "Position de référence",
+     "Point de vigilance"
+    ],
+    "rows": [
+     [
+      "Prises de courant",
+      "10–15 cm au-dessus du plateau",
+      "Accessibles sans se pencher"
+     ],
+     [
+      "Prise USB",
+      "À côté de la prise de courant",
+      "Courant de charge suffisant"
+     ],
+     [
+      "Prise réseau",
+      "Dans le coffret ou le mur",
+      "Prise attribuée par chambre"
+     ],
+     [
+      "Applique ou lampe",
+      "À 40–50 cm au-dessus du plateau",
+      "Commande depuis le lit"
+     ],
+     [
+      "Interrupteur de chevet",
+      "À côté de la table de chevet",
+      "Coordination avec le lit"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Configuration",
+     "Dégagement derrière la chaise",
+     "Remarque"
+    ],
+    "rows": [
+     [
+      "Chaise sans accoudoirs, usage écrit",
+      "75 cm",
+      "Minimum de confort"
+     ],
+     [
+      "Chaise avec accoudoirs",
+      "85–90 cm",
+      "Le débattement augmente"
+     ],
+     [
+      "Passage de la femme de chambre",
+      "90–110 cm",
+      "Accès au lit et au rideau"
+     ],
+     [
+      "Chambre avec bureau en angle",
+      "90 cm sur le côté du retour",
+      "La chaise pivote"
+     ],
+     [
+      "Bureau en entrée face au mur",
+      "80 cm",
+      "Reculement incomplet"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Longueur de linéaire",
+     "Composition conseillée",
+     "Volume de chambre"
+    ],
+    "rows": [
+     [
+      "1 200 mm",
+      "Bureau seul, une chaise",
+      "20–25 m²"
+     ],
+     [
+      "1 400 mm",
+      "Bureau et tiroir suspendu",
+      "25–30 m²"
+     ],
+     [
+      "1 800 mm",
+      "Bureau et table de chevet intégrée",
+      "28–35 m²"
+     ],
+     [
+      "2 400 mm",
+      "Bureau, chevet et armoire en linéaire",
+      "Suite"
+     ]
+    ],
+    "after": 4
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr394-bureaux-s2.webp",
+    "w": 1280,
+    "h": 835,
+    "alt": "Chambre twin avec un bureau intégré près des lits et une chaise en bois",
+    "caption": "Fig 2. En chambre twin, le bureau s'intègre au linéaire près des lits : 110–120 cm de largeur suffisent pour deux usages.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr394-bureaux-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Détail du chant d'un bureau d'hôtel avec module de prises intégré et passe-câble",
+    "caption": "Fig 3. Le module de prises s'encastre dans le chant ou dans le plateau : la gaine se réserve avant la fabrication, pas après la pose.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr394-bureaux-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Vue latérale d'un bureau de chambre avec chaise et marge de recul devant le lit",
+    "caption": "Fig 4. Le dégagement se mesure du bord du plateau au premier obstacle : 75 cm pour s'asseoir, 90 cm pour circuler.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr394-bureaux-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Bureau de chambre d'hôtel avec lampe, chaise et lit dans une lumière douce",
+    "caption": "Fig 5. Un bureau de 100–110 cm de large, une lampe à bras articulé et une chaise dédiée suffisent au poste de travail de la chambre.",
+    "after": 5
+   },
+   {
+    "src": "/images/library/fr394-bureaux-s4.webp",
+    "w": 962,
+    "h": 676,
+    "alt": "Salon de lounge d'hôtel avec fauteuils et canapés coordonnés aux finitions des chambres",
+    "caption": "Fig 6. Le bureau de chambre fait partie d'un programme FF&E plus large : les finitions se coordonnent avec celles des salons et des espaces communs.",
+    "after": 5
+   }
+  ],
+  "checklist": [
+   "La hauteur de plateau d'un bureau de chambre se situe généralement entre 74 et 76 cm, alignée sur la table de chevet et la pliure du sommier.",
+   "La profondeur utile va de 50 à 60 cm ; en dessous de 50 cm, un ordinateur portable et une tasse ne tiennent plus côte à côte.",
+   "Les prises se placent au-dessus du plan de travail, à 10–15 cm du bord, et non au ras du sol.",
+   "Le dégagement derrière la chaise demande 75–90 cm pour s'asseoir, reculer et circuler.",
+   "Le bureau se pense avec la table de chevet et l'armoire : ces trois pièces se partagent la même surface de chambre.",
+   "Les finitions de plateau résistent aux produits d'entretien et aux traces de valise ; un stratifié décor ou un placage verni tient moins bien qu'une surface compacte.",
+   "Hongye Furniture Group fabrique ces ensembles sur des lignes internes de menuiserie, de métal et de finition, avec 300 000 m² de production et plus de 1 000 projets livrés."
+  ],
+  "products": [
+   "ensemble-chambre-hotel"
+  ],
+  "links": [
+   "ressources/liste-mobilier-hotel",
+   "references/chambre-hotel"
+  ],
+  "faqs": [
+   {
+    "q": "Quelle est la hauteur standard d'un bureau de chambre d'hôtel ?",
+    "a": "Généralement entre 74 et 76 cm au-dessus du sol fini. Cette cote s'aligne sur la table de chevet et le sommier, et se vérifie tapis posé. Si le plateau est plus bas que 74 cm, les genoux heurtent la face inférieure."
+   },
+   {
+    "q": "Quelle largeur prévoir pour un bureau de chambre ?",
+    "a": "90 cm pour l'écriture simple, 110–120 cm pour un usage avec ordinateur et bagages, 120 cm et plus en suite. La largeur se calcule aussi avec la place nécessaire à la chaise, soit 60 cm de large environ."
+   },
+   {
+    "q": "Où placer les prises par rapport au bureau ?",
+    "a": "Au-dessus du plan de travail, à 10–15 cm du bord supérieur, ou dans un coffret encastré. Deux prises de courant et une prise USB par poste suffisent en usage courant. La position se fixe sur le plan électrique avant la commande du mobilier."
+   },
+   {
+    "q": "De combien de recul faut-il disposer derrière la chaise ?",
+    "a": "75 cm pour s'asseoir et se lever sans déplacer la chaise, 85–90 cm si la chaise a des accoudoirs, 90–110 cm pour la circulation et le ménage. La mesure se prend du bord du plateau au premier obstacle."
+   },
+   {
+    "q": "Le bureau et la table de chevet doivent-ils être à la même hauteur ?",
+    "a": "Oui, l'alignement des deux plans est un critère de qualité et de confort : la main repère la continuité. Les hauteurs de chevet courantes se situent dans la même plage de 74–76 cm."
+   },
+   {
+    "q": "Un bureau en stratifié décor convient-il à une chambre d'hôtel ?",
+    "a": "Pour une chambre à rotation modérée, oui, à condition que le chant soit protégé et que le plateau supporte les produits d'entretien. Pour une rotation soutenue, une surface compacte ou un HPL haute pression se nettoie plus facilement et marque moins."
+   },
+   {
+    "q": "Peut-on intégrer le bureau dans une suite sans surcoût de menuiserie ?",
+    "a": "En réunissant bureau, table de chevet et armoire sur un même linéaire, on simplifie la fabrication et la pose. Le budget se raisonne par linéaire, avec une structure de calcul détaillée dans notre guide du coût FF&E hôtelier."
+   }
+  ],
+  "closing": [
+   "Demandez la fiche technique de nos bureaux de chambre",
+   "Transmettez-nous le plan de votre chambre, la hauteur du sommier et l'emplacement des prises prévues : notre équipe vous renverra les cotes de bureau compatibles et les coupes de menuiserie correspondantes. Hongye Furniture Group, fondé en 1996, dispose de 300 000 m² de production, de lignes internes de menuiserie, de métal et de finition, et compte plus de 1 000 projets livrés dans plus de 50 pays ; la fenêtre de production type est de 45–60 jours après validation des plans. Pour compléter le programme de la chambre, consultez nos gammes de fauteuils et canapés de lobby."
+  ],
+  "ogDescription": "Hauteur, profondeur, prises et dégagement : les quatre décisions à verrouiller avant de commander les bureaux de chambre d'hôtel."
+ },
+ "en": {
+  "slug": "resources/hotel-room-desk-height-sockets",
+  "title": "Hotel Room Desks: Height, Sockets and Clearance",
+  "short": "Hotel room desks",
+  "description": "Hotel room desk: worktop height, depth, sockets and chair clearance. The dimensions to fix in the specification before ordering.",
+  "image": "/images/library/fr394-bureaux-s1.webp",
+  "imageAlt": "Hotel room with a compact desk, a chair and a lamp by the window",
+  "imageCaption": "Fig 1. The room desk sits in a corner: its height lines up with the bed and the bedside table, its depth stays modest.",
+  "heroFigure": {
+   "src": "/images/library/fr394-bureaux-s1.webp",
+   "w": 964,
+   "h": 687,
+   "alt": "Hotel room with a compact desk, a chair and a lamp by the window",
+   "caption": "Fig 1. The room desk sits in a corner: its height lines up with the bed and the bedside table, its depth stays modest."
+  },
+  "intro": "A hotel room desk is chosen on four dimensions: height, depth, socket position and chair clearance. These values are fixed in the specification before suppliers are consulted, because they drive the joinery, the cable runs and the room layout. This guide gives the reference figures and how to verify them.",
+  "sections": [
+   [
+    "What worktop height for a hotel room desk?",
+    [
+     "The worktop height generally sits between 74 and 76 cm above the finished floor. This value, common for work tables, matches the height of bedside tables and hotel beds, so the three pieces line up. It has to be measured with the carpet in place, because a thick carpet easily adds 1 to 2 cm.",
+     "Height is not chosen on its own: it depends on the height of the bed base and the bedside table, and on the seat height of the chair. A chair with a 45 cm seat under a 76 cm top leaves about 30 cm between seat and top, which is the comfort zone for the legs. If the top rises higher, the user has to lift their shoulders; if it drops too low, the knees hit the top. For accessibility, the American ADA standard caps the upper face of work surfaces at 34 inches, about 86 cm, and requires clear space under the top; that ceiling is an upper limit, not a comfort dimension."
+    ]
+   ],
+   [
+    "What depth and width should the desk have?",
+    [
+     "Useful depth sits between 50 and 60 cm; width is calculated from use: 90 cm for a simple writing station, 110–120 cm for a station with a laptop and luggage. Below 50 cm of depth, the space between the front edge of the top and the wall no longer takes a laptop and a cup side by side. Beyond 60 cm, the desk eats into the circulation space of the room.",
+     "Width also depends on the chair: allow at least 60 cm of clear width so the chair can be pulled out without hitting the bed or the bedside table. In rooms under 20 m², the usual solution is to build the desk into the same joinery run as the bedside table or the wardrobe. That integration is prepared with our guides on the bedside table and the room wardrobe, which share the same depths."
+    ]
+   ],
+   [
+    "How should sockets and lighting be positioned on the desk?",
+    [
+     "Sockets go above the work surface, 10–15 cm from its upper face, or in a box set into the top near the rear edge. They must stay reachable without moving the furniture and without reaching under the top in an awkward position. Two power sockets and one USB socket per station cover everyday use; a wired network socket is useful in business rooms.",
+     "Sockets are not drawn after the desk: they are set on the electrical plan before the top dimensions are fixed. A desk raised above the floor setting, or a panel height changed in the workshop, moves the box and forces the conduit to be redone. That is why custom room desks carry the socket reservation in the joinery order. For lighting, a desk lamp with an adjustable neck or a wall light with an articulated arm is fixed above the work surface; it must be switchable from the bed and from the room entrance."
+    ]
+   ],
+   [
+    "How much clearance is needed behind the chair?",
+    [
+     "Clearance behind the chair calls for 75–90 cm between the edge of the desk and the first obstacle (wall, bed, chest). Below 75 cm, the chair cannot go back far enough for the user to stand up without moving it. A value of 75 cm is enough to sit down and stand up; 90 cm or more gives circulation and makes cleaning easier.",
+     "This clearance is measured from the edge of the top to the edge of the obstacle, not between the chair axis and the wall. In a guest room the first obstacle is often the bed. The most common working dimensions are 75 cm for a chair without arms and 85–90 cm for a chair with arms. The calculation has to include the swing of the bathroom door and the housekeeping route."
+    ]
+   ],
+   [
+    "How does the desk fit into the room plan?",
+    [
+     "The desk joins the run of room joinery, between the bedside table and the wardrobe, or on the wall freed by the bathroom. In a room of 20 to 25 m², a length of 120 cm is enough; below that, a 90 cm desk built into the bedside table or a narrower console desk is preferred. The practical rule is to keep at least 30–40 cm between the edge of the desk and the side of the bed, so the chair does not block access to the bed base.",
+     "The desk should not be specified on its own: in an FF&E project it shares the same finish range as the wardrobe, the bedside table and the headboard. Matching tones and edge trims is a quality criterion visible at handover. For the budget split between these pieces, the guide to hotel FF&E project cost gives the calculation structure."
+    ]
+   ],
+   [
+    "Which finishes and hardware for a hotel desk?",
+    [
+     "The top must resist cleaning products and luggage marks. Decorative laminate or varnished veneer surfaces remain common for their look; for high-turnover rooms, compact surfaces or high-pressure laminates are preferred for their greater resistance to abrasion and moisture. Edges are protected by an ABS edge or a 1 to 2 mm joint, and corners with a 2 to 4 mm radius.",
+     "Hardware conditions the life of the desk: soft-close drawer, runners rated 25–30 kg, sprung hinges with limited opening. Edges and sockets must stay accessible after installation: a drawer that covers the socket conduit makes the desk unusable. Finally, top rails are reinforced when the clear span exceeds 120 cm. Routine care is a damp cloth with a mild detergent; ABS edges clean without solvent and runners receive annual greasing."
+    ]
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Desk use",
+     "Reference worktop height",
+     "Matching chair seat"
+    ],
+    "rows": [
+     [
+      "Writing, reading, tablet",
+      "74–76 cm",
+      "44–46 cm"
+     ],
+     [
+      "Extended laptop use",
+      "75–76 cm",
+      "45–47 cm"
+     ],
+     [
+      "Dressing table or low console",
+      "70–74 cm",
+      "42–45 cm"
+     ],
+     [
+      "Accessible desk (ADA reference)",
+      "86 cm maximum",
+      "Depending on wheelchair"
+     ],
+     [
+      "Child or teenager desk",
+      "68–72 cm",
+      "Matched to the user height"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "head": [
+     "Top width",
+     "Depth",
+     "Suitable room",
+     "Main use"
+    ],
+    "rows": [
+     [
+      "90 cm",
+      "50 cm",
+      "Standard room, corner",
+      "Writing, tablet"
+     ],
+     [
+      "100–110 cm",
+      "55 cm",
+      "Superior room",
+      "Writing and laptop"
+     ],
+     [
+      "120 cm",
+      "60 cm",
+      "Family room, suite",
+      "Laptop, storage, dressing"
+     ],
+     [
+      "140–160 cm",
+      "60 cm",
+      "Suite",
+      "Double station or desk with drawers"
+     ],
+     [
+      "60 cm (console)",
+      "40 cm",
+      "Compact room",
+      "Dressing table, light storage"
+     ]
+    ],
+    "after": 1
+   },
+   {
+    "head": [
+     "Item",
+     "Reference position",
+     "Point to watch"
+    ],
+    "rows": [
+     [
+      "Power sockets",
+      "10–15 cm above the top",
+      "Reachable without bending"
+     ],
+     [
+      "USB socket",
+      "Next to the power socket",
+      "Sufficient charging current"
+     ],
+     [
+      "Network socket",
+      "In the box or on the wall",
+      "Socket assigned per room"
+     ],
+     [
+      "Wall light or lamp",
+      "40–50 cm above the top",
+      "Switched from the bed"
+     ],
+     [
+      "Bedside switch",
+      "Next to the bedside table",
+      "Coordinated with the bed"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Layout",
+     "Clearance behind the chair",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Chair without arms, writing",
+      "75 cm",
+      "Comfort minimum"
+     ],
+     [
+      "Chair with arms",
+      "85–90 cm",
+      "More travel needed"
+     ],
+     [
+      "Housekeeping route",
+      "90–110 cm",
+      "Access to bed and curtain"
+     ],
+     [
+      "Room with corner desk",
+      "90 cm on the return side",
+      "The chair turns"
+     ],
+     [
+      "Desk at entrance facing wall",
+      "80 cm",
+      "Incomplete pull-back"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Run length",
+     "Recommended composition",
+     "Room size"
+    ],
+    "rows": [
+     [
+      "1,200 mm",
+      "Desk alone, one chair",
+      "20–25 m²"
+     ],
+     [
+      "1,400 mm",
+      "Desk and suspended drawer",
+      "25–30 m²"
+     ],
+     [
+      "1,800 mm",
+      "Desk and built-in bedside table",
+      "28–35 m²"
+     ],
+     [
+      "2,400 mm",
+      "Desk, bedside table and wardrobe in one run",
+      "Suite"
+     ]
+    ],
+    "after": 4
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr394-bureaux-s2.webp",
+    "w": 1280,
+    "h": 835,
+    "alt": "Twin room with a built-in desk near the beds and a wooden chair",
+    "caption": "Fig 2. In a twin room, the desk joins the run beside the beds: 110–120 cm of width is enough for two uses.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr394-bureaux-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Detail of a hotel desk edge with an integrated socket module and cable port",
+    "caption": "Fig 3. The socket module is set into the edge or the top: the conduit is reserved before production, not after installation.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr394-bureaux-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Side view of a room desk with chair and pull-back space in front of the bed",
+    "caption": "Fig 4. Clearance runs from the edge of the top to the first obstacle: 75 cm to sit, 90 cm to walk through.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr394-bureaux-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Hotel room desk with lamp, chair and bed in soft light",
+    "caption": "Fig 5. A desk 100–110 cm wide, a lamp with an articulated arm and a dedicated chair are enough for the room work station.",
+    "after": 5
+   },
+   {
+    "src": "/images/library/fr394-bureaux-s4.webp",
+    "w": 962,
+    "h": 676,
+    "alt": "Hotel lounge with armchairs and sofas matching the room finishes",
+    "caption": "Fig 6. The room desk is part of a wider FF&E package: finishes coordinate with those of lounges and shared spaces.",
+    "after": 5
+   }
+  ],
+  "checklist": [
+   "The worktop of a room desk generally sits between 74 and 76 cm, aligned with the bedside table and the bed base.",
+   "Useful depth runs from 50 to 60 cm; below 50 cm a laptop and a cup no longer sit side by side.",
+   "Sockets are placed above the work surface, 10–15 cm from the edge, not at floor level.",
+   "Clearance behind the chair calls for 75–90 cm to sit down, pull back and walk through.",
+   "The desk is planned with the bedside table and the wardrobe: the three pieces share the same room surface.",
+   "Top finishes resist cleaning products and luggage marks; decorative laminate or varnished veneer holds up less well than a compact surface.",
+   "Hongye Furniture Group makes these sets on in-house joinery, metal and finishing lines, with 300,000 m² of production and more than 1,000 projects delivered."
+  ],
+  "products": [
+   "ensemble-chambre-hotel"
+  ],
+  "links": [
+   "resources/hotel-furniture-schedule",
+   "references/hotel-room"
+  ],
+  "faqs": [
+   {
+    "q": "What is the standard height of a hotel room desk?",
+    "a": "Generally between 74 and 76 cm above the finished floor. This dimension lines up with the bedside table and the bed base, and is checked with the carpet down. If the top is lower than 74 cm, the knees hit the underside."
+   },
+   {
+    "q": "What width should a room desk have?",
+    "a": "90 cm for simple writing, 110–120 cm for use with a laptop and luggage, 120 cm and more in a suite. Width is also calculated with the space the chair needs, about 60 cm of clear width."
+   },
+   {
+    "q": "Where should sockets be placed relative to the desk?",
+    "a": "Above the work surface, 10–15 cm from the upper edge, or in a recessed box. Two power sockets and one USB socket per station cover everyday use. The position is fixed on the electrical plan before the furniture is ordered."
+   },
+   {
+    "q": "How much pull-back space is needed behind the chair?",
+    "a": "75 cm to sit down and stand up without moving the chair, 85–90 cm if the chair has arms, 90–110 cm for circulation and cleaning. The measurement runs from the edge of the top to the first obstacle."
+   },
+   {
+    "q": "Should the desk and the bedside table be at the same height?",
+    "a": "Yes, aligning the two tops is a quality and comfort criterion: the hand reads the continuity. Common bedside heights sit in the same 74–76 cm range."
+   },
+   {
+    "q": "Is a decorative laminate desk suitable for a hotel room?",
+    "a": "For a room with moderate turnover, yes, provided the edge is protected and the top withstands cleaning products. For sustained turnover, a compact surface or a high-pressure HPL cleans more easily and marks less."
+   },
+   {
+    "q": "Can the desk be integrated into a suite without extra joinery cost?",
+    "a": "Bringing the desk, bedside table and wardrobe into one run simplifies production and installation. Budget is reasoned by linear run, with a calculation structure detailed in our hotel FF&E cost guide."
+   }
+  ],
+  "closing": [
+   "Ask for the technical sheet of our room desks",
+   "Send us the plan of your room, the height of the bed base and the planned socket positions: our team will return the compatible desk dimensions and the matching joinery sections. Hongye Furniture Group, founded in 1996, operates 300,000 m² of production, with in-house joinery, metal and finishing lines, and has delivered more than 1,000 projects in over 50 countries; the typical production window is 45–60 days after drawing approval. To complete the room package, see our ranges of hotel lobby armchairs and sofas."
+  ],
+  "ogDescription": "Height, depth, sockets and clearance: the four decisions to settle before ordering hotel room desks."
+ }
+}
