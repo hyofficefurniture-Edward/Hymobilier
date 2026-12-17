@@ -1463,6 +1463,322 @@
       "visibility": "public"
     },
     {
+      "id": "ressources/tables-de-chevet-hotel",
+      "source": "https://hymobilier.com/ressources/tables-de-chevet-hotel/",
+      "title": "Tables de chevet d'hôtel : hauteur, prises et dégagement",
+      "summary": "Une hauteur de 550–650 mm alignée sur le matelas, une prise à 300 mm du sol et un dégagement de 600 mm minimum : ce sont ces trois cotes, et non le dessin de la façade, qui décident si une **table de chevet d'hôtel** reste agréable pendant toute la durée d'exploitation. Le chevet se lit au cahier des charges comme un lot technique : géométrie, alimentation, dégagements et preuves de finition. Voici les valeurs à écrire avant de valider le plan de chambre.",
+      "sections": [
+        [
+          "Quelle hauteur choisir pour une table de chevet d'hôtel ?",
+          [
+            "La hauteur d'une table de chevet d'hôtel se tient couramment à 550–650 mm, mesurée au plateau une fois le matelas posé. Alignée sur le dessus de la literie, elle permet de poser livre, verre et téléphone sans se lever. En dessous, les objets glissent vers le lit ; au-delà, le plateau arrive à hauteur d'épaule et gêne la lecture couchée.",
+            "La cote se prend sur le matelas réellement spécifié, pas sur une valeur de catalogue. Un matelas plus épais que la référence décale le dessus de 30 à 50 mm et fait sortir le plateau de la fourchette. C'est pourquoi le plan de détail indique les deux hauteurs, celle du sommier et celle du matelas, avec le plateau du chevet aligné sur la seconde.",
+            "La hauteur se combine avec l'usage de la chambre. En chambre standard, le plateau suit le matelas ; en suite avec lit plus haut, il remonte dans la même fourchette. Une chambre accessible relève du plan d'accessibilité approuvé du projet : les valeurs courantes ne s'y copient pas telles quelles.",
+            "Ces valeurs constituent des points de départ de plan, à confirmer sur une chambre témoin avec le mobilier et la literie réels. La [profondeur des meubles de chambre](https://hymobilier.com/ressources/profondeur-meubles-chambre/) reprend la même logique de cote utile pour les autres éléments."
+          ]
+        ],
+        [
+          "Où placer les prises et les points de courant du chevet ?",
+          [
+            "La prise d'une table de chevet d'hôtel se cote à 300 mm du sol fini, sur le plan électrique validé et non d'après le croquis de façade. Cette position libère le plateau pour les objets du guest et laisse passer le chariot d'étage. Plus haut, derrière le tiroir, elle devient inaccessible et oblige à déplacer le meuble.",
+            "La cote s'entend depuis le sol fini, moquette comprise, et non depuis le sommier. Le plan électrique et le plan de menuiserie doivent afficher la même origine : sol fini pour la prise, dessus de matelas pour le plateau. Un décalage de quelques millimètres entre les deux documents suffit à faire tomber la prise derrière un tiroir. Faites contresigner les deux plans par l'électricien et le menuisier avant la découpe.",
+            "Le nombre de points suit l'usage de la chambre. Deux prises et un port de charge partagé couvrent couramment une table de chevet double ; une chambre d'affaires ajoute un point de données. Les câbles passent par une réservation arrière plutôt que par une traversée du plateau. Les travaux électriques suivent le code en vigueur dans la juridiction du projet ; la [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) en décrit le champ, l'ingénieur projet l'appliquant.",
+            "Les valeurs de position se répètent une seule fois dans le dossier, texte, tableau et FAQ, pour éviter les écarts d'interprétation entre lots."
+          ]
+        ],
+        [
+          "Quel dégagement prévoir autour de la table de chevet ?",
+          [
+            "Le dégagement entre le lit et une table de chevet d'hôtel reste à 600 mm minimum, mesuré mobilier posé, tiroir ouvert et guest assis au bord du lit. Cette cote permet d'ouvrir le tiroir sans heurter le matelas, de passer entre deux lits jumeaux et de laisser le personnel accéder à la prise.",
+            "Le dégagement se vérifie dans l'état le plus défavorable : tiroir ouvert à pleine course, valise posée près du lit, deux lits écartés au maximum. Un plan de chambre vide donne toujours 50 à 100 mm de plus que la réalité. Sur une table à abattant, la course de l'abattant se réserve en plus du dégagement statique.",
+            "La relation avec la porte d'entrée compte autant que la cote locale. Un chevet placé derrière la porte impose de franchir le seuil avant d'y accéder ; mieux vaut l'adosser au mur latéral. Les dispositions accessibles relèvent du plan d'accessibilité approuvé ; les [ADA Accessibility Standards](https://www.access-board.gov/ada/) en décrivent le champ sans se substituer au bureau d'études."
+          ]
+        ],
+        [
+          "Comment répartir tiroirs, niche et plateau ?",
+          [
+            "La répartition d'une table de chevet d'hôtel se règle sur 500–600 mm de largeur, 400–450 mm de profondeur et un tiroir haut de 120–160 mm. Le plateau reste libre pour les effets personnels ; le tiroir reçoit les petits objets et une niche basse accueille les chaussons. Un tiroir plus haut masque la prise à 300 mm du sol.",
+            "La profondeur se juge sur l'usage. Au bas de la fourchette, le chevet reste discret dans une chambre étroite et le tiroir glisse sans effort ; en haut, un verre et un livre tiennent côte à côte sur le plateau. Au-delà, le meuble empiète sur le dégagement de 600 mm sans gain réel. La largeur suit le même raisonnement et se tient dans la fourchette de 500–600 mm, en chambre standard comme en suite.",
+            "Les ferrures se spécifient par nombre de cycles, avec un rapport qui nomme le modèle de série, le laboratoire et la date ; les [BIFMA standards](https://www.bifma.org/page/standardsoverview) donnent une référence de méthode, à condition que le rapport porte sur le modèle livré. Un rapport portant sur un produit voisin ne couvre pas la glissière livrée. La [liste de mobilier d'hôtel](https://hymobilier.com/ressources/liste-mobilier-hotel/) sert de base de comparaison entre offres, en gardant une seule profondeur par type de chambre."
+          ]
+        ],
+        [
+          "Quels matériaux et finitions pour un usage hôtelier intensif ?",
+          [
+            "Pour un usage hôtelier intensif, la table de chevet se spécifie sur un panneau de 16–20 mm et une finition dont la classe d'abrasion est nommée. Un stratifié haute pression supporte le frottement quotidien et la reprise humide ; un placage bois exige un entretien défini et un protocole de retouche. La tenue du plateau se juge sur la tranche.",
+            "La réaction au feu se traite avec le bureau d'études, en même temps que panneau, finition et colle : un panneau conforme ne suffit pas si le placage ou l'adhésif ne l'est pas. Le [CSTB](https://www.cstb.fr/) publie les référentiels utiles à cette vérification en France, et les essais se commandent par une méthode nommée, avec laboratoire et date sur le rapport. La qualité de l'air intérieur entre dans le même dossier : une finition certifiée [GREENGUARD](https://www.ul.com/services/greenguard-certification) simplifie la validation à la remise, à condition que le certificat corresponde au produit exact du lot.",
+            "Les bords et les angles reçoivent la même attention que le plateau. Un chant thermoplastique bien appliqué évite l'écaillage sur les angles de tiroir, première zone d'usure en chambre d'hôtel. Hongye Furniture Group travaille ses menuiseries sur des lignes internes, avec contrôle dimensionnel en fin de ligne. Les échantillons contresignés restent la seule preuve opposable : la finition vue en showroom peut venir d'une autre collection."
+          ]
+        ],
+        [
+          "Comment rédiger la clause technique du cahier des charges ?",
+          [
+            "La clause technique sépare la géométrie, l'alimentation et la preuve. Écrivez la hauteur du plateau en 550–650 mm alignée sur le matelas posé, la prise en 300 mm du sol fini, le dégagement en 600 mm minimum, la largeur en 500–600 mm et la profondeur en 400–450 mm. Nommez le panneau, la finition, la glissière et exigez un échantillon contresigné.",
+            "Évitez les formules vagues comme « aspect bois » ou « style hôtelier » : elles laissent place à un substitut là où un matériau était attendu. Chaque valeur n'apparaît qu'une fois dans le dossier, texte, tableau et FAQ, pour éviter les écarts d'interprétation entre le lot de menuiserie et le lot électrique. Le [cahier des charges FF&E structuré](https://hymobilier.com/ressources/cahier-des-charges-ffe-appel-offres-hotelier/) montre comment découper ces volumes en lots opposables.",
+            "La vérification se fait en chambre témoin : hauteur mesurée au matelas posé, prise à 300 mm du sol, tiroir ouvert à pleine course, dégagement mesuré au sol fini, tache nettoyée sur l'échantillon. Cette étape précède la commande de la série et se répète après livraison des premiers chevets. Le délai de production se situe généralement dans une fenêtre de 45 à 60 jours après validation des échantillons et des plans cotés, transport et pose en sus. Conservez le plan témoin avec le dossier de recette."
+          ]
+        ]
+      ],
+      "checklist": [
+        "La hauteur d'une table de chevet d'hôtel se tient couramment à 550–650 mm, alignée sur le dessus du matelas posé.",
+        "La prise du chevet se cote à 300 mm du sol fini, sur le plan électrique validé et non sur le croquis de façade.",
+        "Le dégagement entre le lit et le chevet reste à 600 mm minimum, mesuré mobilier posé et table ouverte.",
+        "La largeur d'un chevet se tient à 500–600 mm et sa profondeur à 400–450 mm en chambre standard.",
+        "Un tiroir haut de 120–160 mm laisse la place à la prise sans la masquer derrière la façade.",
+        "Point différenciant : c'est la hauteur du matelas posé, et non celle du sommier seul, qui décide si le plateau du chevet tombe à la bonne hauteur ; un matelas plus épais de 30 à 50 mm décale toute la lecture de la chambre."
+      ],
+      "questions": [],
+      "scope": "ressources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/ressources/liste-mobilier-hotel/",
+        "https://hymobilier.com/collections/ensemble-chambre-hotel/",
+        "https://hymobilier.com/collections/buffet-rangement/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
+      "id": "ressources/cout-projet-ffe-hotelier",
+      "source": "https://hymobilier.com/ressources/cout-projet-ffe-hotelier/",
+      "title": "Coût d'un projet FF&E hôtelier : postes de dépense et leviers d'optimisation",
+      "summary": "Ventiler le coût d'un projet FF&E hôtelier par postes permet de décider avant la commande, pas après. Casegoods, assises, luminaires, transport et pose forment cinq lignes qu'il faut lire séparément : deux offres au total proche cachent souvent des alcances très différentes. Voici la ventilation et les leviers à activer au stade de la spécification.",
+      "sections": [
+        [
+          "Comment se ventile le coût d'un projet FF&E hôtelier ?",
+          [
+            "Le coût d'un projet FF&E hôtelier se répartit couramment en cinq postes : casegoods 40 à 50 %, assises 20 à 30 %, luminaires 8 à 15 %, transport 5 à 10 % et pose 8 à 15 % du budget mobilier. Ces parts sont des repères de départ, pas des règles : elles varient avec le standing de l'établissement et le nombre de clés. Lire chaque ligne séparément évite de comparer des totaux qui n'incluent pas le même travail.",
+            "La ventilation commence par le plan de chambre type. On y compte les casegoods — tête de lit, table de chevet, bureau, armoire, banquette — puis les assises et les luminaires par zone. Le transport et la pose s'ajoutent ensuite comme lignes propres, avec leur base de calcul : nombre de colis, volume, nombre de points de montage. Une offre qui les fond dans le prix du meuble rend la comparaison impossible.",
+            "Le nombre de clés multiplie la chambre type, mais il ne multiplie pas toutes les lignes de la même façon. Le transport croît avec le volume, la pose avec le nombre de points d'ancrage, les finitions avec la surface traitée. C'est cette différence de comportement qui rend la ventilation utile : elle montre quel poste réagira le plus à une décision de spécification.",
+            "Les parts du tableau servent de point de départ à un dossier de budget, à confirmer avec la liste de mobilier validée. Le cahier des charges FF&E structuré montre comment découper ces volumes en lots opposables."
+          ]
+        ],
+        [
+          "Quels éléments composent le poste casegoods ?",
+          [
+            "Le poste casegoods regroupe les meubles menuisés fixes ou semi-fixes de la chambre et des parties communes : tête de lit, chevet, bureau, armoire, banquette et habillage. Il pèse couramment 40 à 50 % du budget mobilier et concentre l'essentiel des décisions de finition. Le traiter comme un bloc unique masque les pièces qui coûtent le plus et celles où une simplification reste sans effet.",
+            "Chaque pièce se ventile ensuite en panneau, chant, quincaillerie et finition. Le panneau fixe la stabilité, le chant la tenue à l'usage, la quincaillerie le nombre de cycles et la finition la classe d'abrasion. Une tête de lit habillée de chape et une tête de lit en stratifié ne se valent pas sur ces quatre lignes, même si le dessin est identique au plan.",
+            "La répétition joue en faveur du budget. Une chambre type déclinée à l'identique sur tout l'étage permet de lancer une seule série de découpe et un seul réglage de quincaillerie. Changer la profondeur d'une armoire sur quelques chambres seulement casse cette série et ajoute des frais de configuration sans gain d'usage pour le guest.",
+            "La liste de mobilier d'hôtel sert de base commune pour nommer ces éléments avant de demander les offres. Une même nomenclature évite qu'un poste soit coté deux fois ou oublié."
+          ]
+        ],
+        [
+          "Comment les assises et les luminaires pèsent-ils sur le budget ?",
+          [
+            "Les assises représentent couramment 20 à 30 % du budget et les luminaires 8 à 15 %. Ces deux postes se comportent différemment : l'assise coûte surtout par le tissu, la mousse et la main-d'œuvre de tapisserie, tandis que le luminaire coûte par le point lumineux et son intégration. Les traiter ensemble dans une même ligne empêche de voir lequel des deux réagira à une décision de spécification.",
+            "Pour les assises, le nombre de sièges et la classe d'abrasion du tissu dominent. Un tissu contractuel avec classe nommée et protocole de nettoyage défini tient mieux à l'usage intensif qu'un tissu résidentiel, sans pour autant imposer le même choix dans toutes les zones. Le lobby, le restaurant et la chambre n'ont pas la même exposition : c'est par zone qu'il faut spécifier, pas par projet entier.",
+            "Pour les luminaires, le coût vient surtout du nombre de points et de leur intégration au mobilier. Une applique de chevet intégrée à la tête de lit impose un passage de câble et un réglage en atelier ; une applique posée au mur se traite dans un autre lot. Le plan électrique et le plan de menuiserie doivent afficher la même origine de cote, sinon le point lumineux finit derrière un panneau.",
+            "La spécification se fixe zone par zone : un tissu et un point lumineux par chevet en chambre standard, un tissu distinct sur la même série de siège en suite, une classe d'abrasion nommée pour le lobby, un protocole de nettoyage pour le restaurant et des points alignés sur le plan électrique dans le couloir. Ces deux postes se compareront plus facilement avec une série d'assises contractuelles dont la référence est unique par zone."
+          ]
+        ],
+        [
+          "Quel poids ont le transport et la pose dans le budget ?",
+          [
+            "Le transport représente couramment 5 à 10 % du budget et la pose 8 à 15 %. Ces deux lignes sont les plus souvent fusionnées dans le total d'une offre. Les garder séparées permet de voir si une différence de prix vient du meuble lui-même ou de la logistique et du montage, deux réalités qui ne répondent pas aux mêmes leviers.",
+            "Le transport se calcule sur le volume et le nombre de colis, pas sur le nombre de chambres. Un meuble livré monté occupe plus de place et coûte plus cher au colis ; un meuble livré démonté réduit le volume mais augmente les heures de pose. Le bon arbitrage dépend de l'accès au site, de la largeur des couloirs et de la présence d'un ascenseur — des données de chantier à relever avant la commande.",
+            "La pose, elle, suit le nombre de points d'ancrage et les contraintes de l'exploitation. Une intervention en hôtel ouvert demande des créneaux courts et un montage silencieux, ce qui augmente la main-d'œuvre. Un bâtiment neuf permet une séquence continue. Ces deux situations ne se chiffrent pas de la même manière, et la ventilation doit le dire.",
+            "La check-list de mobilier d'hôtel aide à recenser les points de montage avant de demander une offre de pose."
+          ]
+        ],
+        [
+          "Comment la standardisation réduit-elle le coût d'un FF&E ?",
+          [
+            "La standardisation réduit le coût d'un FF&E en répétant une seule définition de pièce sur tout le projet : même panneau, même chant, même quincaillerie, même finition. Elle agit sur les postes casegoods et assises sans toucher au programme — le nombre de chambres et de sièges reste identique. C'est le levier le plus direct au stade de la spécification, avant que les séries de découpe ne soient lancées.",
+            "Concrètement, on fixe un nombre limité de largeurs et de profondeurs pour les casegoods. Une chambre type et une suite peuvent partager la même table de chevet et le même bureau ; seule la tête de lit change. Ce choix réduit les réglages de machine et les risques d'erreur de découpe. Il simplifie aussi la pose, car les points d'ancrage se répètent à la même cote.",
+            "La standardisation ne veut pas dire uniformité visuelle. Deux finitions distinctes peuvent s'appliquer à la même pièce sans changer sa géométrie : le corps reste identique, seule la surface diffère. C'est précisément ce qui permet de garder une lecture haut de gamme tout en maîtrisant les séries.",
+            "Les normes de durabilité des composants constituent une référence utile pour ne pas confondre standardisation et baisse de qualité ; les BIFMA standards décrivent une méthode de vérification à condition que le rapport nomme le modèle exact livré."
+          ]
+        ],
+        [
+          "Comment le choix des finitions agit-il sur le budget ?",
+          [
+            "Le choix des finitions agit sur le poste casegoods et sur une partie du poste assises. Le principe est simple : plus la surface traitée est étendue et le procédé complexe, plus la ligne de finition pèse. Un stratifié haute pression avec classe d'abrasion nommée tient à l'usage quotidien ; un placage bois exige un entretien défini et un protocole de retouche, donc un coût d'exploitation supérieur.",
+            "La finition se décide à l'échantillon contresigné, pas sur une Image de catalogue. La teinte vue en showroom peut venir d'une autre collection et le fournisseur appliquer un procédé différent sur le modèle commandé. Nommer la référence exacte, le nombre de couches et la classe d'abrasion évite le substitut au moment de la découpe.",
+            "La réaction au feu se traite avec le bureau d'études en même temps que le panneau, la finition et la colle : un panneau conforme ne suffit pas si le placage ou l'adhésif ne l'est pas. Le CSTB publie des référentiels utiles à cette vérification en France, et la NFPA 101 décrit un autre cadre de référence, sans se substituer au code en vigueur. Les essais se commandent par une méthode nommée avec laboratoire et date sur le rapport. La qualité de l'air intérieur entre dans le même dossier : une finition certifiée GREENGUARD simplifie la validation, à condition que le certificat corresponde au produit exact du lot."
+          ]
+        ],
+        [
+          "Rédiger la clause technique et comparer les offres",
+          [
+            "La clause technique doit séparer la géométrie, la finition, la quincaillerie et les services. Écrivez les largeurs et profondeurs retenues par type de chambre, la référence de finition avec classe d'abrasion, le modèle de quincaillerie avec cycles déclarés, puis les lignes de transport et de pose avec leur base de calcul. Chaque valeur n'apparaît qu'une fois dans le dossier, texte, tableau et FAQ, pour éviter les écarts d'interprétation entre lots.",
+            "Évitez les formules vagues comme « aspect bois » ou « style hôtelier » : elles laissent place à un substitut là où un matériau était attendu. Demandez trois offres sur la même spécification et ramenez-les à la même date de départ. Une offre qui compte depuis la signature et une autre depuis l'approbation des plans ne disent pas la même chose, même à total égal.",
+            "La fenêtre de production se situe généralement entre 45 et 60 jours après validation des échantillons et des plans cotés ; elle sert de repère commun aux trois offres, transport et pose en sus. Hongye Furniture Group travaille sur des lignes internes de menuiserie, tapisserie, métal et finition, avec contrôle dimensionnel en fin de ligne et un système qualité aligné sur ISO 9001. Sur un projet mené avec Hilton Tashkent, la ventilation par poste a servi de base de comparaison avant la commande de la série."
+          ]
+        ]
+      ],
+      "checklist": [
+        "Le coût d'un projet FF&E hôtelier se ventile en cinq postes : casegoods, assises, luminaires, transport et pose.",
+        "Les casegoods pèsent couramment 40 à 50 % du budget mobilier, devant les assises et les luminaires.",
+        "La standardisation d'une chambre type réduit les frais de découpe et de réglage sans réduire le programme.",
+        "Le choix des finitions agit sur le poste casegoods dès la spécification, pas sur le chantier.",
+        "Le transport et la pose restent des lignes distinctes : les masquer dans le total fausse la comparaison des offres.",
+        "Fait différenciant : Hongye Furniture Group rend la ventilation par poste lisible avant la commande, chaque finition restant liée à sa référence exacte."
+      ],
+      "questions": [],
+      "scope": "ressources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/ressources/liste-mobilier-hotel/",
+        "https://hymobilier.com/ressources/comparer-devis/",
+        "https://hymobilier.com/collections/ensemble-chambre-hotel/",
+        "https://hymobilier.com/collections/buffet-rangement/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
+      "id": "ressources/bureaux-chambre-hotel",
+      "source": "https://hymobilier.com/ressources/bureaux-chambre-hotel/",
+      "title": "Bureaux de chambre d'hôtel : hauteur, prises et dégagement",
+      "summary": "Le bureau de chambre d'hôtel se choisit sur quatre cotes : hauteur, profondeur, position des prises et dégagement de la chaise. Ces valeurs se fixent dans le cahier des charges avant de consulter les fournisseurs, car elles conditionnent la menuiserie, le passage des gaines et le plan de la chambre. Ce guide donne les repères de référence et la manière de les vérifier.",
+      "sections": [
+        [
+          "Quelle hauteur de plateau pour un bureau de chambre d'hôtel ?",
+          [
+            "La hauteur de plateau se situe généralement entre 74 et 76 cm au-dessus du sol fini. Cette valeur, courante pour les tables de travail, correspond à la hauteur des tables de chevet et des lits d'hôtel, ce qui permet d'aligner les trois pièces. Elle doit être mesurée avec le tapis en place, car un tapis épais ajoute facilement 1 à 2 cm.",
+            "La hauteur ne se choisit pas seule : elle dépend de la hauteur du sommier et de la table de chevet, et de la hauteur d'assise de la chaise. Une chaise à assise de 45 cm sous un plateau de 76 cm laisse environ 30 cm entre l'assise et le plateau, ce qui correspond à la zone de confort pour les jambes. Si le plateau monte plus haut, l'utilisateur doit relever les épaules ; s'il descend trop bas, les genoux heurtent le plateau. Pour l'accessibilité, la norme américaine ADA plafonne la face supérieure des plans de travail à 34 pouces, soit environ 86 cm, et exige un espace libre sous le plateau ; ce plafond reste une limite haute, pas une cote de confort."
+          ]
+        ],
+        [
+          "Quelle profondeur et quelle largeur prévoir pour le bureau ?",
+          [
+            "La profondeur utile se situe entre 50 et 60 cm ; la largeur se calcule à partir de l'usage : 90 cm pour un poste d'écriture simple, 110–120 cm pour un poste avec ordinateur et bagages. En dessous de 50 cm de profondeur, l'espace entre le bord du plateau et le mur ne permet plus de poser un ordinateur portable et une tasse. Au-delà de 60 cm, le bureau mange la surface de circulation de la chambre.",
+            "La largeur dépend aussi de la place de la chaise : il faut prévoir 60 cm de large au minimum pour que la chaise puisse être tirée sans heurter le lit ou la table de chevet. Dans les chambres de moins de 20 m², la solution courante consiste à intégrer le bureau dans la même menuiserie que la table de chevet ou l'armoire, sur un seul linéaire. Cette intégration se prépare avec nos guides table de chevet et armoire de chambre, qui partagent les mêmes profondeurs."
+          ]
+        ],
+        [
+          "Comment positionner les prises et l'éclairage sur le bureau ?",
+          [
+            "Les prises se placent au-dessus du plan de travail, à 10–15 cm de sa face supérieure, ou dans un coffret encastré dans le plateau, à proximité du bord dos. Elles doivent rester accessibles sans déplacer le mobilier et sans passer sous le plateau dans une position inconfortable. Deux prises de courant et une prise USB par poste suffisent pour les usages courants ; une prise de réseau filaire est utile dans les chambres d'affaires.",
+            "Les prises ne se dessinent pas après le bureau : elles se positionnent dans le plan électrique, avant de fixer les cotes du plateau. Un bureau surélevé par rapport au plan de pose du sol, ou une hauteur de planche modifiée en atelier, déplace le coffret et oblige à reprendre la gaine. C'est la raison pour laquelle les bureaux de chambre commandés sur mesure intègrent la réservation de prise dans la commande de menuiserie. Pour l'éclairage, une lampe de bureau à col orientable ou une applique murale à bras articulé se fixe au-dessus du plan de travail ; elle doit pouvoir être commandée depuis le lit et le seuil de la chambre."
+          ]
+        ],
+        [
+          "Combien de dégagement faut-il derrière la chaise ?",
+          [
+            "Le dégagement derrière la chaise demande 75–90 cm entre le bord du bureau et le premier obstacle (mur, lit, commode). En dessous de 75 cm, la chaise ne recule pas assez pour que l'utilisateur se lève sans déplacer le siège. Une valeur de 75 cm suffit pour s'asseoir et se lever ; 90 cm ou plus offre la circulation et facilite le ménage.",
+            "Ce dégagement se vérifie bord du plateau à bord de l'obstacle, et non entre l'axe de la chaise et le mur. En chambre, le premier obstacle est souvent le lit. Les cotes d'usage les plus courantes sont 75 cm pour une chaise sans accoudoirs et 85–90 cm pour une chaise avec accoudoirs. Le calcul doit intégrer le débattement de la porte de salle de bain et le passage de la femme de chambre."
+          ]
+        ],
+        [
+          "Comment intégrer le bureau dans la surface de la chambre ?",
+          [
+            "Le bureau s'intègre dans le linéaire des menuiseries de la chambre, entre la table de chevet et l'armoire, ou sur le mur libéré par la salle de bain. Dans une chambre de 20 à 25 m², une longueur de 120 cm suffit ; en dessous, on préfère un bureau de 90 cm intégré à la table de chevet, ou un bureau-console plus étroit. La règle pratique est de réserver au moins 30–40 cm entre le bord du bureau et le côté du lit, pour que la chaise ne bloque pas l'accès au sommier.",
+            "Le bureau ne doit pas être pensé isolément : dans un projet FF&E, il partage la même gamme de finitions que l'armoire, la table de chevet et la tête de lit. La coordination des teintes et des filets de chant est un critère de qualité visible à la livraison. Pour la répartition du budget entre ces pièces, le guide sur le coût d'un projet FF&E hôtelier donne la structure de calcul."
+          ]
+        ],
+        [
+          "Quelles finitions et quelles quincailleries choisir pour un bureau d'hôtel ?",
+          [
+            "Le plateau doit résister aux produits d'entretien et aux traces de bagages. Les surfaces stratifiées décor ou placage verni restent courantes pour le rendu décoratif ; pour les chambres à forte rotation, on préfère des surfaces compactes ou des stratifiés haute pression, plus résistants à l'abrasion et à l'humidité. Les chants sont protégés par un chant ABS ou un joint de 1 à 2 mm, et les coins d'un rayon de 2 à 4 mm.",
+            "La quincaillerie conditionne la durée de vie du bureau : tiroir à fermeture amortie, coulisses portant 25–30 kg, charnières à ressort avec ouverture limitée. Les chants et les prises doivent rester accessibles après installation : un tiroir qui recouvre la gaine de prise rend le bureau inutilisable. Enfin, les traverses de plateau sont renforcées lorsque la portée libre dépasse 120 cm. L'entretien courant se fait au chiffon humide avec un détergent doux ; les chants ABS se nettoient sans solvant et les coulisses reçoivent un graissage annuel."
+          ]
+        ]
+      ],
+      "checklist": [
+        "La hauteur de plateau d'un bureau de chambre se situe généralement entre 74 et 76 cm, alignée sur la table de chevet et la pliure du sommier.",
+        "La profondeur utile va de 50 à 60 cm ; en dessous de 50 cm, un ordinateur portable et une tasse ne tiennent plus côte à côte.",
+        "Les prises se placent au-dessus du plan de travail, à 10–15 cm du bord, et non au ras du sol.",
+        "Le dégagement derrière la chaise demande 75–90 cm pour s'asseoir, reculer et circuler.",
+        "Le bureau se pense avec la table de chevet et l'armoire : ces trois pièces se partagent la même surface de chambre.",
+        "Les finitions de plateau résistent aux produits d'entretien et aux traces de valise ; un stratifié décor ou un placage verni tient moins bien qu'une surface compacte.",
+        "Hongye Furniture Group fabrique ces ensembles sur des lignes internes de menuiserie, de métal et de finition, avec 300 000 m² de production et plus de 1 000 projets livrés."
+      ],
+      "questions": [],
+      "scope": "ressources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/ressources/liste-mobilier-hotel/",
+        "https://hymobilier.com/references/chambre-hotel/",
+        "https://hymobilier.com/collections/ensemble-chambre-hotel/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
+      "id": "ressources/chaises-restaurant-hotel",
+      "source": "https://hymobilier.com/ressources/chaises-restaurant-hotel/",
+      "title": "Chaises restaurant hôtel : hauteur, empilement, finitions",
+      "summary": "Spécifier des chaises restaurant hotel pour un projet d'hôtellerie revient à arbitrer trois paramètres : la hauteur d'assise par rapport à la table, la stabilité dans un usage intensif et le comportement des finitions face au nettoyage. Ces chaises de restaurant d'hôtel se choisissent sur fiches techniques et essais, non sur l'apparence seule.",
+      "sections": [
+        [
+          "Quelle hauteur d'assise pour une chaise de restaurant d'hôtel ?",
+          [
+            "Pour une table de restaurant haute de 72 à 75 cm, la hauteur d'assise d'une chaise se situe généralement entre 45 et 48 cm, soit un écart de 27 à 30 cm sous le plateau ; cette plage, courante en mobilier contract, laisse l'espace nécessaire aux convives sans les obliger à se pencher.",
+            "La hauteur d'assise se mesure au point le plus haut du siège, pieds posés sur un sol plat. Reportez cette cote à celle du plateau : un écart trop faible gêne le passage des jambes sous la table, un écart trop important oblige le convive à se pencher en avant. Les fiches de notre catalogue de tables et chaises (réf. G07) reprennent ces plages pour chaque modèle.",
+            "En restauration d'hôtel, la diversité des tables complique l'uniformité : une salle peut mêler tables de 72 cm et comptoirs plus hauts. Dans ce cas, prévoyez deux hauteurs d'assise distinctes plutôt qu'un compromis qui pénalise le confort. L'usage intensif demande aussi de vérifier la hauteur après montage, car les patins et les réglages de pieds la modifient de quelques millimètres.",
+            "Valeurs indicatives à confirmer selon le projet et la table retenue ; une seule hauteur d'assise par type de table simplifie l'exploitation."
+          ]
+        ],
+        [
+          "Comment vérifier la stabilité et la résistance au basculement ?",
+          [
+            "La stabilité d'une chaise de restaurant s'éprouve par des essais normalisés : le référentiel BIFMA X5.1 et la série EN 16139 imposent des charges horizontales et des efforts de basculement que le seul examen visuel en showroom ne saurait réellement remplacer.",
+            "Demandez au fabricant le rapport d'essai intégral, pas une simple déclaration commerciale. Un modèle peut paraître robuste et pourtant basculer lorsqu'un convive s'appuie sur le dossier. Les essais reproduisent des efforts mesurables : poussée horizontale sur le dossier, charge verticale répétée sur l'assise, basculement avant et latéral.",
+            "Sur chantier, complétez ces rapports par un contrôle simple. Asseyez-vous sur chaque type de chaise, exercez une pression sur le dossier et vérifiez qu'aucun pied ne soulève. Sur un sol carrelé légèrement irrégulier, un assemblage mal aligné suffit à créer un balancement que personne ne remarquera sur une fiche technique."
+          ]
+        ],
+        [
+          "Chaises empilables ou non : quel critère de choix pour un restaurant d'hôtel ?",
+          [
+            "Une chaise empilable se justifie dès que la salle change de configuration ou que l'équipe de service débarrasse rapidement : elle réduit l'encombrement de stockage, mais chaque empilement doit rester stable et préserver la finition malgré des contacts répétés quotidiens.",
+            "L'empilement n'est pas une fin en soi. Une chaise conçue pour se superposer présente souvent une assise plus fine et des points de contact volontaires entre pièces. Si la salle conserve une disposition fixe, un modèle non empilable offre davantage de confort et expose moins les arêtes aux frottements.",
+            "La hauteur d'empilement compte autant que le gain de place. Une pile trop haute devient instable et complicate la manipulation par le personnel. Mesurez cette hauteur sur le modèle exact, vérifiez la présence de patins ou de butées, et prévoyez un nettoyage des contacts avant chaque superposition.",
+            "Le nombre maximal de chaises empilées se confirme sur la fiche technique du modèle retenu, selon le projet."
+          ]
+        ],
+        [
+          "Quelles finitions choisir pour supporter un nettoyage intensif ?",
+          [
+            "Une finition adaptée à la restauration d'hôtel privilégie une surface non poreuse et des joints scellés : elle résiste aux détergents, à l'humidité et aux frottements répétés sans se dégrader, tout en gardant son aspect après des centaines de cycles de nettoyage hebdomadaires.",
+            "Le service de restauration soumet les chaises à des agressions quotidiennes : projections de graisse, alcool, café, produits chlorés. Une laque polyuréthane bien polymérisée ou un stratifié haute pression supporte ces contacts mieux qu'un placage laissé brut. Les chants et les assemblages restent les zones les plus sensibles.",
+            "Faites essayer les produits d'entretien de l'établissement sur un échantillon avant de valider le nuancier. Une finition peut être belle en showroom et se ternir au contact d'un détergent trop alcalin. Documentez ensuite la compatibilité dans la fiche de spécification pour que l'équipe d'exploitation s'y tienne.",
+            "La compatibilité avec les produits de nettoyage se valide avec le fabricant avant la commande définitive."
+          ]
+        ],
+        [
+          "Quelles normes vérifier avant de passer commande ?",
+          [
+            "Avant de valider une commande, exigez les rapports d'essais du modèle : BIFMA X5.1 pour la stabilité et la durabilité, EN 16139 pour la résistance en usage contract et, si le projet le demande, une certification des émissions de composés volatils.",
+            "Les textes de référence sont publiés par BIFMA et par le Comité Européen de Normalisation. Pour la traçabilité du bois, la certification FSC constitue un repère utile. Demandez toujours le rapport correspondant au modèle exact, pas une attestation vague couvrant plusieurs références.",
+            "Un cahier des charges bien rédigé distingue les exigences obligatoires des points préférentiels. Indiquez par écrit la norme attendue pour la stabilité, le classement au feu demandé selon le pays, et la tolérance admise sur la hauteur d'assise. Cette clarté évite les malentendus lors de la validation des échantillons."
+          ]
+        ],
+        [
+          "Intégrer la chaise dans le cahier des charges FF&E",
+          [
+            "Une chaise de restaurant ne se spécifie pas isolément : sa hauteur dépend de la table, sa finition doit dialoguer avec le sol et les cloisons, et son entretien s'inscrit dans le plan de nettoyage de l'établissement. Rédigez une fiche de spécification unique, partagée entre l'architecte, le responsable FF&E et l'exploitant.",
+            "Le choix de la structure conditionne la durée de vie de la chaise autant que la finition. Les ossatures en bois massif offrent une bonne tenue mécanique et se réparent ; les structures métalliques supportent mieux l'humidité et les charges répétées. En restauration, les assemblages vissés et collés priment sur les simples agrafages. Hongye Furniture Group dispose de lignes internes de menuiserie, de métallerie, de rembourrage et de finition, ce qui permet de coordonner la structure du siège avec vos tables et chaises de restaurant d'hôtel et de maintenir une cohérence de finition sur l'ensemble de la salle. Pour un projet situé en France ou en Belgique, vérifiez l'origine du bois et la traçabilité des approvisionnements : une chaîne documentée simplifie les réponses aux appels d'offres publics.",
+            "Pour dimensionner l'ensemble, rapprochez cette fiche de votre sélection de tables et chaises de restaurant d'hôtel et, si le projet comporte des chambres, du mobilier de chambre d'hôtel. Le suivi budgétaire relève d'une démarche distincte, présentée dans notre article sur le coût d'un projet FF&E hôtelier ; ce guide reste volontairement centré sur les critères techniques de la chaise.",
+            "Organisez enfin un échantillonnage avant la commande. Une chaise testée en salle, nettoyée avec les produits de l'établissement et empilée par l'équipe de service, révèle plus qu'une fiche technique lue au bureau."
+          ]
+        ]
+      ],
+      "checklist": [
+        "La hauteur d'assise d'une chaise de restaurant d'hôtel se règle d'abord sur la hauteur de table : visez généralement 45 à 48 cm pour un plateau de 72 à 75 cm.",
+        "Une chaise empilable réduit l'encombrement de stockage, mais l'empilement doit rester stable et protéger la finition à chaque contact.",
+        "La résistance au basculement se vérifie par des essais normalisés et des rapports d'essais, non par l'impression visuelle au showroom.",
+        "Choisissez une finition compatible avec les détergents de l'établissement : surfaces non poreuses et joints scellés facilitent l'entretien quotidien.",
+        "Hongye Furniture Group, actif depuis 1996, produit sur 300 000 m² d'ateliers intégrés : menuiserie, métallerie, rembourrage et finition.",
+        "Plus de 1 000 projets livrés dans plus de 50 pays, dont Hilton Tashkent, illustrent la capacité à respecter un cahier des charges FF&E.",
+        "Une fenêtre de production de 45 à 60 jours, à titre indicatif selon le projet, se intègre dès la phase de spécification."
+      ],
+      "questions": [],
+      "scope": "ressources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/ressources/liste-mobilier-hotel/",
+        "https://hymobilier.com/ressources/comparer-devis/",
+        "https://hymobilier.com/collections/table-restaurant/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/chambre-hotel",
       "source": "https://hymobilier.com/references/chambre-hotel/",
       "title": "Référence de composition pour une chambre d’hôtel",
@@ -3777,272 +4093,6 @@
       "visibility": "public",
       "updated": "2026-10-21",
       "evidenceSource": "https://hyeducationfurniture.com/american-university-in-baghdad-education-project-by-hongye-furniture.html"
-    },
-    {
-      "id": "collections/hyfk-a2218",
-      "source": "https://hymobilier.com/collections/hyfk-a2218/",
-      "title": "Fauteuil de direction Hongye HYFK-A2218",
-      "summary": "Modèle identifié par le fabricant : préparation de la configuration, échantillon et documentation pour votre espace de travail.",
-      "manufacturerSource": "https://www.hyofficefurniture.com/Ergonomic-High-Back-Executive-Manager-Desk-Chair-pd45858879.html",
-      "model": "HYFK-A2218",
-      "entityType": "manufacturer-model",
-      "image": "/images/manufacturer-models/hyfk-a2218.jpg",
-      "sections": [
-        [
-          "Identité et configuration",
-          "La référence HYFK-A2218 provient du catalogue Hongye. Les dimensions, matériaux et pièces incluses sont à confirmer pour la configuration proposée."
-        ],
-        [
-          "Essai et implantation",
-          "Vérifiez les bras, la hauteur du poste et la circulation avec un échantillon. La présentation commerciale ne garantit pas un bénéfice médical."
-        ],
-        [
-          "Documents et responsabilités",
-          "Demandez fiche technique, entretien, essais applicables et disponibilité des pièces. Définissez quantités, destination, emballage et montage ; aucun certificat ou délai non vérifié n’est promis."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Quel modèle est présenté ?",
-          "a": "La fiche du fabricant identifie le modèle HYFK-A2218. Confirmez ce code dans le devis et sur l’échantillon."
-        },
-        {
-          "q": "Le prix et le stock sont-ils garantis ?",
-          "a": "Non. Disponibilité, configuration et conditions de livraison sont confirmées pour votre demande."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "collections/hysd-zy8573h",
-      "source": "https://hymobilier.com/collections/hysd-zy8573h/",
-      "title": "Fauteuil de direction Hongye HYSD-ZY8573H",
-      "summary": "Modèle identifié par le fabricant : préparation de la configuration, échantillon et documentation pour votre espace de travail.",
-      "manufacturerSource": "https://www.hyofficefurniture.com/luxury-high-back-leather-office-chair-for-workspace.html",
-      "model": "HYSD-ZY8573H",
-      "entityType": "manufacturer-model",
-      "image": "/images/manufacturer-models/hysd-zy8573h.png",
-      "sections": [
-        [
-          "Identité et configuration",
-          "La référence HYSD-ZY8573H provient du catalogue Hongye. Les dimensions, matériaux et pièces incluses sont à confirmer pour la configuration proposée."
-        ],
-        [
-          "Essai et implantation",
-          "Vérifiez les bras, la hauteur du poste et la circulation avec un échantillon. La présentation commerciale ne garantit pas un bénéfice médical."
-        ],
-        [
-          "Documents et responsabilités",
-          "Demandez fiche technique, entretien, essais applicables et disponibilité des pièces. Définissez quantités, destination, emballage et montage ; aucun certificat ou délai non vérifié n’est promis."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Quel modèle est présenté ?",
-          "a": "La fiche du fabricant identifie le modèle HYSD-ZY8573H. Confirmez ce code dans le devis et sur l’échantillon."
-        },
-        {
-          "q": "Le prix et le stock sont-ils garantis ?",
-          "a": "Non. Disponibilité, configuration et conditions de livraison sont confirmées pour votre demande."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "collections/hysd-zy8578h",
-      "source": "https://hymobilier.com/collections/hysd-zy8578h/",
-      "title": "Fauteuil de direction Hongye HYSD-ZY8578H",
-      "summary": "Modèle identifié par le fabricant : préparation de la configuration, échantillon et documentation pour votre espace de travail.",
-      "manufacturerSource": "https://www.hyofficefurniture.com/executive-ribbed-leather-office-chair-for-modern-workspace.html",
-      "model": "HYSD-ZY8578H",
-      "entityType": "manufacturer-model",
-      "image": "/images/manufacturer-models/hysd-zy8578h.png",
-      "sections": [
-        [
-          "Identité et configuration",
-          "La référence HYSD-ZY8578H provient du catalogue Hongye. Les dimensions, matériaux et pièces incluses sont à confirmer pour la configuration proposée."
-        ],
-        [
-          "Essai et implantation",
-          "Vérifiez les bras, la hauteur du poste et la circulation avec un échantillon. La présentation commerciale ne garantit pas un bénéfice médical."
-        ],
-        [
-          "Documents et responsabilités",
-          "Demandez fiche technique, entretien, essais applicables et disponibilité des pièces. Définissez quantités, destination, emballage et montage ; aucun certificat ou délai non vérifié n’est promis."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Quel modèle est présenté ?",
-          "a": "La fiche du fabricant identifie le modèle HYSD-ZY8578H. Confirmez ce code dans le devis et sur l’échantillon."
-        },
-        {
-          "q": "Le prix et le stock sont-ils garantis ?",
-          "a": "Non. Disponibilité, configuration et conditions de livraison sont confirmées pour votre demande."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "collections/hyfk-a2262",
-      "source": "https://hymobilier.com/collections/hyfk-a2262/",
-      "title": "Fauteuil de direction Hongye HYFK-A2262",
-      "summary": "Un modèle à dossier haut pour préparer un bureau de direction. Comparez le passage des accoudoirs sous le plateau avant de choisir.",
-      "model": "HYFK-A2262",
-      "entityType": "manufacturer-model",
-      "manufacturerSource": "https://www.hyofficefurniture.com/Luxury-Office-Executive-Chair-with-Arms-pd42858879.html",
-      "image": "/images/manufacturer-models/hyfk-a2262.jpg",
-      "sections": [
-        [
-          "Identité et source",
-          "Le catalogue du fabricant Hongye identifie ce produit par le modèle HYFK-A2262."
-        ],
-        [
-          "Bureau de direction",
-          "Prévoyez le recul derrière le bureau et le passage des accoudoirs. Validez l’encombrement sur un plan et la position assise avec un échantillon."
-        ],
-        [
-          "Configuration et documents",
-          "Les dimensions, matériaux, mécanismes et pièces incluses doivent être confirmés pour la version proposée. Demandez fiche technique, échantillon, emballage et responsabilités de montage avant commande."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Comment vérifier la référence ?",
-          "a": "Demandez que le code HYFK-A2262 figure sur le devis, la fiche technique et la confirmation de l’échantillon."
-        },
-        {
-          "q": "La photo confirme-t-elle toutes les options ?",
-          "a": "Non. Elle montre une présentation du fabricant. La finition, le piètement et les réglages sont à confirmer pour la pièce retenue ; prix, stock et délais restent soumis à une proposition."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "collections/hyof-arico-a",
-      "source": "https://hymobilier.com/collections/hyof-arico-a/",
-      "title": "Siège de réunion à dossier haut Hongye HYOF-Arico-A",
-      "summary": "La référence Arico-A permet de préparer une sélection pour une salle de réunion. Mesurez le nombre de places et l’espace autour de la table.",
-      "model": "HYOF-Arico-A",
-      "entityType": "manufacturer-model",
-      "manufacturerSource": "https://www.hyofficefurniture.com/high-back-conference-chair-pd43833989.html",
-      "image": "/images/manufacturer-models/hyof-arico-a.jpg",
-      "sections": [
-        [
-          "Identité et source",
-          "Le catalogue du fabricant Hongye identifie ce produit par le modèle HYOF-Arico-A."
-        ],
-        [
-          "Implantation autour de la table",
-          "Relevez la hauteur libre sous la table, l’entraxe entre places et le passage derrière les sièges. Faites confirmer les dimensions du siège retenu avant de fixer les quantités."
-        ],
-        [
-          "Configuration et documents",
-          "Les dimensions, matériaux, mécanismes et pièces incluses doivent être confirmés pour la version proposée. Demandez fiche technique, échantillon, emballage et responsabilités de montage avant commande."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Comment vérifier la référence ?",
-          "a": "Demandez que le code HYOF-Arico-A figure sur le devis, la fiche technique et la confirmation de l’échantillon."
-        },
-        {
-          "q": "La photo confirme-t-elle toutes les options ?",
-          "a": "Non. Elle montre une présentation du fabricant. La finition, le piètement et les réglages sont à confirmer pour la pièce retenue ; prix, stock et délais restent soumis à une proposition."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "collections/hy-hm7372l",
-      "source": "https://hymobilier.com/collections/hy-hm7372l/",
-      "title": "Siège de bureau pour espace de réunion Hongye HY-HM7372L",
-      "summary": "La référence HY-HM7372L est présentée avec plusieurs configurations de piètement. Sélectionnez une version précise pour votre espace de travail.",
-      "model": "HY-HM7372L",
-      "entityType": "manufacturer-model",
-      "manufacturerSource": "https://www.hyofficefurniture.com/Executive-Chair-Swivel-Leather-Height-Adjustable-for-Office-pd521327938.html",
-      "image": "/images/manufacturer-models/hy-hm7372l.jpg",
-      "sections": [
-        [
-          "Identité et source",
-          "Le catalogue du fabricant Hongye identifie ce produit par le modèle HY-HM7372L."
-        ],
-        [
-          "Choisir le piètement",
-          "La photographie montre un piètement sans roulettes. Elle ne confirme pas toutes les versions annoncées dans le catalogue. Faites identifier le piètement, la rotation et les réglages de la pièce proposée sur le devis."
-        ],
-        [
-          "Configuration et documents",
-          "Les dimensions, matériaux, mécanismes et pièces incluses doivent être confirmés pour la version proposée. Demandez fiche technique, échantillon, emballage et responsabilités de montage avant commande."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Comment vérifier la référence ?",
-          "a": "Demandez que le code HY-HM7372L figure sur le devis, la fiche technique et la confirmation de l’échantillon."
-        },
-        {
-          "q": "La photo confirme-t-elle toutes les options ?",
-          "a": "Non. Elle montre une présentation du fabricant. La finition, le piètement et les réglages sont à confirmer pour la pièce retenue ; prix, stock et délais restent soumis à une proposition."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "collections/hy-hma702",
-      "source": "https://hymobilier.com/collections/hy-hma702/",
-      "title": "Fauteuil pour espace d’accueil Hongye HY-HMA702",
-      "summary": "Un modèle pour étudier un espace d’accueil ou une zone de discussion. La photographie jaune est une référence visuelle, pas une confirmation de finition disponible.",
-      "model": "HY-HMA702",
-      "entityType": "manufacturer-model",
-      "manufacturerSource": "https://www.hyofficefurniture.com/Executive-Office-Chair-High-Back-Swivel-Yellow-Leather-Chair-pd541943938.html",
-      "image": "/images/manufacturer-models/hy-hma702.jpg",
-      "sections": [
-        [
-          "Identité et source",
-          "Le catalogue du fabricant Hongye identifie ce produit par le modèle HY-HMA702."
-        ],
-        [
-          "Accueil et circulation",
-          "Comparez l’encombrement du fauteuil avec le passage des visiteurs et les tables d’appoint. Confirmez la teinte sur échantillon et demandez une notice d’entretien pour le revêtement sélectionné."
-        ],
-        [
-          "Configuration et documents",
-          "Les dimensions, matériaux, mécanismes et pièces incluses doivent être confirmés pour la version proposée. Demandez fiche technique, échantillon, emballage et responsabilités de montage avant commande."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Comment vérifier la référence ?",
-          "a": "Demandez que le code HY-HMA702 figure sur le devis, la fiche technique et la confirmation de l’échantillon."
-        },
-        {
-          "q": "La photo confirme-t-elle toutes les options ?",
-          "a": "Non. Elle montre une présentation du fabricant. La finition, le piètement et les réglages sont à confirmer pour la pièce retenue ; prix, stock et délais restent soumis à une proposition."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
     }
   ]
 }

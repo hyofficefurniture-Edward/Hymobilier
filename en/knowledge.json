@@ -1436,6 +1436,318 @@
       "visibility": "public"
     },
     {
+      "id": "resources/hotel-bedside-table-dimensions",
+      "source": "https://hymobilier.com/en/resources/hotel-bedside-table-dimensions/",
+      "title": "Hotel Bedside Tables: Height, Sockets and Clearance",
+      "summary": "A height of 550–650 mm aligned to the mattress, a socket at 300 mm above the floor and 600 mm minimum clearance: these three dimensions, not the drawing of the front, decide whether a hotel bedside table stays comfortable throughout its service life. The bedside is read in the specification as a technical lot: geometry, power, clearances and finish evidence. Here are the values to write before the room plan is approved.",
+      "sections": [
+        [
+          "What height should you choose for a hotel bedside table?",
+          [
+            "A hotel bedside table is commonly 550–650 mm high, measured at the top once the mattress is in place. Aligned with the top of the bedding, it lets guests set down a book, glass or phone without getting up. Below that range objects slide toward the bed; above it the top reaches shoulder height and gets in the way of reading in bed.",
+            "Take the dimension from the mattress actually specified, not from a catalogue value. A mattress thicker than the reference raises the top by 30 to 50 mm and pushes the tabletop out of the range. The detail drawing should therefore show both heights — the base and the mattress — with the bedside top aligned to the second.",
+            "Height combines with how the room is used. In a standard room the top follows the mattress; in a suite with a higher bed it rises within the same range. An accessible room follows the project's approved accessibility plan: the common values are not copied into it unchanged."
+          ]
+        ],
+        [
+          "Where should the sockets and power points of a bedside table go?",
+          [
+            "The bedside socket is set at 300 mm above the finished floor, on the validated electrical plan rather than the elevation sketch. That position frees the tabletop for guest items and lets the housekeeping trolley pass. Higher up, behind the drawer, it becomes unreachable and forces the furniture to be moved.",
+            "The dimension is taken from the finished floor, carpet included, not from the bed base. The electrical plan and the joinery plan must show the same origin: finished floor for the socket, top of mattress for the tabletop. A few millimetres of difference between the two documents is enough to leave the socket behind a drawer. Have both plans countersigned by the electrician and the joiner before cutting.",
+            "The number of points follows room use. Two sockets and a shared charging port commonly cover a double bedside table; a business room adds a data point. Cables run through a rear recess rather than through the top. Electrical work follows the code in force in the project jurisdiction; NFPA 70 describes its scope, which the project engineer applies."
+          ]
+        ],
+        [
+          "How much clearance should you allow around the bedside table?",
+          [
+            "Clearance between the bed and a hotel bedside table stays at 600 mm minimum, measured with the furniture in place, the drawer open and a guest sitting on the edge of the bed. That dimension lets the drawer open without hitting the mattress, allows passage between twin beds and gives staff access to the socket.",
+            "Check clearance in the worst case: drawer fully extended, a suitcase beside the bed, two beds pulled as far apart as possible. An empty-room plan always shows 50 to 100 mm more than reality. On a flap-top table the swing of the flap must be allowed in addition to the static clearance.",
+            "The relationship with the entry door matters as much as the local dimension. A bedside placed behind the door means stepping over the threshold to reach it; better to place it against the side wall. Accessible layouts follow the approved accessibility plan; the ADA Accessibility Standards describe the scope without replacing the design office."
+          ]
+        ],
+        [
+          "How to divide drawers, niche and tabletop?",
+          [
+            "The layout of a hotel bedside table is set at 500–600 mm wide, 400–450 mm deep with a 120–160 mm top drawer. The tabletop stays free for personal items, the drawer takes small objects and a low niche holds slippers. A taller drawer masks the socket at 300 mm above the floor.",
+            "Depth is judged by use. At the lower end the bedside stays discreet in a narrow room and the drawer slides easily; at the upper end a glass and a book fit side by side on the top. Beyond that the unit eats into the 600 mm clearance without real gain. Width follows the same reasoning and stays in the 500–600 mm range, in standard rooms as in suites.",
+            "Hardware is specified by number of cycles, with a report naming the series model, the laboratory and the date; BIFMA standards give a method reference, provided the report covers the model delivered. A report on a neighbouring product does not cover the slide actually supplied. The hotel furniture list serves as a basis for comparing offers, keeping one depth per room type."
+          ]
+        ],
+        [
+          "Which materials and finishes for intensive hotel use?",
+          [
+            "For intensive hotel use the bedside table is specified on 16–20 mm panel and a finish whose abrasion class is named. A high-pressure laminate withstands daily rubbing and damp cleaning; a wood veneer needs defined maintenance and a touch-up protocol. The top is judged on its edge.",
+            "Reaction to fire is handled with the design office, together with panel, finish and adhesive: a compliant panel is not enough if the veneer or glue is not. CSTB publishes the reference frameworks for this check in France, and tests are ordered by a named method with laboratory and date on the report. Indoor air quality belongs in the same file: a GREENGUARD-certified finish simplifies sign-off, provided the certificate matches the exact product of the batch.",
+            "Edges and corners get the same attention as the top. A well-applied thermoplastic edge avoids chipping on drawer corners, the first wear zone in a hotel room. Hongye Furniture Group works its joinery on in-house lines, with dimensional control at the end of the line. Countersigned samples remain the only opposable proof: the finish seen in the showroom may come from another collection."
+          ]
+        ],
+        [
+          "How to write the technical clause of the specification?",
+          [
+            "The technical clause separates geometry, power supply and proof. Write the tabletop height at 550–650 mm aligned with the mattress in place, the socket at 300 mm above the finished floor, the clearance at 600 mm minimum, the width at 500–600 mm and the depth at 400–450 mm. Name the panel, the finish and the slide, and require a countersigned sample.",
+            "Avoid vague formulas like 'wood look' or 'hotel style': they leave room for a substitute where a material was expected. Each value appears only once in the file — text, table and FAQ — to avoid interpretation gaps between the joinery lot and the electrical lot. The structured FF&E specification shows how to split these volumes into opposable lots.",
+            "Verification takes place in a mock-up room: height measured at the mattress in place, socket at 300 mm above the floor, drawer fully open, clearance measured on the finished floor, stain cleaned on the sample. This step precedes the series order and is repeated after the first bedsides are delivered. The production lead time generally falls in a 45 to 60 day window after samples and dimensioned drawings are approved, transport and installation extra. Keep the mock-up plan with the acceptance file."
+          ]
+        ]
+      ],
+      "checklist": [
+        "The height of a hotel bedside table is commonly 550–650 mm, aligned with the top of the mattress in place.",
+        "The bedside socket is set at 300 mm above the finished floor, on the validated electrical plan and not the elevation sketch.",
+        "Clearance between bed and bedside stays at 600 mm minimum, measured with furniture in place and drawer open.",
+        "A bedside is 500–600 mm wide and 400–450 mm deep in a standard room.",
+        "A 120–160 mm top drawer leaves room for the socket without hiding it behind the front.",
+        "Differentiating point: it is the height of the mattress in place, not the base alone, that decides whether the top lands correctly; a mattress 30 to 50 mm thicker shifts the whole reading of the room."
+      ],
+      "questions": [],
+      "scope": "resources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/en/resources/hotel-furniture-schedule/",
+        "https://hymobilier.com/en/collections/hotel-guestroom-set/",
+        "https://hymobilier.com/en/collections/buffet-storage/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
+      "id": "resources/hotel-ffe-cost-budget-lines",
+      "source": "https://hymobilier.com/en/resources/hotel-ffe-cost-budget-lines/",
+      "title": "Hotel FF&E Project Cost: Budget Lines and Ways to Optimise",
+      "summary": "Breaking down a hotel FF&E project cost by line makes it possible to decide before ordering, not after. Casegoods, seating, lighting, transport and installation are five lines that must be read separately: two offers with similar totals often hide very different scopes. Here is the breakdown and the levers to use at specification stage.",
+      "sections": [
+        [
+          "How is the cost of a hotel FF&E project broken down?",
+          [
+            "The cost of a hotel FF&E project is commonly split into five lines: casegoods 40–50%, seating 20–30%, lighting 8–15%, transport 5–10% and installation 8–15% of the furniture budget. These shares are starting benchmarks, not rules: they vary with the standing of the property and the key count. Reading each line separately avoids comparing totals that do not include the same work.",
+            "The breakdown starts with the typical room plan. Count the casegoods — headboard, bedside table, desk, wardrobe, banquette — then seating and lighting by zone. Transport and installation are then added as separate lines with their own calculation basis: number of parcels, volume, number of fixing points. An offer that folds them into the furniture price makes comparison impossible.",
+            "The key count multiplies the typical room, but it does not multiply every line in the same way. Transport grows with volume, installation with the number of anchor points, finishes with the treated surface. That difference in behaviour is what makes the breakdown useful: it shows which line will react most to a specification decision.",
+            "The structured FF&E tender brief shows how to split these volumes into enforceable lots."
+          ]
+        ],
+        [
+          "What goes into the casegoods line?",
+          [
+            "Casegoods covers fixed or semi-fixed joinery in the rooms and public areas: headboard, bedside table, desk, wardrobe, banquette and wall cladding. It commonly takes 40–50% of the furniture budget and concentrates most finish decisions. Treating it as a single block hides the most expensive parts and those where simplification makes no difference.",
+            "Each piece is then broken down into panel, edging, hardware and finish. The panel sets stability, edging sets wear performance, hardware sets cycle life and finish sets the abrasion class. A headboard upholstered in fabric and one in laminate are not equivalent on those four lines, even if the drawing looks the same.",
+            "Repetition helps the budget. A typical room repeated identically on a floor allows one cutting run and one hardware setup. Changing the depth of a wardrobe in only a few rooms breaks that run and adds configuration costs without any gain for the guest.",
+            "The hotel furniture schedule is a common basis for naming these items before requesting offers. One nomenclature prevents an item being priced twice or forgotten."
+          ]
+        ],
+        [
+          "How do seating and lighting affect the budget?",
+          [
+            "Seating commonly represents 20–30% of the budget and lighting 8–15%. The two lines behave differently: seating costs mostly through fabric, foam and upholstery labour, while lighting costs through the number of light points and their integration. Combining them in one line hides which one will react to a specification decision.",
+            "For seating, the number of seats and the fabric abrasion class dominate. A contract fabric with a named class and a defined cleaning protocol stands up to intensive use better than a residential fabric, without imposing the same choice in every zone. Lobby, restaurant and room are not exposed in the same way: specify by zone, not by project.",
+            "For lighting, cost comes mainly from the number of points and their integration. A named model with declared output and a matching driver avoids substitutions at delivery."
+          ]
+        ],
+        [
+          "What is the weight of transport and installation?",
+          [
+            "Transport and installation remain separate lines: hiding them in the total distorts the comparison of offers. Transport is calculated on volume and the number of parcels; installation on the number of fixing points and on-site labour. Each line needs its calculation basis written into the tender.",
+            "An offer that includes installation and one that does not are not saying the same thing, even at the same total. Ask for the calculation basis of transport and installation in writing before reading the total.",
+            "A site with limited access, a lift with small dimensions or a staggered delivery schedule changes the installation line without changing the furniture itself. These constraints belong in the brief from the start."
+          ]
+        ],
+        [
+          "How does standardisation reduce a hotel FF&E cost?",
+          [
+            "Standardisation reduces hotel FF&E cost by repeating one definition of a piece: the same panel, edging, hardware and finish. It acts on casegoods and seating without changing the programme — the number of rooms and seats stays the same. It is the most direct lever at specification stage, before cutting runs are launched.",
+            "In practice, set a limited number of widths and depths for casegoods. A typical room and a suite can share the same bedside table and desk; only the headboard changes. This reduces machine set-ups and cutting errors. It also simplifies installation because anchor points repeat at the same dimension.",
+            "Standardisation does not mean visual uniformity. Two different finishes can be applied to the same piece without changing its geometry: the body stays identical, only the surface changes. That is what preserves a high-end reading while keeping runs under control.",
+            "BIFMA standards describe a verification method, provided the report names the exact model delivered."
+          ]
+        ],
+        [
+          "How does the choice of finishes affect the budget?",
+          [
+            "The choice of finishes affects the casegoods line and part of the seating line. The principle is simple: the larger the treated surface and the more complex the process, the heavier the finishing line. A high-pressure laminate with a named abrasion class stands up to daily use; wood veneer requires a defined maintenance product and a touch-up protocol, hence a higher operating cost.",
+            "Finish is decided on a countersigned sample, not on a catalogue image. The colour seen in a showroom may come from another collection and the supplier may apply a different process to the ordered model. Naming the exact reference, the number of coats and the abrasion class avoids a substitute at the cutting stage.",
+            "Reaction to fire is handled with the design office together with the panel, finish and adhesive: a compliant panel is not enough if the veneer or glue is not. The CSTB publishes useful references for this check in France, and NFPA 101 describes another framework without replacing the code in force. Tests are ordered by a named method, with laboratory and date on the report. Indoor air quality belongs in the same file: a GREENGUARD-certified finish simplifies validation, provided the certificate matches the exact product in the lot."
+          ]
+        ],
+        [
+          "Writing the technical clause and comparing offers",
+          [
+            "The technical clause separates geometry, finish, hardware and services. Write the chosen widths and depths for each room type, the finish reference with abrasion class, the hardware model with declared cycles, then the transport and installation lines with their calculation basis. Each value appears only once in the file — text, table and FAQ — to avoid interpretation gaps between lots.",
+            "Avoid vague phrases such as “wood look” or “hotel style”: they leave room for a substitute where a material was expected. Request three offers on the same specification and bring them back to the same departure date. An offer counted from signature and another from plan approval do not say the same thing, even at the same total.",
+            "The production window is generally 45 to 60 days after approval of samples and dimensioned drawings, as a common benchmark for the three offers, with transport and installation added. Hongye Furniture Group runs in-house joinery, upholstery, metal and finishing lines, with dimensional checks at the end of the line and a quality system aligned with ISO 9001. On a project carried out with Hilton Tashkent, the line-by-line breakdown served as the basis for comparison before the series order."
+          ]
+        ]
+      ],
+      "checklist": [
+        "A hotel FF&E project cost is split into five lines: casegoods, seating, lighting, transport and installation.",
+        "Casegoods commonly account for 40–50% of the furniture budget, ahead of seating and lighting.",
+        "Standardising a typical room cuts cutting and set-up costs without reducing the programme.",
+        "The choice of finishes acts on the casegoods line at specification stage, not on site.",
+        "Transport and installation stay separate lines: hiding them in the total distorts the comparison of offers.",
+        "Distinguishing factor: Hongye Furniture Group makes the line-by-line breakdown readable before ordering, with each finish tied to its exact reference."
+      ],
+      "questions": [],
+      "scope": "resources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/en/resources/hotel-furniture-schedule/",
+        "https://hymobilier.com/en/resources/compare-quotations/",
+        "https://hymobilier.com/en/collections/hotel-guestroom-set/",
+        "https://hymobilier.com/en/collections/buffet-storage/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
+      "id": "resources/hotel-room-desk-height-sockets",
+      "source": "https://hymobilier.com/en/resources/hotel-room-desk-height-sockets/",
+      "title": "Hotel Room Desks: Height, Sockets and Clearance",
+      "summary": "A hotel room desk is chosen on four dimensions: height, depth, socket position and chair clearance. These values are fixed in the specification before suppliers are consulted, because they drive the joinery, the cable runs and the room layout. This guide gives the reference figures and how to verify them.",
+      "sections": [
+        [
+          "What worktop height for a hotel room desk?",
+          [
+            "The worktop height generally sits between 74 and 76 cm above the finished floor. This value, common for work tables, matches the height of bedside tables and hotel beds, so the three pieces line up. It has to be measured with the carpet in place, because a thick carpet easily adds 1 to 2 cm.",
+            "Height is not chosen on its own: it depends on the height of the bed base and the bedside table, and on the seat height of the chair. A chair with a 45 cm seat under a 76 cm top leaves about 30 cm between seat and top, which is the comfort zone for the legs. If the top rises higher, the user has to lift their shoulders; if it drops too low, the knees hit the top. For accessibility, the American ADA standard caps the upper face of work surfaces at 34 inches, about 86 cm, and requires clear space under the top; that ceiling is an upper limit, not a comfort dimension."
+          ]
+        ],
+        [
+          "What depth and width should the desk have?",
+          [
+            "Useful depth sits between 50 and 60 cm; width is calculated from use: 90 cm for a simple writing station, 110–120 cm for a station with a laptop and luggage. Below 50 cm of depth, the space between the front edge of the top and the wall no longer takes a laptop and a cup side by side. Beyond 60 cm, the desk eats into the circulation space of the room.",
+            "Width also depends on the chair: allow at least 60 cm of clear width so the chair can be pulled out without hitting the bed or the bedside table. In rooms under 20 m², the usual solution is to build the desk into the same joinery run as the bedside table or the wardrobe. That integration is prepared with our guides on the bedside table and the room wardrobe, which share the same depths."
+          ]
+        ],
+        [
+          "How should sockets and lighting be positioned on the desk?",
+          [
+            "Sockets go above the work surface, 10–15 cm from its upper face, or in a box set into the top near the rear edge. They must stay reachable without moving the furniture and without reaching under the top in an awkward position. Two power sockets and one USB socket per station cover everyday use; a wired network socket is useful in business rooms.",
+            "Sockets are not drawn after the desk: they are set on the electrical plan before the top dimensions are fixed. A desk raised above the floor setting, or a panel height changed in the workshop, moves the box and forces the conduit to be redone. That is why custom room desks carry the socket reservation in the joinery order. For lighting, a desk lamp with an adjustable neck or a wall light with an articulated arm is fixed above the work surface; it must be switchable from the bed and from the room entrance."
+          ]
+        ],
+        [
+          "How much clearance is needed behind the chair?",
+          [
+            "Clearance behind the chair calls for 75–90 cm between the edge of the desk and the first obstacle (wall, bed, chest). Below 75 cm, the chair cannot go back far enough for the user to stand up without moving it. A value of 75 cm is enough to sit down and stand up; 90 cm or more gives circulation and makes cleaning easier.",
+            "This clearance is measured from the edge of the top to the edge of the obstacle, not between the chair axis and the wall. In a guest room the first obstacle is often the bed. The most common working dimensions are 75 cm for a chair without arms and 85–90 cm for a chair with arms. The calculation has to include the swing of the bathroom door and the housekeeping route."
+          ]
+        ],
+        [
+          "How does the desk fit into the room plan?",
+          [
+            "The desk joins the run of room joinery, between the bedside table and the wardrobe, or on the wall freed by the bathroom. In a room of 20 to 25 m², a length of 120 cm is enough; below that, a 90 cm desk built into the bedside table or a narrower console desk is preferred. The practical rule is to keep at least 30–40 cm between the edge of the desk and the side of the bed, so the chair does not block access to the bed base.",
+            "The desk should not be specified on its own: in an FF&E project it shares the same finish range as the wardrobe, the bedside table and the headboard. Matching tones and edge trims is a quality criterion visible at handover. For the budget split between these pieces, the guide to hotel FF&E project cost gives the calculation structure."
+          ]
+        ],
+        [
+          "Which finishes and hardware for a hotel desk?",
+          [
+            "The top must resist cleaning products and luggage marks. Decorative laminate or varnished veneer surfaces remain common for their look; for high-turnover rooms, compact surfaces or high-pressure laminates are preferred for their greater resistance to abrasion and moisture. Edges are protected by an ABS edge or a 1 to 2 mm joint, and corners with a 2 to 4 mm radius.",
+            "Hardware conditions the life of the desk: soft-close drawer, runners rated 25–30 kg, sprung hinges with limited opening. Edges and sockets must stay accessible after installation: a drawer that covers the socket conduit makes the desk unusable. Finally, top rails are reinforced when the clear span exceeds 120 cm. Routine care is a damp cloth with a mild detergent; ABS edges clean without solvent and runners receive annual greasing."
+          ]
+        ]
+      ],
+      "checklist": [
+        "The worktop of a room desk generally sits between 74 and 76 cm, aligned with the bedside table and the bed base.",
+        "Useful depth runs from 50 to 60 cm; below 50 cm a laptop and a cup no longer sit side by side.",
+        "Sockets are placed above the work surface, 10–15 cm from the edge, not at floor level.",
+        "Clearance behind the chair calls for 75–90 cm to sit down, pull back and walk through.",
+        "The desk is planned with the bedside table and the wardrobe: the three pieces share the same room surface.",
+        "Top finishes resist cleaning products and luggage marks; decorative laminate or varnished veneer holds up less well than a compact surface.",
+        "Hongye Furniture Group makes these sets on in-house joinery, metal and finishing lines, with 300,000 m² of production and more than 1,000 projects delivered."
+      ],
+      "questions": [],
+      "scope": "resources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/en/resources/hotel-furniture-schedule/",
+        "https://hymobilier.com/en/references/hotel-room/",
+        "https://hymobilier.com/en/collections/hotel-guestroom-set/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
+      "id": "resources/hotel-restaurant-chairs",
+      "source": "https://hymobilier.com/en/resources/hotel-restaurant-chairs/",
+      "title": "Hotel Restaurant Chairs: Seat Height, Stacking and Finishes",
+      "summary": "Specifying restaurant chairs for a hotel project means balancing three parameters: seat height relative to the table, stability under intensive use and how finishes behave when cleaned. These hotel restaurant chairs are chosen on technical sheets and test reports, not on appearance alone.",
+      "sections": [
+        [
+          "What seat height should you choose for a hotel restaurant chair?",
+          [
+            "For a restaurant table 72 to 75 cm high, the seat of a chair generally sits between 45 and 48 cm, a clearance of 27 to 30 cm under the top; this range, common in contract furniture, leaves enough room for guests without making them lean forward.",
+            "Measure the seat height at its highest point, feet resting on a level floor, then relate that figure to the table top: too small a clearance hinders legroom under the table, too large a gap makes the guest lean forward. Our tables and chairs catalogue (ref. G07) lists these ranges for each model.",
+            "In hotel restaurants the variety of tables complicates uniformity: one room may mix 72 cm tables with higher counters. In that case, specify two distinct seat heights rather than a compromise that penalises comfort. Intensive use also calls for a check after assembly, since glides and leg adjustments change the height by a few millimetres.",
+            "Indicative values to confirm for the project and the table selected; one seat height per table type simplifies operations."
+          ]
+        ],
+        [
+          "How to check stability and tipping resistance?",
+          [
+            "The stability of a restaurant chair is tested to recognised standards: BIFMA X5.1 and the EN 16139 series impose horizontal loads and tipping forces that a showroom visual check cannot replace.",
+            "Ask the manufacturer for the full test report, not a simple commercial statement. A model may look robust yet tip when a guest leans on the backrest. The tests reproduce measurable forces: horizontal push on the back, repeated vertical load on the seat, forward and lateral tipping.",
+            "On site, add a simple check to these reports. Sit on each type of chair, apply pressure to the backrest and verify that no leg lifts. On a slightly uneven tiled floor, a poorly aligned joint is enough to create a wobble that no technical sheet will reveal."
+          ]
+        ],
+        [
+          "Stackable or non-stackable: what to choose for a hotel restaurant?",
+          [
+            "A stackable chair makes sense as soon as the room layout changes or the service team clears tables quickly: it reduces storage space, but every stack must stay stable and protect the finish despite repeated daily contact.",
+            "Stacking is not an end in itself. A chair designed to be stacked often has a thinner seat and deliberate contact points between parts. If the room keeps a fixed layout, a non-stackable model offers more comfort and exposes fewer edges to rubbing.",
+            "Stack height matters as much as the space saved. Too tall a stack becomes unstable and hard for staff to handle. Measure the height on the exact model, check for glides or stops, and plan to clean the contact points before each stacking.",
+            "The maximum number of stacked chairs is confirmed on the technical sheet of the selected model, according to the project."
+          ]
+        ],
+        [
+          "Which finishes withstand intensive cleaning?",
+          [
+            "A finish suited to hotel restaurants favours a non-porous surface and sealed joints: it resists detergents, moisture and repeated rubbing without degrading, while keeping its appearance after hundreds of weekly cleaning cycles.",
+            "Dining service exposes chairs to daily aggression: grease splashes, alcohol, coffee, chlorinated products. A well-cured polyurethane lacquer or a high-pressure laminate withstands these contacts better than left-raw veneer. Edges and joints remain the most sensitive zones.",
+            "Have the establishment's cleaning products tried on a sample before approving the colour range. A finish can look good in the showroom yet dull on contact with an overly alkaline detergent. Then record the compatibility in the specification sheet so the operations team follows it.",
+            "Compatibility with cleaning products is validated with the manufacturer before the final order."
+          ]
+        ],
+        [
+          "Which standards to verify before placing an order?",
+          [
+            "Before approving an order, request the test reports for the model: BIFMA X5.1 for stability and durability, EN 16139 for strength in contract use and, if the project requires it, a volatile organic compound emissions certification.",
+            "The reference texts are published by BIFMA and by the European Committee for Standardization (CEN). For wood traceability, FSC certification is a useful benchmark. Always request the report for the exact model, not a vague certificate covering several references.",
+            "A well-drafted specification separates mandatory requirements from preferred points. State in writing the standard expected for stability, the fire classification required by country and the tolerance allowed on seat height. That clarity avoids misunderstandings when samples are approved."
+          ]
+        ],
+        [
+          "Writing the chair into the FF&E specification",
+          [
+            "A restaurant chair is not specified in isolation: its height depends on the table, its finish must work with the floor and partitions, and its maintenance fits the establishment's cleaning plan. Write a single specification sheet shared by the architect, the FF&E manager and the operator.",
+            "The frame determines the chair's service life as much as the finish. Solid timber frames offer good mechanical strength and can be repaired; metal structures better withstand moisture and repeated loads. In a restaurant, screwed and glued joints take precedence over simple stapling. Hongye Furniture Group runs in-house lines for joinery, metalwork, upholstery and finishing, which keeps the chair frame consistent with your hotel restaurant tables and chairs and the finishes coherent across the room. For a project in France or Belgium, check the origin of the wood and the traceability of supplies: a documented chain simplifies public tender responses.",
+            "To size the whole scheme, set this sheet alongside your selection of hotel restaurant tables and chairs and, if the project includes guestrooms, hotel bedroom furniture. Budget tracking is a separate exercise, presented in our article on the cost of a hotel FF&E project; this guide stays deliberately focused on the chair's technical criteria.",
+            "Finally, organise sampling before the order. A chair tested in the room, cleaned with the establishment's products and stacked by the service team reveals more than a technical sheet read at a desk."
+          ]
+        ]
+      ],
+      "checklist": [
+        "The seat height of a hotel restaurant chair is generally 45 to 48 cm for a table 72 to 75 cm high.",
+        "A stackable chair reduces storage space, but the stack must stay stable and protect the finish at every contact.",
+        "Tipping resistance is verified by standardised tests and test reports, not by a visual impression in the showroom.",
+        "Choose a finish compatible with the establishment's detergents: non-porous surfaces and sealed joints make daily cleaning easier.",
+        "Hongye Furniture Group, active since 1996, produces across 300,000 m² of integrated workshops: joinery, metalwork, upholstery and finishing.",
+        "More than 1,000 projects have been delivered in over 50 countries, including Hilton Tashkent, illustrating the ability to meet an FF&E specification.",
+        "A production window of 45 to 60 days, indicative depending on the project, is built in from the specification stage."
+      ],
+      "questions": [],
+      "scope": "resources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/en/resources/hotel-furniture-schedule/",
+        "https://hymobilier.com/en/resources/compare-quotations/",
+        "https://hymobilier.com/en/collections/restaurant-table/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/hotel-room",
       "source": "https://hymobilier.com/en/references/hotel-room/",
       "title": "A guestroom composition reference",
@@ -3750,272 +4062,6 @@
       "visibility": "public",
       "updated": "2026-10-21",
       "evidenceSource": "https://hyeducationfurniture.com/american-university-in-baghdad-education-project-by-hongye-furniture.html"
-    },
-    {
-      "id": "collections/hyfk-a2218",
-      "source": "https://hymobilier.com/en/collections/hyfk-a2218/",
-      "title": "Hongye executive office chair HYFK-A2218",
-      "summary": "Manufacturer-identified model: configuration, sample and documentation for a workplace furniture enquiry.",
-      "manufacturerSource": "https://www.hyofficefurniture.com/Ergonomic-High-Back-Executive-Manager-Desk-Chair-pd45858879.html",
-      "model": "HYFK-A2218",
-      "entityType": "manufacturer-model",
-      "image": "/images/manufacturer-models/hyfk-a2218.jpg",
-      "sections": [
-        [
-          "Identity and configuration",
-          "Reference HYFK-A2218 is identified in the Hongye catalogue. Confirm dimensions, materials and included parts for the quoted configuration."
-        ],
-        [
-          "Trial and layout",
-          "Check arm clearance, desk height and circulation using a sample. Commercial presentation does not establish a medical benefit."
-        ],
-        [
-          "Documents and responsibilities",
-          "Request specifications, cleaning guidance, applicable tests and replacement parts. Agree quantities, destination, packing and assembly without assuming unverified certificates or lead times."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Which model is identified?",
-          "a": "The manufacturer page identifies model HYFK-A2218. Confirm the code in the quotation and sample."
-        },
-        {
-          "q": "Are price and stock guaranteed?",
-          "a": "No. Availability, configuration and delivery conditions must be confirmed for your enquiry."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/en/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "collections/hysd-zy8573h",
-      "source": "https://hymobilier.com/en/collections/hysd-zy8573h/",
-      "title": "Hongye executive office chair HYSD-ZY8573H",
-      "summary": "Manufacturer-identified model: configuration, sample and documentation for a workplace furniture enquiry.",
-      "manufacturerSource": "https://www.hyofficefurniture.com/luxury-high-back-leather-office-chair-for-workspace.html",
-      "model": "HYSD-ZY8573H",
-      "entityType": "manufacturer-model",
-      "image": "/images/manufacturer-models/hysd-zy8573h.png",
-      "sections": [
-        [
-          "Identity and configuration",
-          "Reference HYSD-ZY8573H is identified in the Hongye catalogue. Confirm dimensions, materials and included parts for the quoted configuration."
-        ],
-        [
-          "Trial and layout",
-          "Check arm clearance, desk height and circulation using a sample. Commercial presentation does not establish a medical benefit."
-        ],
-        [
-          "Documents and responsibilities",
-          "Request specifications, cleaning guidance, applicable tests and replacement parts. Agree quantities, destination, packing and assembly without assuming unverified certificates or lead times."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Which model is identified?",
-          "a": "The manufacturer page identifies model HYSD-ZY8573H. Confirm the code in the quotation and sample."
-        },
-        {
-          "q": "Are price and stock guaranteed?",
-          "a": "No. Availability, configuration and delivery conditions must be confirmed for your enquiry."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/en/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "collections/hysd-zy8578h",
-      "source": "https://hymobilier.com/en/collections/hysd-zy8578h/",
-      "title": "Hongye executive office chair HYSD-ZY8578H",
-      "summary": "Manufacturer-identified model: configuration, sample and documentation for a workplace furniture enquiry.",
-      "manufacturerSource": "https://www.hyofficefurniture.com/executive-ribbed-leather-office-chair-for-modern-workspace.html",
-      "model": "HYSD-ZY8578H",
-      "entityType": "manufacturer-model",
-      "image": "/images/manufacturer-models/hysd-zy8578h.png",
-      "sections": [
-        [
-          "Identity and configuration",
-          "Reference HYSD-ZY8578H is identified in the Hongye catalogue. Confirm dimensions, materials and included parts for the quoted configuration."
-        ],
-        [
-          "Trial and layout",
-          "Check arm clearance, desk height and circulation using a sample. Commercial presentation does not establish a medical benefit."
-        ],
-        [
-          "Documents and responsibilities",
-          "Request specifications, cleaning guidance, applicable tests and replacement parts. Agree quantities, destination, packing and assembly without assuming unverified certificates or lead times."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "Which model is identified?",
-          "a": "The manufacturer page identifies model HYSD-ZY8578H. Confirm the code in the quotation and sample."
-        },
-        {
-          "q": "Are price and stock guaranteed?",
-          "a": "No. Availability, configuration and delivery conditions must be confirmed for your enquiry."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/en/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "en/collections/hyfk-a2262",
-      "source": "https://hymobilier.com/en/collections/hyfk-a2262/",
-      "title": "Executive office chair Hongye HYFK-A2262",
-      "summary": "A high-back model for an executive office brief. Compare arm clearance under the desk before selecting it.",
-      "model": "HYFK-A2262",
-      "entityType": "manufacturer-model",
-      "manufacturerSource": "https://www.hyofficefurniture.com/Luxury-Office-Executive-Chair-with-Arms-pd42858879.html",
-      "image": "/images/manufacturer-models/hyfk-a2262.jpg",
-      "sections": [
-        [
-          "Identity and source",
-          "The Hongye manufacturer catalogue identifies this product as model HYFK-A2262."
-        ],
-        [
-          "Executive desk fit",
-          "Allow space behind the desk and check arm clearance. Validate the footprint on a layout and the seated position with a sample."
-        ],
-        [
-          "Configuration and documentation",
-          "Confirm dimensions, materials, mechanisms and included parts for the proposed version. Request a technical sheet, sample, packaging details and assembly responsibilities before ordering."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "How can the model reference be checked?",
-          "a": "Ask for code HYFK-A2262 on the quotation, technical sheet and sample confirmation."
-        },
-        {
-          "q": "Does the photograph confirm every option?",
-          "a": "No. It shows a manufacturer presentation. Confirm finish, base and adjustments for the selected item; price, stock and lead time require a proposal."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/en/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "en/collections/hyof-arico-a",
-      "source": "https://hymobilier.com/en/collections/hyof-arico-a/",
-      "title": "High-back meeting chair Hongye HYOF-Arico-A",
-      "summary": "The Arico-A reference supports a meeting-room selection brief. Measure seating positions and circulation around the table.",
-      "model": "HYOF-Arico-A",
-      "entityType": "manufacturer-model",
-      "manufacturerSource": "https://www.hyofficefurniture.com/high-back-conference-chair-pd43833989.html",
-      "image": "/images/manufacturer-models/hyof-arico-a.jpg",
-      "sections": [
-        [
-          "Identity and source",
-          "The Hongye manufacturer catalogue identifies this product as model HYOF-Arico-A."
-        ],
-        [
-          "Meeting table layout",
-          "Record clear height below the table, spacing between seats and circulation behind them. Confirm selected chair dimensions before fixing quantities."
-        ],
-        [
-          "Configuration and documentation",
-          "Confirm dimensions, materials, mechanisms and included parts for the proposed version. Request a technical sheet, sample, packaging details and assembly responsibilities before ordering."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "How can the model reference be checked?",
-          "a": "Ask for code HYOF-Arico-A on the quotation, technical sheet and sample confirmation."
-        },
-        {
-          "q": "Does the photograph confirm every option?",
-          "a": "No. It shows a manufacturer presentation. Confirm finish, base and adjustments for the selected item; price, stock and lead time require a proposal."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/en/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "en/collections/hy-hm7372l",
-      "source": "https://hymobilier.com/en/collections/hy-hm7372l/",
-      "title": "Office chair for meeting areas Hongye HY-HM7372L",
-      "summary": "HY-HM7372L is presented with different base configurations. Select a specific version for your workspace.",
-      "model": "HY-HM7372L",
-      "entityType": "manufacturer-model",
-      "manufacturerSource": "https://www.hyofficefurniture.com/Executive-Chair-Swivel-Leather-Height-Adjustable-for-Office-pd521327938.html",
-      "image": "/images/manufacturer-models/hy-hm7372l.jpg",
-      "sections": [
-        [
-          "Identity and source",
-          "The Hongye manufacturer catalogue identifies this product as model HY-HM7372L."
-        ],
-        [
-          "Select the base configuration",
-          "The photograph shows a base without casters. It does not confirm every catalogue variant. Identify the proposed base, swivel function and adjustments in the quotation."
-        ],
-        [
-          "Configuration and documentation",
-          "Confirm dimensions, materials, mechanisms and included parts for the proposed version. Request a technical sheet, sample, packaging details and assembly responsibilities before ordering."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "How can the model reference be checked?",
-          "a": "Ask for code HY-HM7372L on the quotation, technical sheet and sample confirmation."
-        },
-        {
-          "q": "Does the photograph confirm every option?",
-          "a": "No. It shows a manufacturer presentation. Confirm finish, base and adjustments for the selected item; price, stock and lead time require a proposal."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/en/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
-    },
-    {
-      "id": "en/collections/hy-hma702",
-      "source": "https://hymobilier.com/en/collections/hy-hma702/",
-      "title": "Chair for reception areas Hongye HY-HMA702",
-      "summary": "A model for planning reception or discussion areas. The yellow photograph is a visual reference, not confirmation of an available finish.",
-      "model": "HY-HMA702",
-      "entityType": "manufacturer-model",
-      "manufacturerSource": "https://www.hyofficefurniture.com/Executive-Office-Chair-High-Back-Swivel-Yellow-Leather-Chair-pd541943938.html",
-      "image": "/images/manufacturer-models/hy-hma702.jpg",
-      "sections": [
-        [
-          "Identity and source",
-          "The Hongye manufacturer catalogue identifies this product as model HY-HMA702."
-        ],
-        [
-          "Reception planning",
-          "Compare the chair footprint with visitor circulation and side tables. Confirm colour using a sample and request care instructions for the selected upholstery."
-        ],
-        [
-          "Configuration and documentation",
-          "Confirm dimensions, materials, mechanisms and included parts for the proposed version. Request a technical sheet, sample, packaging details and assembly responsibilities before ordering."
-        ]
-      ],
-      "faq": [
-        {
-          "q": "How can the model reference be checked?",
-          "a": "Ask for code HY-HMA702 on the quotation, technical sheet and sample confirmation."
-        },
-        {
-          "q": "Does the photograph confirm every option?",
-          "a": "No. It shows a manufacturer presentation. Confirm finish, base and adjustments for the selected item; price, stock and lead time require a proposal."
-        }
-      ],
-      "relatedCase": {
-        "url": "https://hymobilier.com/en/projets/off-015/",
-        "relationship": "group project context only; not model supply evidence"
-      }
     }
   ]
 }
