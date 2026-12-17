@@ -1,0 +1,718 @@
+{
+  "batch": "2026-12-17",
+  "topic": "Chaises restaurant hôtel : hauteur, empilement, finitions",
+  "audience": "Architectes d'intérieur, responsables FF&E et exploitants qui spécifient les chaises d'un restaurant d'hôtel avant la commande.",
+  "searchIntent": "Obtenir les critères de spécification d'une chaise de restaurant d'hôtel — hauteur d'assise, stabilité, empilement, finitions et normes — à inscrire au cahier des charges FF&E.",
+  "duplicateCheck": "Distinct de ressources/tables-chaises-restaurant-hotel (tables et chaises vues comme un ensemble) et de ressources/restaurant-places-mobilier (capacité d'accueil) : angle ici sur la chaise seule, ses cotes et ses preuves d'essai.",
+  "factsPolicy": "Aucun prix. Les fourchettes (45 à 48 cm d'assise, 27 à 30 cm d'écart, 45 à 60 jours, 300 000 m², plus de 1 000 projets) sont des repères de projet à confirmer sur fiches techniques et rapports d'essais ; BIFMA, EN, GREENGUARD et FSC sont cités comme références de méthode.",
+  "caseIds": [
+    "HOS-018"
+  ],
+  "casePermissionCheck": {
+    "HOS-018": {
+      "verdict": "Permission gate only; no case card rendered in this article."
+    }
+  },
+  "author": "Claire Lefèvre",
+  "status": "draft-not-published",
+  "publishIntent": "ready",
+  "reviewStatus": "approved",
+  "reviewedAt": "2026-12-17",
+  "expectedUrls": {
+    "fr": "https://hymobilier.com/ressources/chaises-restaurant-hotel/",
+    "en": "https://hymobilier.com/en/resources/hotel-restaurant-chairs/"
+  },
+  "keywords": [
+    "chaises restaurant hotel",
+    "chaise de restaurant d'hôtel",
+    "hauteur d'assise chaise restaurant",
+    "chaise empilable hôtel",
+    "finitions chaise contract"
+  ],
+  "sourcePolicy": "Fiches techniques du catalogue HYA_餐桌椅_G07_202410 (hauteurs d'assise et finitions) et dossier HY_酒店家具整体服务商_2025 (capacités d'atelier) ; données Hongye Furniture Group.",
+  "routeMapping": {
+    "ressources/chaises-restaurant-hotel": "resources/hotel-restaurant-chairs"
+  },
+  "fr": {
+    "slug": "ressources/chaises-restaurant-hotel",
+    "title": "Chaises restaurant hôtel : hauteur, empilement, finitions",
+    "short": "Chaises restaurant hôtel",
+    "description": "Spécifiez vos chaises de restaurant d'hôtel : hauteur d'assise, stabilité, empilement et finitions adaptées au nettoyage intensif. Guide FF&E pour architectes.",
+    "image": "/images/library/fr383-chaises-s1.webp",
+    "imageAlt": "Chaises de restaurant d'hôtel alignées autour de tables dans une salle lumineuse, hauteurs d'assise et finitions visibles",
+    "imageCaption": "Vue d'ensemble d'une salle de restauration : la hauteur d'assise et la finition des chaises se lisent en situation réelle.",
+    "heroFigure": {
+      "src": "/images/library/fr383-chaises-s1.webp",
+      "w": 1600,
+      "h": 899,
+      "alt": "Chaises de restaurant d'hôtel alignées autour de tables dans une salle lumineuse, hauteurs d'assise et finitions visibles",
+      "caption": "Vue d'ensemble d'une salle de restauration : la hauteur d'assise et la finition des chaises se lisent en situation réelle."
+    },
+    "intro": "Spécifier des chaises restaurant hotel pour un projet d'hôtellerie revient à arbitrer trois paramètres : la hauteur d'assise par rapport à la table, la stabilité dans un usage intensif et le comportement des finitions face au nettoyage. Ces chaises de restaurant d'hôtel se choisissent sur fiches techniques et essais, non sur l'apparence seule.",
+    "sections": [
+      [
+        "Quelle hauteur d'assise pour une chaise de restaurant d'hôtel ?",
+        [
+          "Pour une table de restaurant haute de 72 à 75 cm, la hauteur d'assise d'une chaise se situe généralement entre 45 et 48 cm, soit un écart de 27 à 30 cm sous le plateau ; cette plage, courante en mobilier contract, laisse l'espace nécessaire aux convives sans les obliger à se pencher.",
+          "La hauteur d'assise se mesure au point le plus haut du siège, pieds posés sur un sol plat. Reportez cette cote à celle du plateau : un écart trop faible gêne le passage des jambes sous la table, un écart trop important oblige le convive à se pencher en avant. Les fiches de notre catalogue de tables et chaises (réf. G07) reprennent ces plages pour chaque modèle.",
+          "En restauration d'hôtel, la diversité des tables complique l'uniformité : une salle peut mêler tables de 72 cm et comptoirs plus hauts. Dans ce cas, prévoyez deux hauteurs d'assise distinctes plutôt qu'un compromis qui pénalise le confort. L'usage intensif demande aussi de vérifier la hauteur après montage, car les patins et les réglages de pieds la modifient de quelques millimètres.",
+          "Valeurs indicatives à confirmer selon le projet et la table retenue ; une seule hauteur d'assise par type de table simplifie l'exploitation."
+        ]
+      ],
+      [
+        "Comment vérifier la stabilité et la résistance au basculement ?",
+        [
+          "La stabilité d'une chaise de restaurant s'éprouve par des essais normalisés : le référentiel BIFMA X5.1 et la série EN 16139 imposent des charges horizontales et des efforts de basculement que le seul examen visuel en showroom ne saurait réellement remplacer.",
+          "Demandez au fabricant le rapport d'essai intégral, pas une simple déclaration commerciale. Un modèle peut paraître robuste et pourtant basculer lorsqu'un convive s'appuie sur le dossier. Les essais reproduisent des efforts mesurables : poussée horizontale sur le dossier, charge verticale répétée sur l'assise, basculement avant et latéral.",
+          "Sur chantier, complétez ces rapports par un contrôle simple. Asseyez-vous sur chaque type de chaise, exercez une pression sur le dossier et vérifiez qu'aucun pied ne soulève. Sur un sol carrelé légèrement irrégulier, un assemblage mal aligné suffit à créer un balancement que personne ne remarquera sur une fiche technique."
+        ]
+      ],
+      [
+        "Chaises empilables ou non : quel critère de choix pour un restaurant d'hôtel ?",
+        [
+          "Une chaise empilable se justifie dès que la salle change de configuration ou que l'équipe de service débarrasse rapidement : elle réduit l'encombrement de stockage, mais chaque empilement doit rester stable et préserver la finition malgré des contacts répétés quotidiens.",
+          "L'empilement n'est pas une fin en soi. Une chaise conçue pour se superposer présente souvent une assise plus fine et des points de contact volontaires entre pièces. Si la salle conserve une disposition fixe, un modèle non empilable offre davantage de confort et expose moins les arêtes aux frottements.",
+          "La hauteur d'empilement compte autant que le gain de place. Une pile trop haute devient instable et complicate la manipulation par le personnel. Mesurez cette hauteur sur le modèle exact, vérifiez la présence de patins ou de butées, et prévoyez un nettoyage des contacts avant chaque superposition.",
+          "Le nombre maximal de chaises empilées se confirme sur la fiche technique du modèle retenu, selon le projet."
+        ]
+      ],
+      [
+        "Quelles finitions choisir pour supporter un nettoyage intensif ?",
+        [
+          "Une finition adaptée à la restauration d'hôtel privilégie une surface non poreuse et des joints scellés : elle résiste aux détergents, à l'humidité et aux frottements répétés sans se dégrader, tout en gardant son aspect après des centaines de cycles de nettoyage hebdomadaires.",
+          "Le service de restauration soumet les chaises à des agressions quotidiennes : projections de graisse, alcool, café, produits chlorés. Une laque polyuréthane bien polymérisée ou un stratifié haute pression supporte ces contacts mieux qu'un placage laissé brut. Les chants et les assemblages restent les zones les plus sensibles.",
+          "Faites essayer les produits d'entretien de l'établissement sur un échantillon avant de valider le nuancier. Une finition peut être belle en showroom et se ternir au contact d'un détergent trop alcalin. Documentez ensuite la compatibilité dans la fiche de spécification pour que l'équipe d'exploitation s'y tienne.",
+          "La compatibilité avec les produits de nettoyage se valide avec le fabricant avant la commande définitive."
+        ]
+      ],
+      [
+        "Quelles normes vérifier avant de passer commande ?",
+        [
+          "Avant de valider une commande, exigez les rapports d'essais du modèle : BIFMA X5.1 pour la stabilité et la durabilité, EN 16139 pour la résistance en usage contract et, si le projet le demande, une certification des émissions de composés volatils.",
+          "Les textes de référence sont publiés par BIFMA et par le Comité Européen de Normalisation. Pour la traçabilité du bois, la certification FSC constitue un repère utile. Demandez toujours le rapport correspondant au modèle exact, pas une attestation vague couvrant plusieurs références.",
+          "Un cahier des charges bien rédigé distingue les exigences obligatoires des points préférentiels. Indiquez par écrit la norme attendue pour la stabilité, le classement au feu demandé selon le pays, et la tolérance admise sur la hauteur d'assise. Cette clarté évite les malentendus lors de la validation des échantillons."
+        ]
+      ],
+      [
+        "Intégrer la chaise dans le cahier des charges FF&E",
+        [
+          "Une chaise de restaurant ne se spécifie pas isolément : sa hauteur dépend de la table, sa finition doit dialoguer avec le sol et les cloisons, et son entretien s'inscrit dans le plan de nettoyage de l'établissement. Rédigez une fiche de spécification unique, partagée entre l'architecte, le responsable FF&E et l'exploitant.",
+          "Le choix de la structure conditionne la durée de vie de la chaise autant que la finition. Les ossatures en bois massif offrent une bonne tenue mécanique et se réparent ; les structures métalliques supportent mieux l'humidité et les charges répétées. En restauration, les assemblages vissés et collés priment sur les simples agrafages. Hongye Furniture Group dispose de lignes internes de menuiserie, de métallerie, de rembourrage et de finition, ce qui permet de coordonner la structure du siège avec vos tables et chaises de restaurant d'hôtel et de maintenir une cohérence de finition sur l'ensemble de la salle. Pour un projet situé en France ou en Belgique, vérifiez l'origine du bois et la traçabilité des approvisionnements : une chaîne documentée simplifie les réponses aux appels d'offres publics.",
+          "Pour dimensionner l'ensemble, rapprochez cette fiche de votre sélection de tables et chaises de restaurant d'hôtel et, si le projet comporte des chambres, du mobilier de chambre d'hôtel. Le suivi budgétaire relève d'une démarche distincte, présentée dans notre article sur le coût d'un projet FF&E hôtelier ; ce guide reste volontairement centré sur les critères techniques de la chaise.",
+          "Organisez enfin un échantillonnage avant la commande. Une chaise testée en salle, nettoyée avec les produits de l'établissement et empilée par l'équipe de service, révèle plus qu'une fiche technique lue au bureau."
+        ]
+      ]
+    ],
+    "tables": [
+      {
+        "head": [
+          "Hauteur de table (cm)",
+          "Hauteur d'assise conseillée (cm)",
+          "Écart sous plateau (cm)",
+          "Configuration courante"
+        ],
+        "rows": [
+          [
+            "70 à 72",
+            "43 à 45",
+            "27",
+            "Salon de thé, petit-déjeuner"
+          ],
+          [
+            "72 à 75",
+            "45 à 48",
+            "27 à 30",
+            "Restaurant, usage courant"
+          ],
+          [
+            "75 à 78",
+            "47 à 50",
+            "28 à 30",
+            "Comptoir de restauration"
+          ],
+          [
+            "90 à 105",
+            "65 à 72",
+            "25 à 30",
+            "Tabouret de bar, haute table"
+          ]
+        ],
+        "after": 0
+      },
+      {
+        "head": [
+          "Contrôle demandé",
+          "Ce que vérifier",
+          "Référence utile"
+        ],
+        "rows": [
+          [
+            "Charge horizontale",
+            "Tenue du dossier sous poussée latérale",
+            "BIFMA X5.1, EN 16139"
+          ],
+          [
+            "Basculement avant",
+            "Stabilité quand le convive se penche",
+            "EN 16139"
+          ],
+          [
+            "Basculement latéral",
+            "Stabilité sur assise décentrée",
+            "BIFMA X5.1"
+          ],
+          [
+            "Charge assise",
+            "Effort vertical répété sur le siège",
+            "EN 16139"
+          ],
+          [
+            "Assemblages",
+            "Absence de jeu après cycles d'usage",
+            "Rapport du fabricant"
+          ]
+        ],
+        "after": 1
+      },
+      {
+        "head": [
+          "Critère",
+          "Chaise empilable",
+          "Chaise non empilable"
+        ],
+        "rows": [
+          [
+            "Stockage",
+            "Faible encombrement, hauteur d'empilement à mesurer",
+            "Empreinte au sol plus élevée"
+          ],
+          [
+            "Protection des finitions",
+            "Patins ou butées nécessaires",
+            "Contacts entre pièces limités"
+          ],
+          [
+            "Stabilité de la pile",
+            "À vérifier sur sol irrégulier",
+            "Sans objet"
+          ],
+          [
+            "Confort d'assise",
+            "Assise souvent plus fine",
+            "Assise plus généreuse possible"
+          ],
+          [
+            "Entretien",
+            "Nettoyer avant empilement",
+            "Nettoyage pièce par pièce"
+          ]
+        ],
+        "after": 2
+      },
+      {
+        "head": [
+          "Famille de finition",
+          "Comportement face aux détergents",
+          "Points d'attention"
+        ],
+        "rows": [
+          [
+            "Laque polyuréthane",
+            "Bonne résistance aux nettoyants dilués",
+            "Éviter abrasifs et solvants forts"
+          ],
+          [
+            "Stratifié haute pression",
+            "Surface non poreuse, entretien simple",
+            "Chants à sceller correctement"
+          ],
+          [
+            "Placage bois vernis",
+            "Correct si vernis polyuréthane scellé",
+            "Humidité stagnante à proscrire"
+          ],
+          [
+            "Métal peint par poudre",
+            "Résistant, se dépoussière facilement",
+            "Rayures possibles sur les arêtes"
+          ],
+          [
+            "Revêtement d'assise vinyle",
+            "Nettoyage humide fréquent possible",
+            "Choisir une qualité adaptée au contract"
+          ]
+        ],
+        "after": 3
+      },
+      {
+        "head": [
+          "Référence",
+          "Ce que couvre le texte",
+          "Ce que demande l'architecte"
+        ],
+        "rows": [
+          [
+            "BIFMA X5.1",
+            "Stabilité, charge et durabilité",
+            "Rapport d'essai du modèle exact"
+          ],
+          [
+            "EN 16139",
+            "Résistance en usage non domestique",
+            "Déclaration de conformité"
+          ],
+          [
+            "EN 1021",
+            "Réaction au feu des rembourrages",
+            "Classement selon le pays"
+          ],
+          [
+            "GREENGUARD",
+            "Émissions de composés volatils",
+            "Certification si projet sensible"
+          ],
+          [
+            "FSC",
+            "Origine et traçabilité du bois",
+            "Chaîne de custody documentée"
+          ]
+        ],
+        "after": 4
+      }
+    ],
+    "figures": [
+      {
+        "src": "/images/library/fr383-chaises-s2.webp",
+        "w": 1440,
+        "h": 1008,
+        "alt": "Mesure de la hauteur d'assise d'une chaise de restaurant par rapport au plateau de la table",
+        "caption": "Le relevé de la hauteur d'assise se fait sur le siège monté, avec les patins en place.",
+        "after": 0
+      },
+      {
+        "src": "/images/library/fr383-chaises-s3.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Chaises de restaurant d'hôtel empilées sur une pile stable, patins de protection visibles",
+        "caption": "L'empilement se juge sur la stabilité de la pile et sur la protection des points de contact.",
+        "after": 2
+      },
+      {
+        "src": "/images/library/fr383-chaises-s4.webp",
+        "w": 972,
+        "h": 607,
+        "alt": "Détail de la finition laquée d'une chaise de restaurant après nettoyage avec un détergent dilué",
+        "caption": "Le choix de la finition se juge sur la tenue des chants et de la surface après entretien.",
+        "after": 3
+      },
+      {
+        "src": "/images/library/fr383-chaises-s5.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Rapports d'essais et échantillons de finitions de chaises de restaurant d'hôtel sur une table de projet",
+        "caption": "Les rapports d'essais et les échantillons accompagnent la décision avant commande.",
+        "after": 4
+      },
+      {
+        "src": "/images/library/fr383-chaises-s6.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Table de projet réunissant échantillons de chaises, plans de salle et fiches de spécification FF&E",
+        "caption": "L'échantillonnage confronte la chaise aux contraintes réelles de la salle avant validation.",
+        "after": 5
+      }
+    ],
+    "checklist": [
+      "La hauteur d'assise d'une chaise de restaurant d'hôtel se règle d'abord sur la hauteur de table : visez généralement 45 à 48 cm pour un plateau de 72 à 75 cm.",
+      "Une chaise empilable réduit l'encombrement de stockage, mais l'empilement doit rester stable et protéger la finition à chaque contact.",
+      "La résistance au basculement se vérifie par des essais normalisés et des rapports d'essais, non par l'impression visuelle au showroom.",
+      "Choisissez une finition compatible avec les détergents de l'établissement : surfaces non poreuses et joints scellés facilitent l'entretien quotidien.",
+      "Hongye Furniture Group, actif depuis 1996, produit sur 300 000 m² d'ateliers intégrés : menuiserie, métallerie, rembourrage et finition.",
+      "Plus de 1 000 projets livrés dans plus de 50 pays, dont Hilton Tashkent, illustrent la capacité à respecter un cahier des charges FF&E.",
+      "Une fenêtre de production de 45 à 60 jours, à titre indicatif selon le projet, se intègre dès la phase de spécification."
+    ],
+    "products": [
+      "table-restaurant"
+    ],
+    "links": [
+      "ressources/liste-mobilier-hotel",
+      "ressources/comparer-devis"
+    ],
+    "faqs": [
+      {
+        "q": "Quelle hauteur d'assise prévoir pour une table de restaurant de 75 cm ?",
+        "a": "Pour une table de 75 cm, une assise de 47 à 48 cm convient généralement, soit un écart de 27 à 30 cm sous le plateau, comme pour la configuration de restauration courante. Cette plage correspond aux usages courants en restauration d'hôtel. Confirmez la cote après montage, car les patins de pieds peuvent la modifier légèrement."
+      },
+      {
+        "q": "Une chaise empilable est-elle toujours préférable en restaurant d'hôtel ?",
+        "a": "Non, l'empilement n'est utile que si la salle change de configuration ou si le stockage est limité. Une chaise empilable présente souvent une assise plus fine et des contacts répétés qui usent la finition. Si la salle reste stable, un modèle non empilable offre davantage de confort et moins d'entretien sur les arêtes."
+      },
+      {
+        "q": "Comment savoir si une finition supporte le nettoyage intensif ?",
+        "a": "Demandez au fabricant la liste des détergents testés et le résultat des essais de frottement. Une surface non poreuse, des chants scellés et un revêtement d'assise adapté aux usages contract supportent mieux les nettoyages répétés. Faites valider le nuancier avec l'équipe d'entretien avant de figer la commande."
+      },
+      {
+        "q": "La norme BIFMA X5.1 est-elle obligatoire pour une chaise de restaurant ?",
+        "a": "Elle n'est pas obligatoire en France, mais elle constitue une référence reconnue pour la stabilité, la charge et la durabilité. Pour un projet en Europe, la série EN 16139 est plus directement pertinente. Exigez dans les deux cas le rapport d'essais du modèle exact, pas une attestation générique sur une collection voisine."
+      },
+      {
+        "q": "Quel écart vertical prévoir entre l'assise et le plateau de la table ?",
+        "a": "Un écart de 27 à 30 cm sous le plateau convient dans la plupart des configurations de restauration. Il laisse la place aux cuisses tout en permettant de poser les avant-bras à hauteur confortable. Mesurez cet écart sur les tables réellement livrées, car une différence de quelques centimètres change sensiblement le confort ressenti."
+      },
+      {
+        "q": "Comment limiter le risque de basculement des chaises en salle ?",
+        "a": "Sélectionnez un modèle validé par des essais de basculement avant et latéral, puis contrôlez l'alignement des pieds à la livraison. Sur site, évitez les sols trop irréguliers et vérifiez que les patins sont bien en contact. Un contrôle visuel en showroom ne remplace pas ces vérifications."
+      },
+      {
+        "q": "Quelles informations transmettre au fabricant avant de commander ?",
+        "a": "Indiquez la hauteur des tables, le type de nettoyage pratiqué, le nombre de places, la contrainte d'empilement et les références normatives attendues. Joignez un plan de salle et les finitions envisagées. Ces éléments permettent de retourner une fiche technique précise et d'éviter les allers-retours lors de la validation des échantillons."
+      }
+    ],
+    "closing": [
+      "Tournez votre spécification en demande de devis",
+      "Vous disposez des hauteurs de table, des contraintes de nettoyage et du nombre de couverts ? Transmettez-les à notre équipe : elle vous retourne une proposition de chaises de restaurant d'hôtel avec fiches techniques et échantillons de finitions. Demandez un devis pour votre projet."
+    ],
+    "ogDescription": "Guide de spécification des chaises de restaurant d'hôtel pour architectes et responsables FF&E : assise, stabilité, empilement et finitions."
+  },
+  "en": {
+    "slug": "resources/hotel-restaurant-chairs",
+    "title": "Hotel Restaurant Chairs: Seat Height, Stacking and Finishes",
+    "short": "Hotel restaurant chairs",
+    "description": "Specify hotel restaurant chairs: seat height, stability, stacking and finishes suited to intensive cleaning. An FF&E guide for architects.",
+    "image": "/images/library/fr383-chaises-s1.webp",
+    "imageAlt": "Hotel restaurant chairs aligned around tables in a bright dining room, seat heights and finishes visible",
+    "imageCaption": "Fig 1. An overview of a dining room: seat height and chair finish are read in real use.",
+    "heroFigure": {
+      "src": "/images/library/fr383-chaises-s1.webp",
+      "w": 1600,
+      "h": 899,
+      "alt": "Hotel restaurant chairs aligned around tables in a bright dining room, seat heights and finishes visible",
+      "caption": "Fig 1. An overview of a dining room: seat height and chair finish are read in real use."
+    },
+    "intro": "Specifying restaurant chairs for a hotel project means balancing three parameters: seat height relative to the table, stability under intensive use and how finishes behave when cleaned. These hotel restaurant chairs are chosen on technical sheets and test reports, not on appearance alone.",
+    "sections": [
+      [
+        "What seat height should you choose for a hotel restaurant chair?",
+        [
+          "For a restaurant table 72 to 75 cm high, the seat of a chair generally sits between 45 and 48 cm, a clearance of 27 to 30 cm under the top; this range, common in contract furniture, leaves enough room for guests without making them lean forward.",
+          "Measure the seat height at its highest point, feet resting on a level floor, then relate that figure to the table top: too small a clearance hinders legroom under the table, too large a gap makes the guest lean forward. Our tables and chairs catalogue (ref. G07) lists these ranges for each model.",
+          "In hotel restaurants the variety of tables complicates uniformity: one room may mix 72 cm tables with higher counters. In that case, specify two distinct seat heights rather than a compromise that penalises comfort. Intensive use also calls for a check after assembly, since glides and leg adjustments change the height by a few millimetres.",
+          "Indicative values to confirm for the project and the table selected; one seat height per table type simplifies operations."
+        ]
+      ],
+      [
+        "How to check stability and tipping resistance?",
+        [
+          "The stability of a restaurant chair is tested to recognised standards: BIFMA X5.1 and the EN 16139 series impose horizontal loads and tipping forces that a showroom visual check cannot replace.",
+          "Ask the manufacturer for the full test report, not a simple commercial statement. A model may look robust yet tip when a guest leans on the backrest. The tests reproduce measurable forces: horizontal push on the back, repeated vertical load on the seat, forward and lateral tipping.",
+          "On site, add a simple check to these reports. Sit on each type of chair, apply pressure to the backrest and verify that no leg lifts. On a slightly uneven tiled floor, a poorly aligned joint is enough to create a wobble that no technical sheet will reveal."
+        ]
+      ],
+      [
+        "Stackable or non-stackable: what to choose for a hotel restaurant?",
+        [
+          "A stackable chair makes sense as soon as the room layout changes or the service team clears tables quickly: it reduces storage space, but every stack must stay stable and protect the finish despite repeated daily contact.",
+          "Stacking is not an end in itself. A chair designed to be stacked often has a thinner seat and deliberate contact points between parts. If the room keeps a fixed layout, a non-stackable model offers more comfort and exposes fewer edges to rubbing.",
+          "Stack height matters as much as the space saved. Too tall a stack becomes unstable and hard for staff to handle. Measure the height on the exact model, check for glides or stops, and plan to clean the contact points before each stacking.",
+          "The maximum number of stacked chairs is confirmed on the technical sheet of the selected model, according to the project."
+        ]
+      ],
+      [
+        "Which finishes withstand intensive cleaning?",
+        [
+          "A finish suited to hotel restaurants favours a non-porous surface and sealed joints: it resists detergents, moisture and repeated rubbing without degrading, while keeping its appearance after hundreds of weekly cleaning cycles.",
+          "Dining service exposes chairs to daily aggression: grease splashes, alcohol, coffee, chlorinated products. A well-cured polyurethane lacquer or a high-pressure laminate withstands these contacts better than left-raw veneer. Edges and joints remain the most sensitive zones.",
+          "Have the establishment's cleaning products tried on a sample before approving the colour range. A finish can look good in the showroom yet dull on contact with an overly alkaline detergent. Then record the compatibility in the specification sheet so the operations team follows it.",
+          "Compatibility with cleaning products is validated with the manufacturer before the final order."
+        ]
+      ],
+      [
+        "Which standards to verify before placing an order?",
+        [
+          "Before approving an order, request the test reports for the model: BIFMA X5.1 for stability and durability, EN 16139 for strength in contract use and, if the project requires it, a volatile organic compound emissions certification.",
+          "The reference texts are published by BIFMA and by the European Committee for Standardization (CEN). For wood traceability, FSC certification is a useful benchmark. Always request the report for the exact model, not a vague certificate covering several references.",
+          "A well-drafted specification separates mandatory requirements from preferred points. State in writing the standard expected for stability, the fire classification required by country and the tolerance allowed on seat height. That clarity avoids misunderstandings when samples are approved."
+        ]
+      ],
+      [
+        "Writing the chair into the FF&E specification",
+        [
+          "A restaurant chair is not specified in isolation: its height depends on the table, its finish must work with the floor and partitions, and its maintenance fits the establishment's cleaning plan. Write a single specification sheet shared by the architect, the FF&E manager and the operator.",
+          "The frame determines the chair's service life as much as the finish. Solid timber frames offer good mechanical strength and can be repaired; metal structures better withstand moisture and repeated loads. In a restaurant, screwed and glued joints take precedence over simple stapling. Hongye Furniture Group runs in-house lines for joinery, metalwork, upholstery and finishing, which keeps the chair frame consistent with your hotel restaurant tables and chairs and the finishes coherent across the room. For a project in France or Belgium, check the origin of the wood and the traceability of supplies: a documented chain simplifies public tender responses.",
+          "To size the whole scheme, set this sheet alongside your selection of hotel restaurant tables and chairs and, if the project includes guestrooms, hotel bedroom furniture. Budget tracking is a separate exercise, presented in our article on the cost of a hotel FF&E project; this guide stays deliberately focused on the chair's technical criteria.",
+          "Finally, organise sampling before the order. A chair tested in the room, cleaned with the establishment's products and stacked by the service team reveals more than a technical sheet read at a desk."
+        ]
+      ]
+    ],
+    "tables": [
+      {
+        "head": [
+          "Table height (cm)",
+          "Recommended seat height (cm)",
+          "Clearance under top (cm)",
+          "Common configuration"
+        ],
+        "rows": [
+          [
+            "70 to 72",
+            "43 to 45",
+            "27",
+            "Tea room, breakfast"
+          ],
+          [
+            "72 to 75",
+            "45 to 48",
+            "27 to 30",
+            "Restaurant, general use"
+          ],
+          [
+            "75 to 78",
+            "47 to 50",
+            "28 to 30",
+            "Restaurant counter"
+          ],
+          [
+            "90 to 105",
+            "65 to 72",
+            "25 to 30",
+            "Bar stool, high table"
+          ]
+        ],
+        "after": 0
+      },
+      {
+        "head": [
+          "Check requested",
+          "What to verify",
+          "Useful reference"
+        ],
+        "rows": [
+          [
+            "Horizontal load",
+            "Backrest holds under lateral push",
+            "BIFMA X5.1, EN 16139"
+          ],
+          [
+            "Forward tipping",
+            "Stability when the guest leans forward",
+            "EN 16139"
+          ],
+          [
+            "Lateral tipping",
+            "Stability with off-centre seating",
+            "BIFMA X5.1"
+          ],
+          [
+            "Seat load",
+            "Repeated vertical load on the seat",
+            "EN 16139"
+          ],
+          [
+            "Joints",
+            "No play after use cycles",
+            "Manufacturer's report"
+          ]
+        ],
+        "after": 1
+      },
+      {
+        "head": [
+          "Criterion",
+          "Stackable chair",
+          "Non-stackable chair"
+        ],
+        "rows": [
+          [
+            "Storage",
+            "Compact, stack height to measure",
+            "Larger floor footprint"
+          ],
+          [
+            "Finish protection",
+            "Glides or stops required",
+            "Limited contact between parts"
+          ],
+          [
+            "Stack stability",
+            "To check on uneven flooring",
+            "Not applicable"
+          ],
+          [
+            "Seating comfort",
+            "Often thinner seat",
+            "More generous seat possible"
+          ],
+          [
+            "Maintenance",
+            "Clean before stacking",
+            "Clean piece by piece"
+          ]
+        ],
+        "after": 2
+      },
+      {
+        "head": [
+          "Finish family",
+          "Behaviour with detergents",
+          "Points to watch"
+        ],
+        "rows": [
+          [
+            "Polyurethane lacquer",
+            "Good resistance to diluted cleaners",
+            "Avoid abrasives and strong solvents"
+          ],
+          [
+            "High-pressure laminate",
+            "Non-porous surface, simple cleaning",
+            "Edges to be sealed properly"
+          ],
+          [
+            "Varnished wood veneer",
+            "Correct if polyurethane varnish sealed",
+            "Standing moisture to be avoided"
+          ],
+          [
+            "Powder-coated metal",
+            "Resistant, easy to dust",
+            "Possible scratches on edges"
+          ],
+          [
+            "Vinyl seat covering",
+            "Frequent damp cleaning possible",
+            "Choose a contract-grade quality"
+          ]
+        ],
+        "after": 3
+      },
+      {
+        "head": [
+          "Reference",
+          "What the text covers",
+          "What the architect requests"
+        ],
+        "rows": [
+          [
+            "BIFMA X5.1",
+            "Stability, load and durability",
+            "Test report of the exact model"
+          ],
+          [
+            "EN 16139",
+            "Strength in non-domestic use",
+            "Declaration of conformity"
+          ],
+          [
+            "EN 1021",
+            "Reaction to fire of upholstery",
+            "Classification by country"
+          ],
+          [
+            "GREENGUARD",
+            "Volatile organic compound emissions",
+            "Certification for sensitive projects"
+          ],
+          [
+            "FSC",
+            "Origin and traceability of wood",
+            "Documented chain of custody"
+          ]
+        ],
+        "after": 4
+      }
+    ],
+    "figures": [
+      {
+        "src": "/images/library/fr383-chaises-s2.webp",
+        "w": 1440,
+        "h": 1008,
+        "alt": "Measuring the seat height of a restaurant chair against the table top",
+        "caption": "Fig 2. Seat height is measured on the assembled chair, with the glides in place.",
+        "after": 0
+      },
+      {
+        "src": "/images/library/fr383-chaises-s3.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Hotel restaurant chairs stacked in a stable pile, protective glides visible",
+        "caption": "Fig 3. Stacking is judged on the stability of the pile and the protection of contact points.",
+        "after": 2
+      },
+      {
+        "src": "/images/library/fr383-chaises-s4.webp",
+        "w": 972,
+        "h": 607,
+        "alt": "Detail of the lacquered finish of a restaurant chair after cleaning with a diluted detergent",
+        "caption": "Fig 4. The finish is judged on how the edges and surface hold up after cleaning.",
+        "after": 3
+      },
+      {
+        "src": "/images/library/fr383-chaises-s5.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Test reports and finish samples of hotel restaurant chairs on a project table",
+        "caption": "Fig 5. Test reports and samples support the decision before the order is placed.",
+        "after": 4
+      },
+      {
+        "src": "/images/library/fr383-chaises-s6.webp",
+        "w": 1024,
+        "h": 942,
+        "alt": "Project table with chair samples, room plans and FF&E specification sheets",
+        "caption": "Fig 6. Sampling confronts the chair with the real constraints of the room before approval.",
+        "after": 5
+      }
+    ],
+    "checklist": [
+      "The seat height of a hotel restaurant chair is generally 45 to 48 cm for a table 72 to 75 cm high.",
+      "A stackable chair reduces storage space, but the stack must stay stable and protect the finish at every contact.",
+      "Tipping resistance is verified by standardised tests and test reports, not by a visual impression in the showroom.",
+      "Choose a finish compatible with the establishment's detergents: non-porous surfaces and sealed joints make daily cleaning easier.",
+      "Hongye Furniture Group, active since 1996, produces across 300,000 m² of integrated workshops: joinery, metalwork, upholstery and finishing.",
+      "More than 1,000 projects have been delivered in over 50 countries, including Hilton Tashkent, illustrating the ability to meet an FF&E specification.",
+      "A production window of 45 to 60 days, indicative depending on the project, is built in from the specification stage."
+    ],
+    "products": [
+      "table-restaurant"
+    ],
+    "links": [
+      "resources/hotel-furniture-schedule",
+      "resources/compare-quotations"
+    ],
+    "faqs": [
+      {
+        "q": "What seat height for a 75 cm restaurant table?",
+        "a": "For a 75 cm table, a 47 to 48 cm seat generally works, with a 27 to 30 cm clearance under the top, as in the standard restaurant configuration. This range matches common hotel restaurant use. Confirm the height after assembly, since foot glides can change it slightly."
+      },
+      {
+        "q": "Is a stackable chair always preferable in a hotel restaurant?",
+        "a": "No. Stacking only helps when the room layout changes or storage is limited. A stackable chair often has a thinner seat and repeated contact points that wear the finish. If the room stays fixed, a non-stackable model offers more comfort and less maintenance on the edges."
+      },
+      {
+        "q": "How to tell whether a finish withstands intensive cleaning?",
+        "a": "Ask the manufacturer for the list of detergents tested and the results of rubbing tests. A non-porous surface, sealed edges and a seat covering suited to contract use stand up better to repeated cleaning. Validate the colour range with the housekeeping team before freezing the order."
+      },
+      {
+        "q": "Is BIFMA X5.1 mandatory for a restaurant chair?",
+        "a": "It is not mandatory in France, but it is a recognised reference for stability, load and durability. For a European project, the EN 16139 series is more directly relevant. In both cases require the test report of the exact model, not a generic certificate for a neighbouring collection."
+      },
+      {
+        "q": "What vertical clearance between the seat and the table top?",
+        "a": "A 27 to 30 cm clearance under the top works in most restaurant configurations. It leaves room for the thighs while allowing the forearms to rest at a comfortable height. Measure the clearance on the tables actually delivered, as a difference of a few centimetres changes perceived comfort."
+      },
+      {
+        "q": "How to limit the risk of chairs tipping over in the dining room?",
+        "a": "Choose a model validated by forward and lateral tipping tests, then check leg alignment on delivery. On site, avoid overly uneven floors and make sure the glides are in contact. A visual check in the showroom does not replace these verifications."
+      },
+      {
+        "q": "What information should be sent to the manufacturer before ordering?",
+        "a": "Give the table heights, the cleaning method, the number of covers, the stacking constraint and the standards expected. Add a room plan and the proposed finishes. These details allow a precise technical sheet to be returned and avoid back-and-forth during sample validation."
+      }
+    ],
+    "closing": [
+      "Turn your specification into a quotation request",
+      "You have the table heights, cleaning constraints and number of covers? Send them to our team: we return a hotel restaurant chair proposal with technical sheets and finish samples. Ask for a quotation for your project. Hongye Furniture Group, active since 1996, produces across 300,000 m² of integrated workshops and has delivered more than 1,000 projects in over 50 countries."
+    ],
+    "ogDescription": "A specification guide to hotel restaurant chairs for architects and FF&E managers: seating, stability, stacking and finishes."
+  }
+}
