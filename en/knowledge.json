@@ -1748,6 +1748,58 @@
       "visibility": "public"
     },
     {
+      "id": "resources/hotel-ffe-reception",
+      "source": "https://hymobilier.com/en/resources/hotel-ffe-reception/",
+      "title": "Hotel FF&E Handover: Inspection and Defect Close-Out",
+      "summary": "Hotel FF&E handover runs in four stages: inspection on delivery, logging defects, closing them out, then installing zone by zone. Each stage closes with a signed document; without one, the delivered furniture is deemed accepted. This guide sets out the inspection points, how to keep the register and how to install by zone before opening.",
+      "sections": [
+        [
+          "What are the stages of a hotel FF&E handover?",
+          "A hotel FF&E handover follows four stages: inspection on delivery, logging defects, close-out, then installation by zone. Three documents track it: the acceptance report, the defect register and the close-out sheets. Final acceptance follows the close-out of blocking defects. In France, standard NF P 03-001 for private works contracts distinguishes acceptance with or without reservations and provides a warranty period after acceptance. For an FF&E project the same mechanics apply to each piece of furniture: record the condition delivered, write down the gap, verify the correction. The single register follows the control of nonconformities described in ISO 9001. A hotel project is rarely accepted in one go. Defects are recorded batch by batch, zone by zone, and installation can move ahead in a zone whose blocking defects are closed. Three moments stand apart: pre-shipment inspection at the factory, acceptance on delivery, with or without reservations, and final acceptance. The sequence is prepared from the specification stage, when inspection points and expected evidence are named, as detailed in our guide to the FF&E specification and hotel tender documents. The most cost-effective preparation remains pre-shipment inspection: a factory visit or a pre-packing inspection report checking finishes, dimensions, room-by-room carton labelling and documents. A piece corrected before dispatch is corrected in the workshop; discovered on arrival, it opens a defect, a rework and a round trip that weigh on the schedule."
+        ],
+        [
+          "What checks should be made when FF&E furniture is delivered?",
+          "Six families of checks are made on delivery: quantities and packing, references and finishes, dimensions, surface and edge condition, hardware and instructions, documents and certificates. Quantity and condition are checked on every piece; dimensional checking is typically done by sampling 5–10% of the units in a batch. Inspection takes place in a dedicated area, a show room or a cleared corridor, before anything goes upstairs. Cartons are opened against the room-by-room delivery note, checked off, then compared with the approved drawing and the approved finish sample (see our guide to sample approval). A piece scratched before installation is logged; the same scratch found after the bed base is lifted becomes a dispute. It is better to photograph each piece before moving it. Dimensions are the quietest point of vigilance. Overall dimensions are measured on the finished piece, with a usual tolerance of ±2 mm on hotel joinery. The dimensions to check first govern use: seat height, worktop height, drawer clearance above the floor, door swing. Our guide to hotel room desks details these values for the desk. Sampling inspection follows the principles of ISO 2859-1. Finishes and documents close the inspection. Tone and veneer grain are read under the light of the room, not under dock lighting. Panels and upholstery arrive with the emission reports called for in the specification (GREENGUARD certification) and the fire reaction reports from a laboratory such as CSTB; for seating, contractual test reports (BIFMA protocols) give the expected performance."
+        ],
+        [
+          "How is a defect logged on delivery?",
+          "A defect is logged on delivery on a numbered sheet: batch, room, reference, defect, photo, requested deadline and person responsible. Entered in the client's single register, it commits the supplier; a verbal defect notice triggers no obligation to put things right. Three levels are distinguished. An observation informs the supplier without affecting acceptance. A minor defect concerns a finish or an adjustment that does not hinder use: installation may go ahead, but the defect must be closed before final acceptance. A major defect affects structure, safety, hardware or a dimension out of tolerance: the piece is set aside and does not go into the room. The sheet lets someone who was not present find the piece: room number, side of the bed, serial number or carton label, plus a photo taken with the label visible. Numbering runs continuously across the project, for example FR-001: a single number prevents a defect being logged twice. The register is updated on the day the defect is found, not at the end of the week. Each line carries the issuer, the date, the status and the supporting document: it drives the rework schedule, the tracking of deadlines and the file handed to the operator. Our hotel furniture checklist guide gives the headings of the sheet."
+        ],
+        [
+          "How are defects closed out?",
+          "Defects are closed out through a joint inspection after rework: the piece or the zone is reviewed, the correction photographed, then a signed close-out sheet filed in the register. Final acceptance follows the last close-out, generally 15–30 days after delivery. Four routes exist. On-site touch-up covers adjustments, hinge play, edge banding or glue marks. Part replacement is required when the defect cannot be repaired or the hardware is damaged. Workshop rework concerns veneer, upholstery, lacquer or structure. Finally, documented acceptance of a minor defect, signed by the client, closes a defect without rework. Proof of close-out is built like the defect itself: a sheet, a before photo, an after photo, the date and the signatory. A rework accepted on a verbal promise reopens the dispute at final acceptance. The supplier proposes the correction and provides the parts; the project manager inspects; the person who raised the defect confirms. Close-out must be kept separate from putting into service: a room whose major defects are closed can be released for sale even while a minor defect is still open, the decision resting with the operator. The cost structure of rework is described in our guide to hotel FF&E project costs."
+        ],
+        [
+          "How is installation organised by zone?",
+          "Installation is planned by zone: a show room is set up and approved first, then rooms follow in blocks, floor by floor, in the order casegoods, seating and loose furniture. A zone is ready for handover only when its technical prerequisites are complete. A zone is defined by shared access: one corridor, one service lift, one floor. This split limits overlap with other trades and protects installed finishes. Allow for the weight of crates, the lift capacity and protection of floors and doors. The installation order is fixed. Casegoods (headboards, bedside tables, desks, wardrobes) go in first, on sockets and reservations already checked; seating comes next, once access and curtains are in place; loose furniture and decorative items close the sequence. Packaging is removed the same day, one fewer breakage risk and one fewer obstacle to inspection. The zone schedule states, for each set, the number of rooms, the prerequisites and the order of passage; it is agreed with the operator, who opens rooms to the teams. A phased renovation project follows the same logic by shifting the zone under works."
+        ],
+        [
+          "Who is responsible for what during FF&E handover?",
+          "Four roles share the handover, each with its own responsibility: the operator checks use, the FF&E architect rules on contractual conformity, the installer records installation faults, the supplier deals with manufacturing faults. Each role signs for what it inspects, and a defect is closed only after the person who raised it has inspected the correction. Roles are allocated by the cause of the defect. A drawer that rubs after installation is an installation matter; if it rubs because the runner arrived bowed, it is a manufacturing matter. An edge lifted on a piece straight from the factory calls for supplier rework; an edge marked during assembly, a touch-up by the installer. The project manager reclassifies the defect on inspection. The operator brings a view the others do not have: the guest's. They open drawers, work the lamps switched from the bed, test the stability of a chair, check that the bedside table light is enough to read by. Their remarks, entered as observations, complete the contractual inspection points."
+        ]
+      ],
+      "checklist": [
+        "A hotel FF&E handover runs in four stages: inspection on delivery, logging defects, close-out, then installation by zone.",
+        "Every piece is checked for quantity, reference, finish, dimension and condition; dimensional checking is typically done by sampling 5–10% of the units in a batch.",
+        "A defect is written up on a numbered sheet (batch, room, reference, defect, photo) and tracked in a single register until it is closed.",
+        "Close-out is declared on written evidence: before and after photos, an on-site inspection, then a signed acceptance report.",
+        "Furniture is installed by zone, starting from an approved show room, then in blocks, in the order casegoods, seating and loose furniture.",
+        "A distinguishing point: Hongye Furniture Group inspects before dispatch at the factory and labels cartons by room, which shortens checking on delivery.",
+        "A complete handover file (acceptance report, register, technical sheets, certificates) conditions final acceptance and the warranty."
+      ],
+      "questions": [],
+      "scope": "resources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/en/resources/hotel-furniture-schedule/",
+        "https://hymobilier.com/en/references/hotel-room/",
+        "https://hymobilier.com/en/collections/hotel-guestroom-set/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/hotel-room",
       "source": "https://hymobilier.com/en/references/hotel-room/",
       "title": "A guestroom composition reference",

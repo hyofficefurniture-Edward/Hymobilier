@@ -1779,6 +1779,58 @@
       "visibility": "public"
     },
     {
+      "id": "ressources/reception-ffe-hotel",
+      "source": "https://hymobilier.com/ressources/reception-ffe-hotel/",
+      "title": "Réception FF&E d'hôtel : contrôle et levée des réserves",
+      "summary": "La réception installation FF&E hôtel se conduit en quatre temps : contrôle à la livraison, consignation des réserves, levée des réserves, puis installation par zone. Chaque temps se clôt par un document signé, sans quoi le mobilier livré est réputé accepté. Ce guide détaille les points de contrôle, la tenue du registre et l'installation par zone avant l'ouverture.",
+      "sections": [
+        [
+          "Quelles sont les étapes d'une réception installation FF&E hôtel ?",
+          "Une réception installation FF&E hôtel suit quatre étapes : contrôle à la livraison, consignation des réserves, levée, puis installation par zone. Trois documents la tracent : procès-verbal, registre des réserves et fiches de levée. La réception définitive suit la levée des réserves bloquantes. En France, la norme NF P 03-001 sur les marchés privés de travaux distingue la réception avec ou sans réserve et prévoit un délai de garantie après la réception. Pour un projet FF&E, la mécanique s'applique à la pièce de mobilier : on constate l'état livré, on écrit l'écart, on vérifie la correction. Le registre unique relève de la maîtrise des non-conformités décrite par la norme ISO 9001. Un projet hôtelier se réceptionne rarement en une seule fois. Les réserves se constatent lot par lot, zone par zone, et l'installation peut avancer sur une zone dont les réserves bloquantes sont levées. Trois moments se distinguent : le contrôle avant expédition en usine, la réception à la livraison, avec ou sans réserve, et la réception définitive. La séquence se prépare dès le cahier des charges, quand points de contrôle et preuves attendues y sont nommés, comme le détaille notre guide du cahier des charges FF&E et de l'appel d'offres hôtelier. La préparation la plus rentable reste le contrôle avant expédition : visite en usine ou rapport d'inspection avant emballage, qui vérifie finitions, cotes, repérage des colis par chambre et documents. Une pièce corrigée avant le départ l'est en atelier ; découverte à l'arrivée, elle ouvre une réserve, une reprise et un aller-retour qui pèsent sur le planning."
+        ],
+        [
+          "Quelles vérifications effectuer à la livraison du mobilier FF&E ?",
+          "Six familles de vérifications sont faites à la livraison : quantités et colisage, références et finitions, cotes, état de surface et chants, quincaillerie et notices, documents et certificats. La quantité et l'état se contrôlent sur la totalité des pièces ; le contrôle dimensionnel se fait typiquement par échantillonnage de 5–10 % des unités d'un lot. Le contrôle se tient dans une zone dédiée, chambre témoin ou couloir vidé, avant toute montée aux étages. Les colis sont ouverts avec le bordereau par chambre, pointés, puis comparés au plan approuvé et à l'échantillon de finition validé (voir notre guide de la confirmation des échantillons). Une pièce rayée avant montage se consigne ; la même rayure constatée après levage du sommier devient un litige. Mieux vaut photographier chaque pièce avant de la déplacer. Les cotes sont le point de vigilance le plus discret. Les cotes globales se mesurent sur la pièce finie avec une tolérance courante de ±2 mm sur les menuiseries d'hôtel. Les cotes à vérifier en premier conditionnent l'usage : hauteur d'assise, hauteur de plateau, garde au sol d'un tiroir, débattement de porte. Notre guide des bureaux de chambre d'hôtel détaille ces valeurs pour le bureau. Le contrôle par échantillonnage suit les principes de la norme ISO 2859-1. Les finitions et les documents closent le contrôle. La teinte et le fil du placage se lisent sous la lumière de la chambre, pas sous celle du quai. Panneaux et tapisseries arrivent avec les rapports d'émissions demandés au cahier des charges (certification GREENGUARD) et les procès-verbaux de réaction au feu d'un laboratoire comme le CSTB ; pour les assises, les rapports d'essai contractuels (protocoles BIFMA) donnent la performance attendue."
+        ],
+        [
+          "Comment se consigne une réserve à la livraison ?",
+          "Une réserve se consigne à la livraison sur une fiche numérotée : lot, chambre, référence, défaut, photo, délai demandé et responsable. Saisie dans le registre unique du maître d'œuvre, elle engage le fournisseur ; une réserve orale ne déclenche aucune obligation de reprise. Trois niveaux se distinguent. L'observation informe le fournisseur, sans effet sur la réception. La réserve mineure porte sur une finition ou un ajustement qui ne gêne pas l'usage : la pose reste possible, mais la levée s'impose avant la réception définitive. La réserve majeure touche la structure, la sécurité, la quincaillerie ou une cote hors tolérance : la pièce est isolée et ne rejoint pas la chambre. La fiche permet à quelqu'un qui n'était pas présent de retrouver la pièce : numéro de chambre, côté du lit, numéro de série ou étiquette du colis, plus une photo prise avec l'étiquette visible. La numérotation est continue sur le projet, par exemple FR-001 : un numéro unique évite qu'une réserve soit saisie deux fois. Le registre se tient à jour le jour du constat, pas en fin de semaine. Chaque ligne porte l'émetteur, la date, le statut et la pièce justificative : il sert au planning de reprise, au suivi des délais et au dossier remis à l'exploitant. Notre guide de la check-list mobilier hôtel donne les rubriques de la fiche."
+        ],
+        [
+          "Comment obtenir la levée des réserves ?",
+          "La levée des réserves s'obtient par un constat contradictoire après reprise : la pièce ou la zone est revue, la correction photographiée, puis une fiche de levée signée versée au registre. La réception définitive suit la dernière levée, généralement 15–30 jours après la livraison. Quatre voies coexistent. La retouche sur site règle réglages, jeux de charnière, filet de chant ou trace de colle. Le remplacement de pièce s'impose quand le défaut ne se répare pas ou que la quincaillerie est endommagée. La reprise en atelier concerne le placage, la tapisserie, la laque ou la structure. Enfin, l'acceptation documentée d'un défaut mineur, signée du maître d'ouvrage, clôt une réserve sans reprise. La preuve de levée se construit comme la réserve : une fiche, une photo avant, une photo après, la date et le signataire. Une reprise acceptée sur parole rouvre le litige à la réception définitive. Le fournisseur propose la correction et fournit les pièces ; le maître d'œuvre constate ; l'auteur de la réserve confirme. Il faut séparer la levée de la mise en service : une chambre dont les réserves majeures sont levées peut être ouverte à la commercialisation même si une réserve mineure reste en cours, la décision appartenant à l'exploitant. La structure de coûts des reprises est décrite dans notre guide du coût d'un projet FF&E hôtelier."
+        ],
+        [
+          "Comment organiser l'installation par zone ?",
+          "L'installation se planifie par zone : une chambre témoin est montée et validée en premier, puis les chambres suivent par blocs, étage par étage, dans l'ordre casegoods, assises et mobilier volant. Une zone n'est prête à la réception que si ses prérequis techniques sont achevés. Une zone se définit par un accès commun : un couloir, un ascenseur d'exploitation, un même étage. Ce découpage limite le croisement avec les autres corps d'état et protège les finitions posées. Il faut considérer le poids des caisses, la capacité de l'ascenseur et la protection des sols et des portes. L'ordre d'installation est réglé. Les casegoods (têtes de lit, tables de chevet, bureaux, armoires) se posent en premier, sur les prises et réservations déjà contrôlées ; les assises viennent ensuite, quand accès et rideaux sont posés ; le mobilier volant et la décoration ferment la marche. Les emballages sont évacués le jour même, un risque de casse et un obstacle au contrôle en moins. Le planning de zone indique, pour chaque ensemble, le nombre de chambres, les prérequis et l'ordre de passage ; il se tient avec l'exploitant, qui ouvre les chambres aux équipes. Un projet de rénovation par phases suit la même logique en décalant la zone en travaux."
+        ],
+        [
+          "Quelle est la responsabilité de chacun pendant la réception FF&E ?",
+          "Quatre rôles se partagent la réception, chacun avec sa responsabilité : l'exploitant constate l'usage, l'architecte FF&E prononce la conformité contractuelle, l'installateur relève les défauts de pose, le fournisseur traite ceux de fabrication. Chaque rôle signe ce qu'il contrôle, et une réserve n'est levée qu'après le constat de son émetteur. Le partage des rôles suit la cause du défaut. Un tiroir qui frotte après pose relève de l'installation ; s'il frotte parce que la glissière est arrivée voilée, il relève de la fabrication. Un chant décollé sur une pièce sortie d'usine appelle une reprise fournisseur ; un chant marqué au montage, une retouche de l'installateur. Le maître d'œuvre requalifie la réserve au constat. L'exploitant apporte un regard que les autres n'ont pas : celui du client. Il ouvre les tiroirs, actionne les lampes commandées depuis le lit, teste la stabilité d'une chaise, vérifie que la lumière d'une table de chevet suffit à la lecture. Ses remarques, versées comme observations, complètent les points de contrôle contractuels."
+        ]
+      ],
+      "checklist": [
+        "Une réception FF&E d'hôtel se conduit en quatre temps : contrôle à la livraison, consignation des réserves, levée, puis installation par zone.",
+        "Chaque pièce est contrôlée sur quantité, référence, finition, cote et état ; le contrôle dimensionnel se fait typiquement par échantillonnage de 5–10 % des unités d'un lot.",
+        "Une réserve se rédige sur une fiche numérotée (lot, chambre, référence, défaut, photo) et se suit dans un registre unique jusqu'à sa levée.",
+        "La levée se prononce sur preuve écrite : photo avant et après, constat sur site, puis procès-verbal signé.",
+        "Le mobilier s'installe par zone, à partir d'une chambre témoin validée, puis par blocs, dans l'ordre casegoods, assises et mobilier volant.",
+        "Fait différenciant : Hongye Furniture Group contrôle avant expédition en usine et repère les colis par chambre, ce qui raccourcit le pointage à la livraison.",
+        "Un dossier de réception complet (PV, registre, fiches techniques, certificats) conditionne la réception définitive et la garantie."
+      ],
+      "questions": [],
+      "scope": "ressources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/ressources/liste-mobilier-hotel/",
+        "https://hymobilier.com/references/chambre-hotel/",
+        "https://hymobilier.com/collections/ensemble-chambre-hotel/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/chambre-hotel",
       "source": "https://hymobilier.com/references/chambre-hotel/",
       "title": "Référence de composition pour une chambre d’hôtel",
