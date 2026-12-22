@@ -7,7 +7,8 @@ const seoMeta={
  'ressources/cout-projet-ffe-hotelier':{keywords:"cout projet FF&E hotelier, coût FF&E hôtel, postes de dépense FF&E, standardisation mobilier hôtelier, choix des finitions coût"},
  'resources/hotel-ffe-cost-budget-lines':{keywords:'hotel FF&E project cost, FF&E budget breakdown, casegoods cost, hotel furniture standardisation, FF&E finishes cost'},
  'resources/hotel-restaurant-chairs':{keywords:'hotel restaurant chairs, restaurant chair seat height, stackable hotel chair, contract chair finishes, hotel restaurant furniture',ogDescription:'A specification guide to hotel restaurant chairs for architects and FF&E managers: seating, stability, stacking and finishes.'},
- 'resources/hotel-room-desk-height-sockets':{keywords:'hotel room desk, hotel desk height, hotel room desk sockets, desk chair clearance hotel, hotel bedroom desk',ogDescription:'Height, depth, sockets and clearance: the four decisions to settle before ordering hotel room desks.'}
+ 'resources/hotel-room-desk-height-sockets':{keywords:'hotel room desk, hotel desk height, hotel room desk sockets, desk chair clearance hotel, hotel bedroom desk',ogDescription:'Height, depth, sockets and clearance: the four decisions to settle before ordering hotel room desks.'},
+ 'resources/hotel-ffe-reception':{keywords:'hotel FF&E handover, FF&E receiving inspection, defect close-out hotel furniture, snag list hotel rooms, hotel furniture installation by zone',ogDescription:'Inspection points on delivery, a defect sheet, proof of close-out and zone-by-zone installation: the method for receiving hotel FF&E furniture.'}
 };
 const projectRefs=JSON.parse(fs.readFileSync(path.join(root,'src/project-library.json'),'utf8'));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),url=s=>'/en/'+(s?s+'/':''),find=s=>all.find(p=>p.slug===s);

@@ -13,7 +13,9 @@ const seoMeta={
  "ressources/chaises-restaurant-hotel":{keywords:"chaises restaurant hotel, chaise de restaurant d'hôtel, hauteur d'assise chaise restaurant, chaise empilable hôtel, finitions chaise contract",ogDescription:"Guide de spécification des chaises de restaurant d'hôtel pour architectes et responsables FF&E : assise, stabilité, empilement et finitions."},
  'resources/hotel-restaurant-chairs':{keywords:'hotel restaurant chairs, restaurant chair seat height, stackable hotel chair, contract chair finishes, hotel restaurant furniture'},
  "ressources/bureaux-chambre-hotel":{keywords:"bureau chambre hôtel, hauteur bureau hôtel, bureau de chambre, prises bureau hôtel, dégagement chaise bureau",ogDescription:"Hauteur, profondeur, prises et dégagement : les quatre décisions à verrouiller avant de commander les bureaux de chambre d'hôtel."},
- 'resources/hotel-room-desk-height-sockets':{keywords:'hotel room desk, hotel desk height, hotel room desk sockets, desk chair clearance hotel, hotel bedroom desk'}
+ 'resources/hotel-room-desk-height-sockets':{keywords:'hotel room desk, hotel desk height, hotel room desk sockets, desk chair clearance hotel, hotel bedroom desk'},
+ "ressources/reception-ffe-hotel":{keywords:"réception FF&E hôtel, réception installation FF&E hôtel, levée des réserves mobilier, fiche de réserve chantier, installation mobilier par zone",ogDescription:"Points de contrôle à la livraison, fiche de réserve, preuve de levée et installation par zone : la méthode de réception du mobilier FF&E hôtelier."},
+ 'resources/hotel-ffe-reception':{keywords:'hotel FF&E handover, FF&E receiving inspection, defect close-out hotel furniture, snag list hotel rooms, hotel furniture installation by zone'}
 };
 const projectRefs=JSON.parse(fs.readFileSync(path.join(root,'src/project-library.json'),'utf8'));
 const assetMap=JSON.parse(fs.readFileSync(path.join(root,'src/asset-map.json'),'utf8'));

@@ -1,0 +1,674 @@
+{
+ "batch": "2026-12-22",
+ "topic": "Réception FF&E d'hôtel : contrôle et levée des réserves",
+ "audience": "Architectes d'intérieur, responsables FF&E, maîtres d'œuvre et exploitants qui préparent la réception du mobilier d'un hôtel avant l'ouverture.",
+ "searchIntent": "Savoir comment se déroule une réception installation FF&E hôtel — points de contrôle à la livraison, fiche de réserve, preuve de levée et installation par zone — pour organiser la réception du mobilier.",
+ "duplicateCheck": "Distinct de ressources/cout-projet-ffe-hotelier (coût) et de ressources/cahier-des-charges-ffe-appel-offres-hotelier (cahier des charges et appel d'offres) : angle ici sur la réception du mobilier livré, la fiche de réserve et la levée des réserves.",
+ "factsPolicy": "Aucun prix. Les fourchettes et repères (5–10 %, ±2 mm, 15–30 jours, 20 à 30 clés, 45–60 jours, 300 000 m², plus de 1 000 projets, plus de 50 pays, fondé en 1996) sont des repères de projet à confirmer sur fiches techniques ; NF P 03-001, ISO 9001, ISO 2859-1, GREENGUARD, CSTB et BIFMA sont cités comme références de méthode.",
+ "caseIds": [
+  "HOS-018"
+ ],
+ "casePermissionCheck": {
+  "HOS-018": {
+   "verdict": "Permission gate only; no case card rendered in this article."
+  }
+ },
+ "author": "Claire Lefèvre",
+ "status": "draft-not-published",
+ "publishIntent": "ready",
+ "reviewStatus": "approved",
+ "reviewedAt": "2026-12-22",
+ "expectedUrls": {
+  "fr": "https://hymobilier.com/ressources/reception-ffe-hotel/",
+  "en": "https://hymobilier.com/en/resources/hotel-ffe-reception/"
+ },
+ "keywords": [
+  "réception installation FF&E hôtel",
+  "réception mobilier FF&E",
+  "levée des réserves mobilier",
+  "contrôle livraison mobilier hôtel",
+  "installation mobilier par zone"
+ ],
+ "sourcePolicy": "Procédures de contrôle qualité et de réception chantier de Hongye Furniture Group, issues du dossier HY_酒店家具整体服务商_2025 et des lignes internes de menuiserie, tapisserie, métal et finition.",
+ "routeMapping": {
+  "ressources/reception-ffe-hotel": "resources/hotel-ffe-reception"
+ },
+ "fr": {
+  "slug": "ressources/reception-ffe-hotel",
+  "title": "Réception FF&E d'hôtel : contrôle et levée des réserves",
+  "short": "Réception FF&E d'hôtel",
+  "description": "Réception installation FF&E hôtel : points de contrôle à la livraison, fiches de réserve, levée documentée et installation par zone avant l'ouverture.",
+  "image": "/images/library/fr405-reception-ffe-s1.webp",
+  "imageAlt": "Chambre d'hôtel en cours de réception, tables de chevet et tête de lit repérées par des étiquettes de colis",
+  "imageCaption": "Fig 1. La réception se mène chambre par chambre : le repérage des colis à la livraison permet de pointer chaque pièce avant la pose.",
+  "heroFigure": {
+   "src": "/images/library/fr405-reception-ffe-s1.webp",
+   "w": 1280,
+   "h": 960,
+   "alt": "Chambre d'hôtel en cours de réception, tables de chevet et tête de lit repérées par des étiquettes de colis",
+   "caption": "Fig 1. La réception se mène chambre par chambre : le repérage des colis à la livraison permet de pointer chaque pièce avant la pose."
+  },
+  "intro": "La réception installation FF&E hôtel se conduit en quatre temps : contrôle à la livraison, consignation des réserves, levée des réserves, puis installation par zone. Chaque temps se clôt par un document signé, sans quoi le mobilier livré est réputé accepté. Ce guide détaille les points de contrôle, la tenue du registre et l'installation par zone avant l'ouverture.",
+  "sections": [
+   [
+    "Quelles sont les étapes d'une réception installation FF&E hôtel ?",
+    "Une réception installation FF&E hôtel suit quatre étapes : contrôle à la livraison, consignation des réserves, levée, puis installation par zone. Trois documents la tracent : procès-verbal, registre des réserves et fiches de levée. La réception définitive suit la levée des réserves bloquantes. En France, la norme NF P 03-001 sur les marchés privés de travaux distingue la réception avec ou sans réserve et prévoit un délai de garantie après la réception. Pour un projet FF&E, la mécanique s'applique à la pièce de mobilier : on constate l'état livré, on écrit l'écart, on vérifie la correction. Le registre unique relève de la maîtrise des non-conformités décrite par la norme ISO 9001. Un projet hôtelier se réceptionne rarement en une seule fois. Les réserves se constatent lot par lot, zone par zone, et l'installation peut avancer sur une zone dont les réserves bloquantes sont levées. Trois moments se distinguent : le contrôle avant expédition en usine, la réception à la livraison, avec ou sans réserve, et la réception définitive. La séquence se prépare dès le cahier des charges, quand points de contrôle et preuves attendues y sont nommés, comme le détaille notre guide du cahier des charges FF&E et de l'appel d'offres hôtelier. La préparation la plus rentable reste le contrôle avant expédition : visite en usine ou rapport d'inspection avant emballage, qui vérifie finitions, cotes, repérage des colis par chambre et documents. Une pièce corrigée avant le départ l'est en atelier ; découverte à l'arrivée, elle ouvre une réserve, une reprise et un aller-retour qui pèsent sur le planning."
+   ],
+   [
+    "Quelles vérifications effectuer à la livraison du mobilier FF&E ?",
+    "Six familles de vérifications sont faites à la livraison : quantités et colisage, références et finitions, cotes, état de surface et chants, quincaillerie et notices, documents et certificats. La quantité et l'état se contrôlent sur la totalité des pièces ; le contrôle dimensionnel se fait typiquement par échantillonnage de 5–10 % des unités d'un lot. Le contrôle se tient dans une zone dédiée, chambre témoin ou couloir vidé, avant toute montée aux étages. Les colis sont ouverts avec le bordereau par chambre, pointés, puis comparés au plan approuvé et à l'échantillon de finition validé (voir notre guide de la confirmation des échantillons). Une pièce rayée avant montage se consigne ; la même rayure constatée après levage du sommier devient un litige. Mieux vaut photographier chaque pièce avant de la déplacer. Les cotes sont le point de vigilance le plus discret. Les cotes globales se mesurent sur la pièce finie avec une tolérance courante de ±2 mm sur les menuiseries d'hôtel. Les cotes à vérifier en premier conditionnent l'usage : hauteur d'assise, hauteur de plateau, garde au sol d'un tiroir, débattement de porte. Notre guide des bureaux de chambre d'hôtel détaille ces valeurs pour le bureau. Le contrôle par échantillonnage suit les principes de la norme ISO 2859-1. Les finitions et les documents closent le contrôle. La teinte et le fil du placage se lisent sous la lumière de la chambre, pas sous celle du quai. Panneaux et tapisseries arrivent avec les rapports d'émissions demandés au cahier des charges (certification GREENGUARD) et les procès-verbaux de réaction au feu d'un laboratoire comme le CSTB ; pour les assises, les rapports d'essai contractuels (protocoles BIFMA) donnent la performance attendue."
+   ],
+   [
+    "Comment se consigne une réserve à la livraison ?",
+    "Une réserve se consigne à la livraison sur une fiche numérotée : lot, chambre, référence, défaut, photo, délai demandé et responsable. Saisie dans le registre unique du maître d'œuvre, elle engage le fournisseur ; une réserve orale ne déclenche aucune obligation de reprise. Trois niveaux se distinguent. L'observation informe le fournisseur, sans effet sur la réception. La réserve mineure porte sur une finition ou un ajustement qui ne gêne pas l'usage : la pose reste possible, mais la levée s'impose avant la réception définitive. La réserve majeure touche la structure, la sécurité, la quincaillerie ou une cote hors tolérance : la pièce est isolée et ne rejoint pas la chambre. La fiche permet à quelqu'un qui n'était pas présent de retrouver la pièce : numéro de chambre, côté du lit, numéro de série ou étiquette du colis, plus une photo prise avec l'étiquette visible. La numérotation est continue sur le projet, par exemple FR-001 : un numéro unique évite qu'une réserve soit saisie deux fois. Le registre se tient à jour le jour du constat, pas en fin de semaine. Chaque ligne porte l'émetteur, la date, le statut et la pièce justificative : il sert au planning de reprise, au suivi des délais et au dossier remis à l'exploitant. Notre guide de la check-list mobilier hôtel donne les rubriques de la fiche."
+   ],
+   [
+    "Comment obtenir la levée des réserves ?",
+    "La levée des réserves s'obtient par un constat contradictoire après reprise : la pièce ou la zone est revue, la correction photographiée, puis une fiche de levée signée versée au registre. La réception définitive suit la dernière levée, généralement 15–30 jours après la livraison. Quatre voies coexistent. La retouche sur site règle réglages, jeux de charnière, filet de chant ou trace de colle. Le remplacement de pièce s'impose quand le défaut ne se répare pas ou que la quincaillerie est endommagée. La reprise en atelier concerne le placage, la tapisserie, la laque ou la structure. Enfin, l'acceptation documentée d'un défaut mineur, signée du maître d'ouvrage, clôt une réserve sans reprise. La preuve de levée se construit comme la réserve : une fiche, une photo avant, une photo après, la date et le signataire. Une reprise acceptée sur parole rouvre le litige à la réception définitive. Le fournisseur propose la correction et fournit les pièces ; le maître d'œuvre constate ; l'auteur de la réserve confirme. Il faut séparer la levée de la mise en service : une chambre dont les réserves majeures sont levées peut être ouverte à la commercialisation même si une réserve mineure reste en cours, la décision appartenant à l'exploitant. La structure de coûts des reprises est décrite dans notre guide du coût d'un projet FF&E hôtelier."
+   ],
+   [
+    "Comment organiser l'installation par zone ?",
+    "L'installation se planifie par zone : une chambre témoin est montée et validée en premier, puis les chambres suivent par blocs, étage par étage, dans l'ordre casegoods, assises et mobilier volant. Une zone n'est prête à la réception que si ses prérequis techniques sont achevés. Une zone se définit par un accès commun : un couloir, un ascenseur d'exploitation, un même étage. Ce découpage limite le croisement avec les autres corps d'état et protège les finitions posées. Il faut considérer le poids des caisses, la capacité de l'ascenseur et la protection des sols et des portes. L'ordre d'installation est réglé. Les casegoods (têtes de lit, tables de chevet, bureaux, armoires) se posent en premier, sur les prises et réservations déjà contrôlées ; les assises viennent ensuite, quand accès et rideaux sont posés ; le mobilier volant et la décoration ferment la marche. Les emballages sont évacués le jour même, un risque de casse et un obstacle au contrôle en moins. Le planning de zone indique, pour chaque ensemble, le nombre de chambres, les prérequis et l'ordre de passage ; il se tient avec l'exploitant, qui ouvre les chambres aux équipes. Un projet de rénovation par phases suit la même logique en décalant la zone en travaux."
+   ],
+   [
+    "Quelle est la responsabilité de chacun pendant la réception FF&E ?",
+    "Quatre rôles se partagent la réception, chacun avec sa responsabilité : l'exploitant constate l'usage, l'architecte FF&E prononce la conformité contractuelle, l'installateur relève les défauts de pose, le fournisseur traite ceux de fabrication. Chaque rôle signe ce qu'il contrôle, et une réserve n'est levée qu'après le constat de son émetteur. Le partage des rôles suit la cause du défaut. Un tiroir qui frotte après pose relève de l'installation ; s'il frotte parce que la glissière est arrivée voilée, il relève de la fabrication. Un chant décollé sur une pièce sortie d'usine appelle une reprise fournisseur ; un chant marqué au montage, une retouche de l'installateur. Le maître d'œuvre requalifie la réserve au constat. L'exploitant apporte un regard que les autres n'ont pas : celui du client. Il ouvre les tiroirs, actionne les lampes commandées depuis le lit, teste la stabilité d'une chaise, vérifie que la lumière d'une table de chevet suffit à la lecture. Ses remarques, versées comme observations, complètent les points de contrôle contractuels."
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Famille de contrôle",
+     "Méthode",
+     "Preuve archivée"
+    ],
+    "rows": [
+     [
+      "Quantité et colisage",
+      "Pointage du bordereau par chambre",
+      "Bordereau signé, écarts notés"
+     ],
+     [
+      "Références et finitions",
+      "Comparaison à l'échantillon et au plan",
+      "Fiche de contrôle renseignée"
+     ],
+     [
+      "Cotes et tolérances",
+      "Mètre, échantillonnage 5–10 % des unités",
+      "Relevé dimensionnel daté"
+     ],
+     [
+      "État de surface et chants",
+      "Visuel et tactile, éclairage de la chambre",
+      "Photo pièce et étiquette"
+     ],
+     [
+      "Quincaillerie et stabilité",
+      "Cycles d'ouverture, serrage, équilibre",
+      "Liste de points vérifiés"
+     ]
+    ],
+    "after": 1
+   },
+   {
+    "head": [
+     "Niveau",
+     "Exemples",
+     "Effet sur la mise en service",
+     "Traitement attendu"
+    ],
+    "rows": [
+     [
+      "Observation",
+      "Défaut d'aspect signalé sans écart contractuel",
+      "Aucun",
+      "Information au fournisseur, sans levée"
+     ],
+     [
+      "Réserve mineure",
+      "Rayure courte, filet de chant irrégulier, porte à régler",
+      "Aucun, pose autorisée",
+      "Levée avant la réception définitive"
+     ],
+     [
+      "Réserve majeure",
+      "Structure, sécurité, quincaillerie, cote hors tolérance",
+      "Pièce isolée, non installée",
+      "Remplacement ou reprise avant pose"
+     ],
+     [
+      "Réserve de zone",
+      "Défaut touchant plusieurs chambres ou un espace public",
+      "Zone entière bloquée",
+      "Traitement groupé, PV de zone"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Mode de traitement",
+     "Quand le retenir",
+     "Preuve de levée attendue"
+    ],
+    "rows": [
+     [
+      "Retouche sur site",
+      "Réglage, jeu, nettoyage, trace de colle",
+      "Fiche de levée et photo après"
+     ],
+     [
+      "Remplacement de pièce",
+      "Composant visible ou quincaillerie endommagée",
+      "Photo, numéro de série"
+     ],
+     [
+      "Reprise en atelier",
+      "Placage, laque, tapisserie, structure",
+      "Bon de reprise, photo de l'état final"
+     ],
+     [
+      "Acceptation documentée",
+      "Défaut mineur sans effet sur l'usage, accord écrit",
+      "Attestation signée au registre"
+     ],
+     [
+      "Traitement de zone",
+      "Défaut récurrent sur un bloc ou un espace public",
+      "PV de levée de zone contresigné"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Zone",
+     "Contenu",
+     "Prérequis avant de commencer",
+     "Ordre de passage"
+    ],
+    "rows": [
+     [
+      "Chambre témoin",
+      "Une chambre, échantillons et cotes de référence",
+      "Sol protégé, éclairage en état",
+      "Première, avant tout déploiement"
+     ],
+     [
+      "Bloc de chambres",
+      "20 à 30 clés d'un même couloir",
+      "Ascenseur disponible, colis complets par chambre",
+      "Après la chambre témoin"
+     ],
+     [
+      "Étage complet",
+      "Toutes les chambres d'un étage",
+      "Zones humides terminées",
+      "Par blocs successifs"
+     ],
+     [
+      "Espaces communs",
+      "Couloirs, lobby, salons",
+      "Sols et murs finis",
+      "Après les chambres"
+     ],
+     [
+      "Dernier passage",
+      "Retouches, propreté, photos",
+      "Réserves mineures traitées",
+      "Avant la réception définitive"
+     ]
+    ],
+    "after": 4
+   },
+   {
+    "head": [
+     "Rôle",
+     "Ce qu'il contrôle",
+     "Ce qu'il signe",
+     "En cas de désaccord"
+    ],
+    "rows": [
+     [
+      "Exploitant ou maître d'ouvrage",
+      "Usage, confort, sécurité d'usage",
+      "PV de réception, décision d'ouverture",
+      "Arbitre l'ouverture de la chambre"
+     ],
+     [
+      "Architecte FF&E ou maître d'œuvre",
+      "Conformité au plan et à l'échantillon",
+      "PV, fiches de réserve, PV de levée",
+      "Requalifie la réserve au constat"
+     ],
+     [
+      "Installateur ou entreprise de pose",
+      "Défauts de pose, réglages, stabilité",
+      "Bon de pose, fiches de reprise",
+      "Signale les défauts d'origine fabricant"
+     ],
+     [
+      "Fournisseur ou fabricant",
+      "Défauts de fabrication, finitions",
+      "Fiche de levée, bon de remplacement",
+      "Propose remplacement ou reprise en atelier"
+     ]
+    ],
+    "after": 5
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr405-reception-ffe-s2.webp",
+    "w": 1600,
+    "h": 935,
+    "alt": "Deux contrôleurs déballent un bureau d'hôtel sur un tapis de protection et comparent la finition à un échantillon",
+    "caption": "Fig 2. Le contrôle à la livraison se fait avant la montée aux étages : référence, cote et finition se comparent à l'échantillon validé.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr405-reception-ffe-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Fiche de réserve posée sur une table de chevet d'hôtel, photo du défaut jointe et étiquette de colis visible",
+    "caption": "Fig 3. Une fiche de réserve indique chambre, référence, défaut et numéro de série : la photo prise avec l'étiquette évite tout litige sur l'origine.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr405-reception-ffe-s4.webp",
+    "w": 1024,
+    "h": 1358,
+    "alt": "Technicien réglant une charnière d'armoire d'hôtel avant de renseigner la fiche de levée de réserve",
+    "caption": "Fig 4. La levée se constate après reprise : réglage, remplacement ou reprise en atelier, puis photo et signature au registre.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr405-reception-ffe-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Équipe d'installation montant des caisses repérées par chambre dans un couloir d'hôtel protégé",
+    "caption": "Fig 5. L'installation par zone suit un ordre fixe : casegoods, assises puis mobilier volant, emballages évacués le jour même.",
+    "after": 4
+   },
+   {
+    "src": "/images/library/fr405-reception-ffe-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Réunion de réception autour d'un registre des réserves ouvert sur une table, avec plan de chambre et échantillons",
+    "caption": "Fig 6. Chaque rôle signe ce qu'il contrôle : le registre unique rattache chaque levée à son émetteur et à sa fiche.",
+    "after": 5
+   }
+  ],
+  "checklist": [
+   "Une réception FF&E d'hôtel se conduit en quatre temps : contrôle à la livraison, consignation des réserves, levée, puis installation par zone.",
+   "Chaque pièce est contrôlée sur quantité, référence, finition, cote et état ; le contrôle dimensionnel se fait typiquement par échantillonnage de 5–10 % des unités d'un lot.",
+   "Une réserve se rédige sur une fiche numérotée (lot, chambre, référence, défaut, photo) et se suit dans un registre unique jusqu'à sa levée.",
+   "La levée se prononce sur preuve écrite : photo avant et après, constat sur site, puis procès-verbal signé.",
+   "Le mobilier s'installe par zone, à partir d'une chambre témoin validée, puis par blocs, dans l'ordre casegoods, assises et mobilier volant.",
+   "Fait différenciant : Hongye Furniture Group contrôle avant expédition en usine et repère les colis par chambre, ce qui raccourcit le pointage à la livraison.",
+   "Un dossier de réception complet (PV, registre, fiches techniques, certificats) conditionne la réception définitive et la garantie."
+  ],
+  "products": [
+   "ensemble-chambre-hotel"
+  ],
+  "links": [
+   "ressources/liste-mobilier-hotel",
+   "references/chambre-hotel"
+  ],
+  "faqs": [
+   {
+    "q": "Qu'est-ce qu'une réserve à la réception FF&E ?",
+    "a": "Une réserve est un défaut constaté à la livraison ou à l'installation et inscrit sur le procès-verbal : écart de quantité, de référence, de cote, de finition ou de fonctionnement. Elle est décrite sur une fiche numérotée et suivie au registre jusqu'à sa levée ; l'observation est notée, sans reprise."
+   },
+   {
+    "q": "Quel délai prévoir pour lever les réserves ?",
+    "a": "Généralement 15–30 jours entre la livraison et la réception définitive, selon la nature des reprises. Un réglage se règle sur site en quelques jours ; un remplacement de pièce dépend du réapprovisionnement. Chaque fiche porte un délai demandé et une date de constat."
+   },
+   {
+    "q": "Qui prononce la levée d'une réserve ?",
+    "a": "Le maître d'œuvre ou l'architecte FF&E constate la reprise, l'auteur de la réserve confirme et l'exploitant signe le procès-verbal de levée. Le fournisseur propose la correction mais ne prononce pas la levée. Le registre est mis à jour le jour du constat."
+   },
+   {
+    "q": "Peut-on installer le mobilier avant la levée des réserves ?",
+    "a": "Oui, pour les pièces et les zones dont les réserves majeures sont levées : une réserve mineure de finition n'empêche pas la pose. Les pièces portant une réserve majeure (structure, sécurité, quincaillerie) sont isolées et ne sont pas installées avant remplacement ou reprise."
+   },
+   {
+    "q": "Quelle différence entre réception provisoire et réception définitive ?",
+    "a": "La réception provisoire, ou réception à la livraison, constate l'état livré et ouvre la liste des réserves. La réception définitive est prononcée quand toutes les réserves sont levées, généralement 15–30 jours plus tard ; elle ouvre la période de garantie prévue au contrat."
+   },
+   {
+    "q": "Comment contrôler les teintes et les finitions à la livraison ?",
+    "a": "On compare la pièce à l'échantillon approuvé, sous la lumière de la chambre et non sous celle de l'atelier : teinte, fil du placage, satiné du vernis, ajustement des chants. Un écart visible entre deux pièces d'une même chambre se consigne comme réserve de teinte."
+   },
+   {
+    "q": "Faut-il un procès-verbal de réception par chambre ?",
+    "a": "Un PV par chambre ou par bloc de chambres est la pratique courante en hôtellerie : il permet d'ouvrir une chambre à la vente pendant que d'autres restent en cours de levée. Il reprend les pièces contrôlées, les réserves et leur statut."
+   }
+  ],
+  "closing": [
+   "Demandez la grille de réception FF&E par chambre",
+   "Transmettez-nous le plan de votre projet et le nombre de chambres : notre équipe vous renvoie la grille de réception par chambre, avec les points de contrôle, le modèle de fiche de réserve et l'ordre d'installation par zone. Hongye Furniture Group, fondé en 1996, dispose de 300 000 m² de production, de lignes internes de menuiserie, de tapisserie, de métal et de finition, et compte plus de 1 000 projets livrés dans plus de 50 pays ; la fenêtre de production type est de 45–60 jours après validation des plans."
+  ],
+  "ogDescription": "Points de contrôle à la livraison, fiche de réserve, preuve de levée et installation par zone : la méthode de réception du mobilier FF&E hôtelier."
+ },
+ "en": {
+  "slug": "resources/hotel-ffe-reception",
+  "title": "Hotel FF&E Handover: Inspection and Defect Close-Out",
+  "short": "Hotel FF&E handover",
+  "description": "Hotel FF&E handover: inspection points on delivery, defect sheets, documented close-out and zone-by-zone installation before opening.",
+  "image": "/images/library/fr405-reception-ffe-s1.webp",
+  "imageAlt": "Hotel guestroom being handed over, with bedside tables and headboard marked with carton labels",
+  "imageCaption": "Fig 1. Handover is run room by room: labelling cartons on delivery lets each piece be checked off before installation.",
+  "heroFigure": {
+   "src": "/images/library/fr405-reception-ffe-s1.webp",
+   "w": 1280,
+   "h": 960,
+   "alt": "Hotel guestroom being handed over, with bedside tables and headboard marked with carton labels",
+   "caption": "Fig 1. Handover is run room by room: labelling cartons on delivery lets each piece be checked off before installation."
+  },
+  "intro": "Hotel FF&E handover runs in four stages: inspection on delivery, logging defects, closing them out, then installing zone by zone. Each stage closes with a signed document; without one, the delivered furniture is deemed accepted. This guide sets out the inspection points, how to keep the register and how to install by zone before opening.",
+  "sections": [
+   [
+    "What are the stages of a hotel FF&E handover?",
+    "A hotel FF&E handover follows four stages: inspection on delivery, logging defects, close-out, then installation by zone. Three documents track it: the acceptance report, the defect register and the close-out sheets. Final acceptance follows the close-out of blocking defects. In France, standard NF P 03-001 for private works contracts distinguishes acceptance with or without reservations and provides a warranty period after acceptance. For an FF&E project the same mechanics apply to each piece of furniture: record the condition delivered, write down the gap, verify the correction. The single register follows the control of nonconformities described in ISO 9001. A hotel project is rarely accepted in one go. Defects are recorded batch by batch, zone by zone, and installation can move ahead in a zone whose blocking defects are closed. Three moments stand apart: pre-shipment inspection at the factory, acceptance on delivery, with or without reservations, and final acceptance. The sequence is prepared from the specification stage, when inspection points and expected evidence are named, as detailed in our guide to the FF&E specification and hotel tender documents. The most cost-effective preparation remains pre-shipment inspection: a factory visit or a pre-packing inspection report checking finishes, dimensions, room-by-room carton labelling and documents. A piece corrected before dispatch is corrected in the workshop; discovered on arrival, it opens a defect, a rework and a round trip that weigh on the schedule."
+   ],
+   [
+    "What checks should be made when FF&E furniture is delivered?",
+    "Six families of checks are made on delivery: quantities and packing, references and finishes, dimensions, surface and edge condition, hardware and instructions, documents and certificates. Quantity and condition are checked on every piece; dimensional checking is typically done by sampling 5–10% of the units in a batch. Inspection takes place in a dedicated area, a show room or a cleared corridor, before anything goes upstairs. Cartons are opened against the room-by-room delivery note, checked off, then compared with the approved drawing and the approved finish sample (see our guide to sample approval). A piece scratched before installation is logged; the same scratch found after the bed base is lifted becomes a dispute. It is better to photograph each piece before moving it. Dimensions are the quietest point of vigilance. Overall dimensions are measured on the finished piece, with a usual tolerance of ±2 mm on hotel joinery. The dimensions to check first govern use: seat height, worktop height, drawer clearance above the floor, door swing. Our guide to hotel room desks details these values for the desk. Sampling inspection follows the principles of ISO 2859-1. Finishes and documents close the inspection. Tone and veneer grain are read under the light of the room, not under dock lighting. Panels and upholstery arrive with the emission reports called for in the specification (GREENGUARD certification) and the fire reaction reports from a laboratory such as CSTB; for seating, contractual test reports (BIFMA protocols) give the expected performance."
+   ],
+   [
+    "How is a defect logged on delivery?",
+    "A defect is logged on delivery on a numbered sheet: batch, room, reference, defect, photo, requested deadline and person responsible. Entered in the client's single register, it commits the supplier; a verbal defect notice triggers no obligation to put things right. Three levels are distinguished. An observation informs the supplier without affecting acceptance. A minor defect concerns a finish or an adjustment that does not hinder use: installation may go ahead, but the defect must be closed before final acceptance. A major defect affects structure, safety, hardware or a dimension out of tolerance: the piece is set aside and does not go into the room. The sheet lets someone who was not present find the piece: room number, side of the bed, serial number or carton label, plus a photo taken with the label visible. Numbering runs continuously across the project, for example FR-001: a single number prevents a defect being logged twice. The register is updated on the day the defect is found, not at the end of the week. Each line carries the issuer, the date, the status and the supporting document: it drives the rework schedule, the tracking of deadlines and the file handed to the operator. Our hotel furniture checklist guide gives the headings of the sheet."
+   ],
+   [
+    "How are defects closed out?",
+    "Defects are closed out through a joint inspection after rework: the piece or the zone is reviewed, the correction photographed, then a signed close-out sheet filed in the register. Final acceptance follows the last close-out, generally 15–30 days after delivery. Four routes exist. On-site touch-up covers adjustments, hinge play, edge banding or glue marks. Part replacement is required when the defect cannot be repaired or the hardware is damaged. Workshop rework concerns veneer, upholstery, lacquer or structure. Finally, documented acceptance of a minor defect, signed by the client, closes a defect without rework. Proof of close-out is built like the defect itself: a sheet, a before photo, an after photo, the date and the signatory. A rework accepted on a verbal promise reopens the dispute at final acceptance. The supplier proposes the correction and provides the parts; the project manager inspects; the person who raised the defect confirms. Close-out must be kept separate from putting into service: a room whose major defects are closed can be released for sale even while a minor defect is still open, the decision resting with the operator. The cost structure of rework is described in our guide to hotel FF&E project costs."
+   ],
+   [
+    "How is installation organised by zone?",
+    "Installation is planned by zone: a show room is set up and approved first, then rooms follow in blocks, floor by floor, in the order casegoods, seating and loose furniture. A zone is ready for handover only when its technical prerequisites are complete. A zone is defined by shared access: one corridor, one service lift, one floor. This split limits overlap with other trades and protects installed finishes. Allow for the weight of crates, the lift capacity and protection of floors and doors. The installation order is fixed. Casegoods (headboards, bedside tables, desks, wardrobes) go in first, on sockets and reservations already checked; seating comes next, once access and curtains are in place; loose furniture and decorative items close the sequence. Packaging is removed the same day, one fewer breakage risk and one fewer obstacle to inspection. The zone schedule states, for each set, the number of rooms, the prerequisites and the order of passage; it is agreed with the operator, who opens rooms to the teams. A phased renovation project follows the same logic by shifting the zone under works."
+   ],
+   [
+    "Who is responsible for what during FF&E handover?",
+    "Four roles share the handover, each with its own responsibility: the operator checks use, the FF&E architect rules on contractual conformity, the installer records installation faults, the supplier deals with manufacturing faults. Each role signs for what it inspects, and a defect is closed only after the person who raised it has inspected the correction. Roles are allocated by the cause of the defect. A drawer that rubs after installation is an installation matter; if it rubs because the runner arrived bowed, it is a manufacturing matter. An edge lifted on a piece straight from the factory calls for supplier rework; an edge marked during assembly, a touch-up by the installer. The project manager reclassifies the defect on inspection. The operator brings a view the others do not have: the guest's. They open drawers, work the lamps switched from the bed, test the stability of a chair, check that the bedside table light is enough to read by. Their remarks, entered as observations, complete the contractual inspection points."
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Inspection family",
+     "Method",
+     "Evidence filed"
+    ],
+    "rows": [
+     [
+      "Quantity and packing",
+      "Check off the delivery note room by room",
+      "Signed delivery note, gaps noted"
+     ],
+     [
+      "References and finishes",
+      "Comparison with the sample and the drawing",
+      "Completed inspection sheet"
+     ],
+     [
+      "Dimensions and tolerances",
+      "Tape measure, sampling 5–10% of units",
+      "Dated dimensional record"
+     ],
+     [
+      "Surface and edge condition",
+      "Visual and touch, room lighting",
+      "Photo of the piece and its label"
+     ],
+     [
+      "Hardware and stability",
+      "Opening cycles, tightening, balance",
+      "List of checked points"
+     ]
+    ],
+    "after": 1
+   },
+   {
+    "head": [
+     "Level",
+     "Examples",
+     "Effect on putting into service",
+     "Expected treatment"
+    ],
+    "rows": [
+     [
+      "Observation",
+      "Appearance issue reported with no contractual gap",
+      "None",
+      "Information to the supplier, no close-out"
+     ],
+     [
+      "Minor defect",
+      "Short scratch, uneven edge band, door needing adjustment",
+      "None, installation allowed",
+      "Close-out before final acceptance"
+     ],
+     [
+      "Major defect",
+      "Structure, safety, hardware, dimension out of tolerance",
+      "Piece set aside, not installed",
+      "Replacement or rework before installation"
+     ],
+     [
+      "Zone defect",
+      "Defect affecting several rooms or a public area",
+      "Whole zone held",
+      "Grouped treatment, zone acceptance report"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Treatment route",
+     "When to use it",
+     "Expected proof of close-out"
+    ],
+    "rows": [
+     [
+      "On-site touch-up",
+      "Adjustment, play, cleaning, glue mark",
+      "Close-out sheet and after photo"
+     ],
+     [
+      "Part replacement",
+      "Visible component or damaged hardware",
+      "Photo, serial number"
+     ],
+     [
+      "Workshop rework",
+      "Veneer, lacquer, upholstery, structure",
+      "Rework order, photo of the final condition"
+     ],
+     [
+      "Documented acceptance",
+      "Minor defect with no effect on use, written agreement",
+      "Signed statement in the register"
+     ],
+     [
+      "Zone treatment",
+      "Recurring defect across a block or a public area",
+      "Countersigned zone close-out report"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Zone",
+     "Content",
+     "Prerequisites before starting",
+     "Order of passage"
+    ],
+    "rows": [
+     [
+      "Show room",
+      "One room, reference samples and dimensions",
+      "Floor protected, lighting in working order",
+      "First, before any rollout"
+     ],
+     [
+      "Room block",
+      "20 to 30 keys off the same corridor",
+      "Lift available, complete cartons per room",
+      "After the show room"
+     ],
+     [
+      "Full floor",
+      "All rooms on one floor",
+      "Wet areas completed",
+      "In successive blocks"
+     ],
+     [
+      "Shared areas",
+      "Corridors, lobby, lounges",
+      "Floors and walls finished",
+      "After the rooms"
+     ],
+     [
+      "Final pass",
+      "Touch-ups, cleaning, photos",
+      "Minor defects treated",
+      "Before final acceptance"
+     ]
+    ],
+    "after": 4
+   },
+   {
+    "head": [
+     "Role",
+     "What it checks",
+     "What it signs",
+     "If there is disagreement"
+    ],
+    "rows": [
+     [
+      "Operator or client",
+      "Use, comfort, safety in use",
+      "Acceptance report, opening decision",
+      "Arbitrates release of the room"
+     ],
+     [
+      "FF&E architect or project manager",
+      "Conformity with drawing and sample",
+      "Acceptance report, defect sheets, close-out report",
+      "Reclassifies the defect on inspection"
+     ],
+     [
+      "Installer or fitting contractor",
+      "Installation faults, adjustments, stability",
+      "Installation record, rework sheets",
+      "Reports faults of manufacturing origin"
+     ],
+     [
+      "Supplier or manufacturer",
+      "Manufacturing faults, finishes",
+      "Close-out sheet, replacement order",
+      "Proposes replacement or workshop rework"
+     ]
+    ],
+    "after": 5
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr405-reception-ffe-s2.webp",
+    "w": 1600,
+    "h": 935,
+    "alt": "Two inspectors unpacking a hotel desk on a protective mat and comparing the finish with a sample",
+    "caption": "Fig 2. Delivery inspection happens before anything goes upstairs: reference, dimension and finish are compared with the approved sample.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr405-reception-ffe-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Defect sheet on a hotel bedside table, with a photo of the defect attached and the carton label visible",
+    "caption": "Fig 3. A defect sheet states room, reference, defect and serial number: the photo taken with the label prevents any dispute over origin.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr405-reception-ffe-s4.webp",
+    "w": 1024,
+    "h": 1358,
+    "alt": "Technician adjusting a hotel wardrobe hinge before filling in the defect close-out sheet",
+    "caption": "Fig 4. Close-out is recorded after rework: adjustment, replacement or workshop rework, then photo and signature in the register.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr405-reception-ffe-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Installation team carrying crates labelled by room down a protected hotel corridor",
+    "caption": "Fig 5. Zone installation follows a fixed order: casegoods, seating, then loose furniture, with packaging removed the same day.",
+    "after": 4
+   },
+   {
+    "src": "/images/library/fr405-reception-ffe-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Handover meeting around an open defect register on a table, with a room plan and samples",
+    "caption": "Fig 6. Each role signs for what it inspects: the single register links each close-out to its issuer and its sheet.",
+    "after": 5
+   }
+  ],
+  "checklist": [
+   "A hotel FF&E handover runs in four stages: inspection on delivery, logging defects, close-out, then installation by zone.",
+   "Every piece is checked for quantity, reference, finish, dimension and condition; dimensional checking is typically done by sampling 5–10% of the units in a batch.",
+   "A defect is written up on a numbered sheet (batch, room, reference, defect, photo) and tracked in a single register until it is closed.",
+   "Close-out is declared on written evidence: before and after photos, an on-site inspection, then a signed acceptance report.",
+   "Furniture is installed by zone, starting from an approved show room, then in blocks, in the order casegoods, seating and loose furniture.",
+   "A distinguishing point: Hongye Furniture Group inspects before dispatch at the factory and labels cartons by room, which shortens checking on delivery.",
+   "A complete handover file (acceptance report, register, technical sheets, certificates) conditions final acceptance and the warranty."
+  ],
+  "products": [
+   "ensemble-chambre-hotel"
+  ],
+  "links": [
+   "resources/hotel-furniture-schedule",
+   "references/hotel-room"
+  ],
+  "faqs": [
+   {
+    "q": "What is a defect reservation at FF&E handover?",
+    "a": "A reservation is a defect found on delivery or installation and entered in the acceptance report: a gap in quantity, reference, dimension, finish or operation. It is described on a numbered sheet and tracked in the register until closed; an observation is noted without rework."
+   },
+   {
+    "q": "How long should defect close-out take?",
+    "a": "Generally 15–30 days between delivery and final acceptance, depending on the type of rework. An adjustment is settled on site within a few days; a part replacement depends on resupply. Each sheet carries a requested deadline and a date of record."
+   },
+   {
+    "q": "Who pronounces the close-out of a defect?",
+    "a": "The project manager or FF&E architect inspects the rework, the person who raised the defect confirms, and the operator signs the close-out report. The supplier proposes the correction but does not close the defect. The register is updated on the day of inspection."
+   },
+   {
+    "q": "Can furniture be installed before defects are closed?",
+    "a": "Yes, for pieces and zones whose major defects are closed: a minor finish defect does not prevent installation. Pieces with a major defect (structure, safety, hardware) are set aside and not installed until replaced or reworked."
+   },
+   {
+    "q": "What is the difference between provisional and final acceptance?",
+    "a": "Provisional acceptance, or acceptance on delivery, records the condition delivered and opens the list of defects. Final acceptance is declared once all defects are closed, generally 15–30 days later; it starts the warranty period set out in the contract."
+   },
+   {
+    "q": "How should tones and finishes be checked on delivery?",
+    "a": "Compare the piece with the approved sample under the room light rather than workshop lighting: tone, veneer grain, sheen of the varnish, fit of the edges. A visible difference between two pieces in the same room is logged as a tone defect."
+   },
+   {
+    "q": "Is a separate acceptance report needed for each room?",
+    "a": "One report per room or per block of rooms is common practice in hotels: it allows a room to be released for sale while others are still being closed out. It lists the pieces checked, the defects and their status."
+   }
+  ],
+  "closing": [
+   "Ask for the room-by-room FF&E handover grid",
+   "Send us your project plan and the number of rooms: our team will return the room-by-room handover grid, with inspection points, the defect sheet template and the zone installation order. Hongye Furniture Group, founded in 1996, operates 300,000 m² of production with in-house joinery, upholstery, metal and finishing lines, and has delivered more than 1,000 projects in over 50 countries; the typical production window is 45–60 days after drawing approval."
+  ],
+  "ogDescription": "Inspection points on delivery, a defect sheet, proof of close-out and zone-by-zone installation: the method for receiving hotel FF&E furniture."
+ }
+}
