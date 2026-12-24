@@ -15,7 +15,9 @@ const seoMeta={
  "ressources/bureaux-chambre-hotel":{keywords:"bureau chambre hôtel, hauteur bureau hôtel, bureau de chambre, prises bureau hôtel, dégagement chaise bureau",ogDescription:"Hauteur, profondeur, prises et dégagement : les quatre décisions à verrouiller avant de commander les bureaux de chambre d'hôtel."},
  'resources/hotel-room-desk-height-sockets':{keywords:'hotel room desk, hotel desk height, hotel room desk sockets, desk chair clearance hotel, hotel bedroom desk'},
  "ressources/reception-ffe-hotel":{keywords:"réception FF&E hôtel, réception installation FF&E hôtel, levée des réserves mobilier, fiche de réserve chantier, installation mobilier par zone",ogDescription:"Points de contrôle à la livraison, fiche de réserve, preuve de levée et installation par zone : la méthode de réception du mobilier FF&E hôtelier."},
- 'resources/hotel-ffe-reception':{keywords:'hotel FF&E handover, FF&E receiving inspection, defect close-out hotel furniture, snag list hotel rooms, hotel furniture installation by zone'}
+ 'resources/hotel-ffe-reception':{keywords:'hotel FF&E handover, FF&E receiving inspection, defect close-out hotel furniture, snag list hotel rooms, hotel furniture installation by zone'},
+ "ressources/renovation-ffe-hotel-2027":{keywords:"planification rénovation FF&E hôtel, rénovation FF&E par zone, travaux hôtel en exploitation, calendrier rénovation hôtel 2027, coordination chantier FF&E",ogDescription:"Découpage en zones, créneaux en hôtel ouvert, jalons de validation et coordination des corps d'état : la méthode de planification FF&E pour l'exercice 2027."},
+ 'resources/hotel-ffe-renovation-2027':{keywords:'hotel FF&E renovation 2027, zone-by-zone FF&E planning, hotel renovation in operation, FF&E approval milestones, FF&E trade coordination'}
 };
 const projectRefs=JSON.parse(fs.readFileSync(path.join(root,'src/project-library.json'),'utf8'));
 const assetMap=JSON.parse(fs.readFileSync(path.join(root,'src/asset-map.json'),'utf8'));

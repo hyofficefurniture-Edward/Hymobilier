@@ -1,0 +1,688 @@
+{
+ "batch": "2026-12-24",
+ "topic": "Rénovation FF&E d'hôtel pour 2027 : planification par zone",
+ "audience": "Architectes d'intérieur, responsables FF&E, maîtres d'œuvre et exploitants qui préparent la rénovation d'un hôtel en exploitation pour l'exercice 2027.",
+ "searchIntent": "Comprendre comment organiser une planification rénovation FF&E hôtel pour 2027 : découpage en macro-zones, blocs de 20 à 30 clés, créneaux en hôtel ouvert, jalons avant commande et indicateurs de pilotage.",
+ "duplicateCheck": "Distinct de ressources/phaser-renovation-hotel (phasage général chambres/réception/restaurant), de ressources/reception-ffe-hotel (réception et levée des réserves) et de ressources/cout-projet-ffe-hotelier (budget) : angle ici sur le calendrier 2027 par zones et la coordination en hôtel ouvert.",
+ "factsPolicy": "Aucun prix. Les repères (4 macro-zones, blocs de 20 à 30 clés, 45–60 jours, 5 jalons, 4 indicateurs, 300 000 m², plus de 1 000 projets, plus de 50 pays, fondé en 1996) sont des repères de planification à confirmer sur dossier ; NF P 03-001, ISO 9001 et BIFMA sont cités comme références de méthode.",
+ "caseIds": [
+  "HOS-018"
+ ],
+ "casePermissionCheck": {
+  "HOS-018": {
+   "verdict": "Permission gate only; no case card rendered in this article."
+  }
+ },
+ "author": "Claire Lefèvre",
+ "status": "draft-not-published",
+ "publishIntent": "ready",
+ "reviewStatus": "approved",
+ "reviewedAt": "2026-12-24",
+ "expectedUrls": {
+  "fr": "https://hymobilier.com/ressources/renovation-ffe-hotel-2027/",
+  "en": "https://hymobilier.com/en/resources/hotel-ffe-renovation-2027/"
+ },
+ "keywords": [
+  "planification rénovation FF&E hôtel",
+  "rénovation FF&E par zone",
+  "travaux hôtel en exploitation",
+  "calendrier rénovation hôtel 2027",
+  "coordination chantier FF&E"
+ ],
+ "sourcePolicy": "Méthode de lotissement par zone et de repérage des colis par chambre appliquée par Hongye Furniture Group aux projets hôteliers, issue du dossier HY_酒店家具整体服务商_2025 et des lignes internes de menuiserie, tapisserie, métal et finition.",
+ "routeMapping": {
+  "ressources/renovation-ffe-hotel-2027": "resources/hotel-ffe-renovation-2027"
+ },
+ "fr": {
+  "slug": "ressources/renovation-ffe-hotel-2027",
+  "title": "Rénovation FF&E d'hôtel pour 2027 : planification par zone",
+  "short": "Rénovation FF&E hôtel 2027",
+  "description": "Planification rénovation FF&E hôtel pour 2027 : découpez par zone, coordonnez les travaux en hôtel ouvert et sécurisez les jalons avant toute commande.",
+  "image": "/images/library/fr416-renovation-ffe-s1.webp",
+  "imageAlt": "Vue en plan d'un étage d'hôtel avec blocs de chambres colorés par phase de rénovation FF&E 2027 et flèches d'accès par couloir",
+  "imageCaption": "Fig 1. Le découpage en blocs de 20 à 30 clés partageant un même couloir fixe l'ordre de réouverture, sans fermer l'établissement.",
+  "heroFigure": {
+   "src": "/images/library/fr416-renovation-ffe-s1.webp",
+   "w": 1600,
+   "h": 935,
+   "alt": "Vue en plan d'un étage d'hôtel avec blocs de chambres colorés par phase de rénovation FF&E 2027 et flèches d'accès par couloir",
+   "caption": "Fig 1. Le découpage en blocs de 20 à 30 clés partageant un même couloir fixe l'ordre de réouverture, sans fermer l'établissement."
+  },
+  "intro": "La planification rénovation FF&E hôtel pour 2027 consiste à découper l'établissement en zones indépendantes, puis à ordonner leur réouverture sans interrompre l'exploitation. Cette planification par zones FF&E ramène un projet annuel à une suite de blocs contrôlables : chambres, parties communes, restauration et services. À l'ouverture de l'exercice 2027, elle fournit à l'exploitant un calendrier lisible, des jalons de validation et des critères objectifs de remise en service.",
+  "sections": [
+   [
+    "Comment structurer la planification rénovation FF&E hôtel pour 2027 ?",
+    "Une planification rénovation FF&E hôtel pour 2027 se structure en quatre macro-zones — chambres par blocs, parties communes, restauration et services — puis en un calendrier de réouverture par blocs. On arrête d'abord les zones à fort effet commercial, puis les jalons de validation, enfin les créneaux de pose compatibles avec l'exploitation en cours. Le calendrier se construit à rebours depuis la date de remise en service souhaitée pour chaque bloc : on remonte le temps de pose, le transport, la fenêtre de production type de 45 à 60 jours après validation des plans et des échantillons, puis les délais de relevé et d'approbation. Un plan bâti depuis la signature laisse peu de marge si l'exploitant décale un bloc pour raisons d'occupation. Le découpage suit une logique d'accès autant qu'esthétique : un bloc de chambres partage un couloir et un ascenseur, les parties communes viennent après les chambres desservies, et la restauration suit ses propres plages. La fin d'année sert à geler relevés et cahier des charges, comme le décrit le cahier des charges FF&E et appel d'offres hôtelier, avant la charge de l'exercice suivant. La réception de chaque zone obéit aux règles du marché : en France, la norme NF P 03-001 distingue la réception avec ou sans réserve et prévoit un délai de garantie. Appliquée au mobilier, elle impose de constater l'état livré bloc par bloc et de documenter chaque écart avant l'ouverture de la chambre."
+   ],
+   [
+    "Quel ordre de priorité donner aux zones à rénover ?",
+    "L'ordre de priorité se détermine sur quatre critères : usure des équipements, incidence sur la commercialisation, conformité réglementaire et délai d'approvisionnement des pièces. En pratique, les blocs de chambres les plus exposés passent en premier au début de 2027, devant les espaces publics dont la dégradation est plus lente. L'usure se mesure sur site, pièce par pièce, et non à la seule ancienneté : un chant de chevet décollé ou une assise affaissée en chambre très occupée pèse plus qu'une finition ternie en zone peu fréquentée. Le relevé sépare retouche et remplacement, pour ne pas commander une série là où une reprise suffit. L'incidence commerciale vient ensuite : chaque bloc immobilisé retire des clés à la vente, ce qui favorise les blocs à fort rendement, étalés dans le temps. La sécurité forme le troisième critère ; pour les assises contractuelles, les protocoles d'essai BIFMA donnent une base de vérification si le rapport nomme le modèle exact. Les pièces instables passent devant l'aspect. Le quatrième critère est le délai d'approvisionnement : les pièces sur mesure et les finitions spécifiques imposent une fenêtre plus longue que les références de série. Les lancer en tête évite qu'un bloc ne reste en attente, chantier prêt."
+   ],
+   [
+    "Comment coordonner la pose FF&E dans un hôtel qui reste ouvert ?",
+    "La coordination en hôtel ouvert repose sur trois règles : séparer les flux clients et chantier, limiter la pose à des plages horaires convenues avec l'exploitant et évacuer les emballages le jour même. Chaque bloc de 20 à 30 clés est isolé, protégé, puis remis en exploitation après contrôle et levée des réserves majeures. La séparation des flux commence à l'ascenseur : un ascenseur d'exploitation réservé, ou à défaut un créneau exclusif, évite de faire cohabiter caisses et clients. Couloirs et angles de mur sont protégés, car la majorité des dégâts en exploitation surviennent au levage des colis, non à la pose. Le repérage des caisses par numéro de chambre, fait avant expédition, réduit le tri dans le couloir. Les plages se négocient avec la direction selon l'occupation prévue. En pratique, les interventions se glissent sur quelques heures en milieu de journée, hors arrivées et hors service du petit-déjeuner, en montage à sec sans découpe bruyante en étage occupé. Un registre journalier consigne la zone ouverte, les accès réservés et la vérification de fin de plage. Les emballages sortent le jour même : laissés une nuit, cartons et films deviennent un obstacle et un risque de casse pour les pièces posées. Le bloc est contrôlé avant remise des clés."
+   ],
+   [
+    "Quels jalons précèdent la commande de mobilier FF&E ?",
+    "Cinq jalons précèdent la commande : relevé sur site, plans cotés, échantillons contresignés, chambre témoin et gel de la spécification. Aucune série ne doit être lancée avant le cinquième jalon : un changement de finition en cours de production remet en cause la découpe et déplace la planification par zone entière. Le relevé sur site précède tout dessin : cotes réelles, aplomb des murs, prises et réservations, dimensions de passage des ascenseurs et portes. Les plans cotés fixent une géométrie unique par type de chambre, avec points d'ancrage et débattements. Une cote approximative se paie sur chaque pièce du bloc, pas sur une seule. Les échantillons contresignés fixent teinte, fil du placage, satiné et classe d'abrasion, sous la lumière de la chambre et non du showroom ; la confirmation des échantillons FF&E décrit la procédure. La chambre témoin valide l'ensemble : une pièce de chaque famille y est montée pour contrôler ajustements et alignement des points lumineux avant la série. Le gel de la spécification clôt la séquence. La fenêtre de production se situe typiquement entre 45 et 60 jours après validation des plans cotés et des échantillons, transport et pose en sus ; elle sert de repère commun aux offres, sans engagement de date ferme. La ventilation par poste du coût d'un projet FF&E hôtelier vérifie le périmètre validé de chaque zone."
+   ],
+   [
+    "Comment synchroniser le FF&E avec les autres corps d'état ?",
+    "La synchronisation s'organise par une matrice d'interfaces : chaque zone n'accueille le FF&E qu'après achèvement des lots techniques et des finitions. L'ordre reste constant — casegoods, assises puis mobilier volant — et tout écart se consigne dans un registre unique avant la remise de la zone à l'exploitant. Les prérequis se contrôlent avant la montée des colis : prises et réservations conformes au plan, réseaux éprouvés en zone humide, sols et murs secs. Un bloc aux zones humides inachevées reste fermé à la pose, même si le mobilier est sur site : le stockage en étage occupé ajoute un risque de casse sans avancer la réouverture. L'ordre suit la dépendance des finitions. Les casegoods — têtes de lit, chevets, bureaux, armoires — se posent en premier ; assises et luminaires arrivent quand accès et rideaux sont en place et la poussière disparue ; le mobilier volant ferme la marche. Cette séquence rejoint la réception FF&E et la levée des réserves, où chaque pièce est pointée avant déplacement. Le suivi des écarts s'appuie sur une maîtrise documentée des non-conformités, dans l'esprit de la norme ISO 9001 : fiche numérotée, responsable, preuve photographique et date de levée. Cela distingue un défaut de fabrication, qui revient au fournisseur, d'un défaut de pose ou d'un prérequis incomplet, qui engage un autre lot."
+   ],
+   [
+    "Quels indicateurs font tenir le calendrier de rénovation 2027 ?",
+    "Quatre indicateurs suffisent à piloter le calendrier : taux de blocs remis à la date prévue, nombre de réserves majeures ouvertes par zone, délai de levée des réserves et respect des jalons de validation. Ils se lisent chaque semaine sur un tableau partagé entre exploitant, maître d'œuvre et fournisseur, avec une décision d'arbitrage attachée à chaque écart. Le taux de blocs remis à date mesure le rythme de réouverture, pas l'avancement des commandes : un bloc livré mais non contrôlé ne rend aucune clé. Le nombre de réserves majeures qualifie cette remise : une réserve de stabilité, de sécurité ou de cote hors tolérance bloque la chambre, tandis qu'une réserve mineure de finition se traite sans empêcher l'ouverture. Le délai de levée renseigne sur la réactivité de la chaîne : en pratique, un réglage se règle en quelques jours, un remplacement dépend de la disponibilité de la référence. Une dérive légère se rattrape sur le bloc suivant en réservant une marge ; une dérive sur deux blocs consécutifs impose de revoir les plages de pose avec l'exploitant plutôt que de compresser le contrôle. Le respect des jalons de validation reste le plus prédictif : un retard d'échantillon déplace la fenêtre de production type de 45 à 60 jours et se répercute sur la zone. Sur un projet mené avec Hilton Tashkent, le repérage des colis par chambre avant expédition a permis de pointer chaque bloc à l'arrivée et de limiter les allers-retours. La check-list de mobilier d'hôtel fournit les rubriques du tableau hebdomadaire."
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Macro-zone de la planification rénovation FF&E hôtel",
+     "Périmètre mobilier concerné",
+     "Fenêtre d'intervention type",
+     "Condition de réouverture"
+    ],
+    "rows": [
+     [
+      "Chambres par blocs",
+      "Têtes de lit, chevets, armoires, bureaux, assises",
+      "Blocs successifs, en pratique 20 à 30 clés",
+      "Réserves majeures levées sur le bloc"
+     ],
+     [
+      "Parties communes",
+      "Lobby, couloirs, salons, fauteuils et tables basses",
+      "Après achèvement des sols et murs de la zone",
+      "Pointage et installation validés"
+     ],
+     [
+      "Restauration et bars",
+      "Tables, chaises, banquettes, comptoirs",
+      "Plages hors service, définies avec l'exploitant",
+      "Stabilité et finitions contrôlées"
+     ],
+     [
+      "Services et coulisses",
+      "Mobilier technique, rangements, vestiaires",
+      "Interstices du planning général",
+      "Conformité au plan validée"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "head": [
+     "Critère de priorisation",
+     "Indicateur relevé sur site",
+     "Effet sur le rang de la zone"
+    ],
+    "rows": [
+     [
+      "Usure des équipements",
+      "Chants décollés, jeux de quincaillerie, affaissement d'assise",
+      "Fait passer le bloc en tête si l'usage est quotidien"
+     ],
+     [
+      "Incidence commerciale",
+      "Nombre de clés immobilisées et visibilité client",
+      "Favorise les blocs à fort rendement, étalés dans le temps"
+     ],
+     [
+      "Conformité et sécurité",
+      "Stabilité, rapports d'essai, réaction au feu",
+      "Rend la zone non différable si un risque est avéré"
+     ],
+     [
+      "Délai d'approvisionnement",
+      "Finition sur mesure ou référence de série",
+      "Anticipe la commande des pièces à fenêtre longue"
+     ]
+    ],
+    "after": 1
+   },
+   {
+    "head": [
+     "Contrainte d'exploitation",
+     "Mesure de coordination retenue",
+     "Responsable",
+     "Preuve de contrôle"
+    ],
+    "rows": [
+     [
+      "Circulation des clients",
+      "Accès chantier distinct, couloir balisé et protégé",
+      "Exploitant et maître d'œuvre",
+      "Plan de circulation validé"
+     ],
+     [
+      "Bruit et poussière",
+      "Plages courtes convenues, montage à sec, sans découpe en étage",
+      "Entreprise de pose",
+      "Registre journalier des plages"
+     ],
+     [
+      "Ascenseur et levage",
+      "Créneau d'usage exclusif, colis repérés par chambre",
+      "Exploitant et installateur",
+      "Bordereau de colisage par bloc"
+     ],
+     [
+      "Encombrement",
+      "Évacuation des emballages le jour même",
+      "Entreprise de pose",
+      "Constat de fin de plage signé"
+     ],
+     [
+      "Réouverture du bloc",
+      "Contrôle des réserves majeures avant remise des clés",
+      "Exploitant et architecte FF&E",
+      "Procès-verbal de zone"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Jalon avant commande",
+     "Livrable attendu",
+     "Signataire",
+     "Effet sur le planning par zone"
+    ],
+    "rows": [
+     [
+      "Relevé sur site",
+      "Cotes réelles, prises, accès et ascenseurs",
+      "Maître d'œuvre et exploitant",
+      "Valide la faisabilité du bloc"
+     ],
+     [
+      "Plans cotés",
+      "Géométrie par type de chambre et points d'ancrage",
+      "Architecte FF&E",
+      "Lance la préparation des séries"
+     ],
+     [
+      "Échantillons contresignés",
+      "Teinte, finition, classe d'abrasion et tissu",
+      "Architecte FF&E et fournisseur",
+      "Fige les achats de matière"
+     ],
+     [
+      "Chambre témoin",
+      "Montage complet d'une chambre de référence",
+      "Exploitant, maître d'œuvre, fournisseur",
+      "Confirme les ajustements avant série"
+     ],
+     [
+      "Gel de la spécification",
+      "Liste de mobilier et finitions arrêtées",
+      "Maître d'ouvrage",
+      "Ouvre la fenêtre de production type"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Lot ou corps d'état",
+     "Prérequis avant passage FF&E",
+     "Interface à contrôler",
+     "Zone concernée"
+    ],
+    "rows": [
+     [
+      "Électricité et courants faibles",
+      "Prises, câblages et interrupteurs posés et testés",
+      "Origine de cote entre plan électrique et menuiserie",
+      "Chambres et couloirs"
+     ],
+     [
+      "Plomberie et CVC",
+      "Réseaux éprouvés, diffuseurs et trappes en place",
+      "Débattements des portes et accès aux vannes",
+      "Salles de bain et chambres"
+     ],
+     [
+      "Sols, murs et plafonds",
+      "Finitions sèches, peinture et revêtements achevés",
+      "Protection des sols lors du levage",
+      "Bloc entier et accès"
+     ],
+     [
+      "Menuiserie et rideaux",
+      "Habillages posés, rideaux et volets fonctionnels",
+      "Alignement des têtes de lit et des appliques",
+      "Chambres et suites"
+     ],
+     [
+      "Pose FF&E",
+      "Prérequis ci-dessus validés par écrit",
+      "Ordre casegoods, assises, mobilier volant",
+      "Bloc remis à l'exploitant"
+     ]
+    ],
+    "after": 4
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr416-renovation-ffe-s2.webp",
+    "w": 967,
+    "h": 688,
+    "alt": "Relevé de priorité sur une table de chambre d'hôtel : plan de bloc annoté, étiquettes de pièces et relevé d'usure des casegoods",
+    "caption": "Fig 2. Le rang d'une zone se fonde sur un relevé pièce par pièce : usure, exposition client et disponibilité des finitions.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr416-renovation-ffe-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Couloir d'hôtel en exploitation protégé pour la pose FF&E, caisses repérées par chambre et séparation des flux clients",
+    "caption": "Fig 3. Une plage courte, un ascenseur réservé et un repérage des colis par chambre permettent de poser sans interrompre l'exploitation.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr416-renovation-ffe-s4.webp",
+    "w": 964,
+    "h": 687,
+    "alt": "Chambre témoin d'hôtel avec échantillons de finition contresignés, plans cotés et pièces de casegoods montées pour validation",
+    "caption": "Fig 4. La chambre témoin précède la série : elle fige cotes, finitions et points d'ancrage pour tout le bloc de la zone.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr416-renovation-ffe-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Interface entre menuiserie de chambre, prises électriques et pose de casegoods dans un bloc d'hôtel en rénovation",
+    "caption": "Fig 5. Casegoods, assises et mobilier volant suivent un ordre fixe, subordonné à l'achèvement des lots techniques de la zone.",
+    "after": 4
+   },
+   {
+    "src": "/images/library/fr416-renovation-ffe-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Tableau de pilotage hebdomadaire d'un planning de rénovation FF&E par zone avec statut des blocs et registre des réserves",
+    "caption": "Fig 6. Le pilotage hebdomadaire croise remise des blocs, réserves majeures et jalons de validation pour arbitrer avant la réouverture.",
+    "after": 5
+   }
+  ],
+  "checklist": [
+   "Une planification rénovation FF&E hôtel pour 2027 repose sur quatre macro-zones et une réouverture par blocs, jamais sur un chantier global simultané.",
+   "Le découpage par zone précède la commande : il fixe les accès, les prérequis techniques et les créneaux compatibles avec l'exploitation.",
+   "Les chambres se traitent en blocs de 20 à 30 clés partageant un même couloir et un même ascenseur d'exploitation.",
+   "La fenêtre de production type se situe entre 45 et 60 jours après validation des plans et des échantillons, transport et pose en sus.",
+   "Une zone n'est remise à la vente qu'après levée des réserves majeures, constatée sur procès-verbal signé.",
+   "Fait différenciant : Hongye Furniture Group repère les colis par chambre avant expédition, ce qui réduit le pointage en exploitation à chaque réouverture de bloc.",
+   "La ventilation du budget par poste se lit avant la commande, afin que le phasage ne masque pas les écarts de finition d'une zone à l'autre."
+  ],
+  "products": [
+   "ensemble-chambre-hotel"
+  ],
+  "links": [
+   "ressources/liste-mobilier-hotel",
+   "ressources/confirmation-echantillons"
+  ],
+  "faqs": [
+   {
+    "q": "Qu'est-ce que la planification rénovation FF&E hôtel par zone ?",
+    "a": "C'est un découpage de l'établissement en ensembles indépendants — blocs de chambres, parties communes, restauration, services — avec une fenêtre de travaux et une date de réouverture propre à chacun. Chaque zone a ses prérequis techniques, son ordre de pose et son procès-verbal de contrôle, afin de rénover sans fermer l'hôtel."
+   },
+   {
+    "q": "Combien de chambres faut-il regrouper dans un bloc de rénovation ?",
+    "a": "En pratique, un bloc réunit 20 à 30 clés partageant un même couloir et un même accès d'exploitation. Ce regroupement limite le nombre de zones fermées simultanément et facilite la réservation de l'ascenseur. La taille exacte dépend de la configuration de l'étage, de la largeur des couloirs et de la capacité de l'équipe de pose."
+   },
+   {
+    "q": "Peut-on commander le mobilier avant de figer toutes les zones ?",
+    "a": "Oui, à condition de ne lancer que les lots dont les plans cotés et les échantillons sont contresignés. La fenêtre de production type de 45 à 60 jours impose d'anticiper les pièces à finition spécifique, mais lancer une série sur une zone non validée expose à des reprises. Le gel par zone étale les commandes sans bloquer le calendrier 2027."
+   },
+   {
+    "q": "Comment éviter les conflits avec les clients pendant la pose ?",
+    "a": "En séparant les flux, en réservant un accès et un ascenseur dédiés, et en travaillant sur des plages courtes définies avec l'exploitant, hors pics d'occupation. Le montage se fait à sec, sans découpe bruyante en étage, et les emballages sont évacués le jour même. Un registre journalier partagé permet à la direction de contrôler chaque zone ouverte."
+   },
+   {
+    "q": "Quand une zone rénovée peut-elle rouvrir à la commercialisation ?",
+    "a": "Lorsque les réserves majeures de la zone sont levées et que le procès-verbal de contrôle est signé par l'exploitant et le maître d'œuvre. Une réserve mineure de finition n'empêche pas l'ouverture si sa levée est planifiée avant la réception définitive. La décision finale d'ouverture appartient toujours à l'exploitant."
+   },
+   {
+    "q": "Quel est le rôle du fournisseur dans un planning par zone ?",
+    "a": "Le fournisseur prépare les séries selon les plans et échantillons validés, contrôle avant expédition, repère les colis par chambre et propose la correction des défauts de fabrication. Il ne prononce pas la levée des réserves : celle-ci relève du maître d'œuvre et de l'auteur du constat. Sa fenêtre de production type est de 45 à 60 jours après validation, transport et pose en sus."
+   },
+   {
+    "q": "Le phasage par zone augmente-t-il le coût du projet FF&E ?",
+    "a": "Il déplace certains postes sans les supprimer : les plages courtes en exploitation et les protections d'accès se chiffrent séparément, tandis que le repérage par chambre et le contrôle avant expédition réduisent reprises et allers-retours. La ventilation par poste permet de lire ces lignes avant la commande, zone par zone, plutôt que sur un total global."
+   }
+  ],
+  "closing": [
+   "Demandez votre calendrier FF&E par zone pour 2027",
+   "Transmettez-nous votre plan d'étage, le nombre de clés par zone et vos fenêtres d'occupation : notre équipe vous renvoie une proposition de découpage en blocs, la séquence des jalons et la matrice des prérequis techniques. Hongye Furniture Group, fondé en 1996, dispose de 300 000 m² de production et de lignes internes de menuiserie, tapisserie, métal et finition ; l'entreprise a livré plus de 1 000 projets dans plus de 50 pays, avec une fenêtre de production type de 45 à 60 jours après validation des plans et des échantillons."
+  ],
+  "ogDescription": "Découpage en zones, créneaux en hôtel ouvert, jalons de validation et coordination des corps d'état : la méthode de planification FF&E pour l'exercice 2027."
+ },
+ "en": {
+  "slug": "resources/hotel-ffe-renovation-2027",
+  "title": "Hotel FF&E Renovation for 2027: Zone-by-Zone Planning",
+  "short": "Hotel FF&E renovation 2027",
+  "description": "Planning a hotel FF&E renovation for 2027: split the property into zones, coordinate works in an operating hotel and secure approval milestones before ordering.",
+  "image": "/images/library/fr416-renovation-ffe-s1.webp",
+  "imageAlt": "Floor plan of a hotel level with room blocks colour-coded by 2027 FF&E renovation phase and corridor access arrows",
+  "imageCaption": "Fig 1. Grouping rooms into blocks of 20 to 30 keys sharing one corridor sets the reopening order without closing the hotel.",
+  "heroFigure": {
+   "src": "/images/library/fr416-renovation-ffe-s1.webp",
+   "w": 1600,
+   "h": 935,
+   "alt": "Floor plan of a hotel level with room blocks colour-coded by 2027 FF&E renovation phase and corridor access arrows",
+   "caption": "Fig 1. Grouping rooms into blocks of 20 to 30 keys sharing one corridor sets the reopening order without closing the hotel."
+  },
+  "intro": "Hotel FF&E renovation planning for 2027 means dividing the property into independent zones, then ordering their reopening without interrupting operations. This zone-by-zone FF&E planning reduces an annual programme to a series of controllable blocks: guestrooms, public areas, food and beverage, and back-of-house. At the start of the 2027 operating year, it gives the operator a readable calendar, approval milestones and objective criteria for returning each area to service.",
+  "sections": [
+   [
+    "How should hotel FF&E renovation planning for 2027 be structured?",
+    "Hotel FF&E renovation planning for 2027 is structured around four macro-zones — guestrooms in blocks, public areas, food and beverage, and back-of-house — followed by a block-by-block reopening schedule. The commercial-impact zones are settled first, then the approval milestones, and finally the installation slots compatible with an operating hotel. The schedule is built backwards from the target reopening date of each block: count back the installation time, transport, the typical production window of 45–60 days after drawings and samples are approved, and then the survey and sign-off periods. A plan built forward from contract signature leaves little margin if the operator shifts a block for occupancy reasons. Zoning follows access logic as much as aesthetics: a room block shares a corridor and a lift, public areas come after the rooms they serve, and food and beverage follows its own time slots. Year-end is used to freeze surveys and the specification, as described in our guide to the FF&E specification and hotel tender documents, before the workload of the following year begins. Handover of each zone obeys the rules of the contract: in France, standard NF P 03-001 distinguishes acceptance with or without reservations and provides a warranty period. Applied to furniture, it requires recording the condition delivered block by block and documenting every discrepancy before the room is reopened."
+   ],
+   [
+    "What priority order should be set for the zones to renovate?",
+    "Priority is set on four criteria: wear of the furnishings, impact on room sales, regulatory compliance and lead time for replacement parts. In practice, the most exposed room blocks go first in early 2027, ahead of public spaces, which tend to age more slowly. Wear is measured on site, piece by piece, not simply by age: a lifted bedside-table edge or a sagging seat in a high-occupancy room carries more weight than a dulled finish in a lightly used area. The survey separates touch-ups from replacements so that a full series is not ordered where a local repair will do. Commercial impact comes next: every block taken out of service removes keys from sale, which favours high-yield blocks spread over time. Safety is the third criterion; for contract seating, BIFMA test protocols provide a basis for verification where the report names the exact model. An unstable piece takes precedence over appearance. The fourth criterion is supply lead time: bespoke pieces and special finishes require a longer window than standard catalogue references, so starting them early prevents a block from standing idle with the works already complete."
+   ],
+   [
+    "How do you coordinate FF&E installation in a hotel that stays open?",
+    "Coordination in an operating hotel rests on three rules: separate guest and works traffic, limit installation to time slots agreed with the operator, and remove packaging the same day. Each block of 20 to 30 keys is isolated, protected, then returned to service after inspection and close-out of major defects. Separation starts at the lift: a dedicated service lift, or failing that an exclusive time slot, keeps crates and guests apart. Corridors and wall corners are protected, since most damage in an operating hotel happens while cartons are being carried in, not during fitting. Labelling crates by room number before dispatch reduces sorting in the corridor. Time slots are negotiated with management against forecast occupancy. In practice, work fits into a few hours in the middle of the day, outside arrivals and breakfast service, using dry assembly with no noisy cutting on occupied floors. A daily log records the open zone, reserved access and the end-of-slot check. Packaging leaves the same day: left overnight, cartons and film become an obstacle and a breakage risk for installed pieces. The block is inspected before the keys are handed back."
+   ],
+   [
+    "Which milestones come before ordering FF&E furniture?",
+    "Five milestones precede the order: site survey, dimensioned drawings, countersigned samples, a show room and specification freeze. No production run should start before the fifth milestone: a finish change mid-production calls the cutting list into question and shifts the entire zone schedule. The site survey precedes any drawing: actual dimensions, wall plumb, sockets and reservations, lift and door clearances. Dimensioned drawings fix one geometry per room type, with fixing points and clearances. An approximate dimension is paid for on every piece in the block, not just one. Countersigned samples fix tone, veneer grain, sheen and abrasion class under the light of the room, not the showroom; our guide to FF&E sample approval describes the procedure. The show room validates the whole set: one piece from each family is assembled there to check fits and alignment of light points before the run. Specification freeze closes the sequence. The typical production window is 45–60 days after dimensioned drawings and samples are approved, with transport and installation on top; it serves as a common reference for quotations rather than a firm delivery commitment. The budget breakdown by line item for a hotel FF&E project verifies the approved scope of each zone."
+   ],
+   [
+    "How do you synchronise FF&E with the other trades?",
+    "Synchronisation is organised through an interface matrix: each zone receives FF&E only after the technical trades and finishes are complete. The order stays constant — casegoods, then seating, then loose furniture — and every discrepancy is logged in a single register before the zone is handed to the operator. Prerequisites are checked before cartons come upstairs: sockets and reservations matching the drawings, services tested in wet areas, dry floors and walls. A block with unfinished wet areas stays closed to installation even if the furniture is already on site: storing it on an occupied floor adds a breakage risk without bringing reopening any closer. The order follows the dependency of finishes. Casegoods — headboards, bedside tables, desks, wardrobes — go in first; seating and light fittings arrive once access and curtains are in place and the dust has settled; loose furniture closes the sequence. This matches our guide to FF&E handover and defect close-out, where each piece is checked off before being moved. Discrepancy tracking relies on documented control of nonconformities, in the spirit of ISO 9001: a numbered sheet, a responsible person, photographic evidence and a close-out date. This distinguishes a manufacturing defect, which falls to the supplier, from an installation defect or an incomplete prerequisite, which engages another trade."
+   ],
+   [
+    "Which indicators keep the 2027 renovation schedule on track?",
+    "Four indicators are enough to steer the schedule: the share of blocks handed over on the planned date, the number of open major defects per zone, the time taken to close defects, and compliance with approval milestones. They are read each week on a shared board between operator, project manager and supplier, with an arbitration decision attached to every variance. On-time block handover measures the pace of reopening, not order progress: a block delivered but not inspected releases no keys. The count of major defects qualifies that handover: a stability, safety or out-of-tolerance dimension defect holds the room, while a minor finish defect is treated without blocking opening. Close-out time shows how responsive the chain is: in practice an adjustment is settled within a few days, while a replacement depends on stock availability. A slight slip is recovered on the next block by holding a margin; a slip across two consecutive blocks calls for revisiting installation slots with the operator rather than compressing inspection. Compliance with approval milestones is the most predictive of all: a late sample shifts the typical 45–60 day production window and ripples through the zone. On a project carried out with Hilton Tashkent, labelling cartons by room before dispatch allowed each block to be checked on arrival and limited return trips. The hotel furniture checklist provides the headings for the weekly board."
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Macro-zone of hotel FF&E planning",
+     "Furniture scope concerned",
+     "Typical intervention window",
+     "Reopening condition"
+    ],
+    "rows": [
+     [
+      "Guestrooms in blocks",
+      "Headboards, bedside tables, wardrobes, desks, seating",
+      "Successive blocks, typically 20 to 30 keys",
+      "Major defects closed on the block"
+     ],
+     [
+      "Public areas",
+      "Lobby, corridors, lounges, armchairs and coffee tables",
+      "After floors and walls of the zone are finished",
+      "Check-off and installation approved"
+     ],
+     [
+      "Food and beverage and bars",
+      "Tables, chairs, banquettes, counters",
+      "Out-of-service slots agreed with the operator",
+      "Stability and finishes inspected"
+     ],
+     [
+      "Back-of-house and services",
+      "Technical furniture, storage, staff changing rooms",
+      "Gaps in the overall schedule",
+      "Compliance with the approved plan"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "head": [
+     "Prioritisation criterion",
+     "Indicator recorded on site",
+     "Effect on the zone's ranking"
+    ],
+    "rows": [
+     [
+      "Wear of furnishings",
+      "Lifted edges, hardware play, sagging seats",
+      "Moves the block to the front if in daily use"
+     ],
+     [
+      "Commercial impact",
+      "Number of keys immobilised and guest visibility",
+      "Favours high-yield blocks spread over time"
+     ],
+     [
+      "Compliance and safety",
+      "Stability, test reports, fire reaction",
+      "Makes the zone non-deferrable if a risk is proven"
+     ],
+     [
+      "Supply lead time",
+      "Bespoke finish or standard reference",
+      "Brings forward ordering of long-lead items"
+     ]
+    ],
+    "after": 1
+   },
+   {
+    "head": [
+     "Operating constraint",
+     "Coordination measure adopted",
+     "Responsible party",
+     "Proof of control"
+    ],
+    "rows": [
+     [
+      "Guest circulation",
+      "Separate works access, marked and protected corridor",
+      "Operator and project manager",
+      "Approved circulation plan"
+     ],
+     [
+      "Noise and dust",
+      "Agreed short slots, dry assembly, no cutting on occupied floors",
+      "Installation contractor",
+      "Daily log of time slots"
+     ],
+     [
+      "Lift and handling",
+      "Exclusive usage slot, cartons labelled by room",
+      "Operator and installer",
+      "Packing list per block"
+     ],
+     [
+      "Obstruction",
+      "Packaging removed the same day",
+      "Installation contractor",
+      "Signed end-of-slot record"
+     ],
+     [
+      "Block reopening",
+      "Major defects checked before keys are handed back",
+      "Operator and FF&E architect",
+      "Zone acceptance report"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Milestone before ordering",
+     "Expected deliverable",
+     "Signatory",
+     "Effect on the zone schedule"
+    ],
+    "rows": [
+     [
+      "Site survey",
+      "Actual dimensions, sockets, access and lifts",
+      "Project manager and operator",
+      "Validates block feasibility"
+     ],
+     [
+      "Dimensioned drawings",
+      "Geometry per room type and fixing points",
+      "FF&E architect",
+      "Starts preparation of production runs"
+     ],
+     [
+      "Countersigned samples",
+      "Tone, finish, abrasion class and fabric",
+      "FF&E architect and supplier",
+      "Freezes material purchasing"
+     ],
+     [
+      "Show room",
+      "Full assembly of a reference room",
+      "Operator, project manager, supplier",
+      "Confirms fits before the run"
+     ],
+     [
+      "Specification freeze",
+      "Final furniture schedule and finishes",
+      "Client",
+      "Opens the typical production window"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Trade or lot",
+     "Prerequisite before FF&E",
+     "Interface to check",
+     "Zone concerned"
+    ],
+    "rows": [
+     [
+      "Electrical and extra-low voltage",
+      "Sockets, wiring and switches fitted and tested",
+      "Dimension origin between electrical plan and joinery",
+      "Guestrooms and corridors"
+     ],
+     [
+      "Plumbing and HVAC",
+      "Services tested, diffusers and access panels in place",
+      "Door clearances and valve access",
+      "Bathrooms and guestrooms"
+     ],
+     [
+      "Floors, walls and ceilings",
+      "Dry finishes, paint and coverings completed",
+      "Floor protection during handling",
+      "Whole block and access"
+     ],
+     [
+      "Joinery and curtains",
+      "Wall panelling fitted, curtains and shutters working",
+      "Alignment of headboards and wall lights",
+      "Guestrooms and suites"
+     ],
+     [
+      "FF&E installation",
+      "Prerequisites above confirmed in writing",
+      "Order: casegoods, seating, loose furniture",
+      "Block handed to the operator"
+     ]
+    ],
+    "after": 4
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr416-renovation-ffe-s2.webp",
+    "w": 967,
+    "h": 688,
+    "alt": "Priority survey on a hotel room table: annotated block plan, item labels and a casegoods wear record",
+    "caption": "Fig 2. A zone's ranking rests on a piece-by-piece survey: wear, guest exposure and availability of finishes.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr416-renovation-ffe-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Protective setup in an operating hotel corridor for FF&E installation, with crates labelled by room and guest flow separated",
+    "caption": "Fig 3. A short time slot, a reserved lift and cartons labelled by room allow installation without interrupting operations.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr416-renovation-ffe-s4.webp",
+    "w": 964,
+    "h": 687,
+    "alt": "Hotel show room with countersigned finish samples, dimensioned drawings and assembled casegoods for approval",
+    "caption": "Fig 4. The show room precedes the production run: it fixes dimensions, finishes and fixing points for the whole zone block.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr416-renovation-ffe-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Interface between room joinery, electrical sockets and casegoods installation in a hotel block under renovation",
+    "caption": "Fig 5. Casegoods, seating and loose furniture follow a fixed order, subject to completion of the zone's technical trades.",
+    "after": 4
+   },
+   {
+    "src": "/images/library/fr416-renovation-ffe-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Weekly control board for a zone-by-zone FF&E renovation schedule, showing block status and a defect register",
+    "caption": "Fig 6. Weekly control combines block handover, major defects and approval milestones so issues are settled before reopening.",
+    "after": 5
+   }
+  ],
+  "checklist": [
+   "Hotel FF&E renovation planning for 2027 relies on four macro-zones and block-by-block reopening, never on a single simultaneous site-wide works programme.",
+   "Zoning precedes the order: it fixes access, technical prerequisites and slots compatible with hotel operations.",
+   "Guestrooms are handled in blocks of 20 to 30 keys sharing one corridor and one service lift.",
+   "The typical production window is 45–60 days after drawings and samples are approved, with transport and installation additional.",
+   "A zone is released for sale only after major defects are closed, recorded in a signed acceptance report.",
+   "A distinguishing point: Hongye Furniture Group labels cartons by room before dispatch, reducing check-off in operation at each block reopening.",
+   "The budget breakdown by line item is read before ordering, so phasing does not mask finish differences from one zone to another."
+  ],
+  "products": [
+   "ensemble-chambre-hotel"
+  ],
+  "links": [
+   "resources/hotel-furniture-schedule",
+   "resources/sample-approval"
+  ],
+  "faqs": [
+   {
+    "q": "What is zone-by-zone hotel FF&E renovation planning?",
+    "a": "It is a division of the property into independent sets — room blocks, public areas, food and beverage, back-of-house — each with its own works window and reopening date. Every zone has its technical prerequisites, installation order and inspection report, so the hotel can be renovated without closing."
+   },
+   {
+    "q": "How many rooms should be grouped in a renovation block?",
+    "a": "In practice a block brings together 20 to 30 keys sharing one corridor and one service access. This limits the number of zones closed at the same time and makes it easier to book the lift. The exact size depends on the floor layout, corridor width and the capacity of the installation team."
+   },
+   {
+    "q": "Can furniture be ordered before all zones are frozen?",
+    "a": "Yes, provided only lots with countersigned dimensioned drawings and samples are released. The typical 45–60 day production window means long-lead finishes must be anticipated, but starting a run for an unapproved zone exposes the project to rework. Freezing zone by zone spreads orders without holding up the 2027 schedule."
+   },
+   {
+    "q": "How can conflicts with guests be avoided during installation?",
+    "a": "By separating traffic, reserving dedicated access and a lift, and working in short slots agreed with the operator outside peak occupancy. Assembly is dry, with no noisy cutting on occupied floors, and packaging is removed the same day. A shared daily log lets management monitor every open zone."
+   },
+   {
+    "q": "When can a renovated zone reopen for sale?",
+    "a": "When the zone's major defects are closed and the inspection report is signed by the operator and the project manager. A minor finish defect does not prevent opening if its close-out is scheduled before final acceptance. The final decision to reopen always belongs to the operator."
+   },
+   {
+    "q": "What is the supplier's role in a zone-based schedule?",
+    "a": "The supplier prepares runs to the approved drawings and samples, inspects before dispatch, labels cartons by room and proposes corrections for manufacturing defects. It does not pronounce defect close-out: that is the responsibility of the project manager and the person who raised the finding. The typical production window is 45–60 days after approval, with transport and installation additional."
+   },
+   {
+    "q": "Does phasing by zone increase the cost of an FF&E project?",
+    "a": "It shifts certain line items without removing them: short operating slots and access protection are costed separately, while room-by-room labelling and pre-dispatch inspection reduce rework and return trips. The line-item breakdown lets these figures be read before ordering, zone by zone, rather than in a single total."
+   }
+  ],
+  "closing": [
+   "Ask for your zone-by-zone FF&E schedule for 2027",
+   "Send us your floor plan, the number of keys per zone and your occupancy windows: our team will return a proposed block breakdown, the sequence of milestones and the matrix of technical prerequisites. Hongye Furniture Group, founded in 1996, operates 300,000 m² of production with in-house joinery, upholstery, metal and finishing lines; the company has delivered more than 1,000 projects in over 50 countries, with a typical production window of 45–60 days after drawings and samples are approved."
+  ],
+  "ogDescription": "Zone breakdown, operating time slots, approval milestones and trade coordination: the FF&E planning method for the 2027 hotel renovation year."
+ }
+}
