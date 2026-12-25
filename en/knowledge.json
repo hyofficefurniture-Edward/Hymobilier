@@ -1852,6 +1852,57 @@
       "visibility": "public"
     },
     {
+      "id": "resources/hotel-meeting-table-dimensions-cabling",
+      "source": "https://hymobilier.com/en/resources/hotel-meeting-table-dimensions-cabling/",
+      "title": "Hotel Meeting Table: Dimensions and Cabling",
+      "summary": "Specifying a hotel meeting table means settling four dimensions before ordering: the length according to the number of seats, the tabletop width, the working height and the clearance around the chairs. Meeting-table cabling belongs in the same dimensioned drawings, because a poorly placed socket box reduces usable surface more surely than a wrong dimension. This FF&E specification approach avoids rework in a delivered room and gives the operator a verifiable reference.",
+      "sections": [
+        [
+          "What size should a hotel meeting table be?",
+          "A hotel meeting table typically measures 120 cm in width and 74 cm in height, with a length of 240 cm for 8 seats and 300 cm for 10. These dimensions cover videoconferencing use in a hotel, where the tabletop, socket boxes and chair pull-out must coexist without cutting into the usable surface per participant. Length is derived from the number of seats split across the two long sides: each 60 cm allocation per person corresponds to one seat on each side, giving 180 cm for 6 seats, 240 cm for 8, 300 cm for 10 and 360 cm for 12. A rectangular table remains the reference format in a meeting room, because it aligns participants towards the screen and simplifies lining up the socket boxes along the central axis. The 120 cm width is an operational compromise: it leaves 60 cm of usable depth at each side without demanding an exceptionally deep room. Below that, laptops and notebooks overlap; above it, the distance between participants makes shared documents harder to read. Modules joined end to end must keep the same 74 cm height and the same cable-trunk alignment, as described in our guide to modular conference-room furniture."
+        ],
+        [
+          "How much tabletop width should be allowed per person?",
+          "Allow 60 cm of tabletop width per person, which translates into one power socket box for every 2 seats in a face-to-face layout. On a 120 cm wide table, each side therefore gets 60 cm of usable depth — enough for a laptop, a notepad and a bottle without encroaching on the person opposite. This 60 cm-per-person basis matches the mixed use of hotel meeting rooms: seated meetings, note-taking and videoconferencing on a shared screen. In a purely writing-focused configuration some projects tighten the allocation slightly, while rooms hosting delegations with interpreters usually allow more space per participant. The specification fixes this choice before the site survey. The number of seats ordered must also account for chair width and lateral movement. A meeting chair in practice takes up a footprint close to the 60 cm allocation: allowing less width per person crowds the chairs and makes pulling them out awkward, even when the tabletop looks adequate on the plan. A seat at the head of the table consumes the full 120 cm width without serving two sides."
+        ],
+        [
+          "How do you integrate sockets and cabling into a meeting table?",
+          "Sockets and cabling are generally integrated in a recessed box for 2 seats, connected to a central cable trunk and an 80 mm cable grommet. Standard NF C 15-100 governs low-voltage circuits, while the dimensioned drawings fix the exact location of the cut-outs before manufacture. One box per two seats typically combines a mains supply and one or two data sockets immediately next to the workstations served. This ratio limits the number of cut-outs in the tabletop — and therefore the weak points for sealing and wear — while avoiding extension leads under the table. The 80 mm grommet, placed on the central axis, takes the screen and docking-station cables without crossing those of the seats. Separation of power and data cabling is prepared from the survey stage: the trunk reserves a clean path for data cables, kept away from the mains supply, and retains an access hatch for maintenance. A sealed duct beneath a screwed-down top forces the table to be dismantled for any intervention, in the middle of hotel operations. The power source — floor box, wall column or raised floor — is coordinated with the electrical trade; the line-item breakdown of a hotel FF&E project cost lets this integration item be read clearly."
+        ],
+        [
+          "How much clearance should be left around the table?",
+          "Allow 90 cm of clear space behind each seat, measured with the chair pulled out, to guarantee passage and movement for participants. The dimension is taken from the backrest in its in-use position, not from the edge of the tabletop: this prevents a room that looks correctly sized on paper from becoming tight as soon as the seats are occupied. The 90 cm clearance covers two simultaneous uses: the room needed to sit down and stand up without hitting the wall or banquette, and the passage of a participant behind a colleague already seated. Measured only from the tabletop, it actually leaves the chair's depth to be absorbed by the wall, which explains many rooms that turn out under-sized on delivery. Access to doors, the screen and storage calls for an overall reading of the plan: a 300 cm or 360 cm table may fit in the room while blocking the swing of a hinged door. The survey records door swing axes, radiators and recesses before the length is frozen. In a renovation, this clearance is checked against the final chair configuration, since deeper armchairs eat into the 90 cm margin without the table moving at all. This check takes place before the room is handed over to the operator."
+        ],
+        [
+          "What height and depth are needed to work on a laptop?",
+          "A tabletop height of 74 cm and a usable depth of 60 cm per seat are generally enough for a laptop. Height follows NF EN 527-1, while ISO 9241-5 reminds us that the screen, keyboard and cable must all fit without crossing the legs. At 74 cm, the tabletop provides under-table clearance consistent with meeting chairs, whose seats are usually adjusted to around 45 cm. A lower table restricts the knees; a higher one tires the shoulders during long sessions. The 60 cm usable depth per side equals half of the 120 cm width: it accommodates an open laptop and a notepad, with the socket box within cable reach. Under-table clearance matters as much as height: the central cable trunk must stay above thigh level, and structural reinforcements must not intrude into the legroom opposite each socket box. This point is checked on the technical section attached to the dimensioned drawings, before the production run is released."
+        ],
+        [
+          "Which FF&E interfaces must be approved before ordering a meeting table?",
+          "Before ordering, five interfaces must be confirmed in writing: floor sockets, dimensioned tabletop drawings, cable grommets, surface finish and installation sequence. This verification precedes the typical production window of 45–60 days after drawings and samples are approved, with transport and installation on top. The site survey sets the dimension origin between the electrical plan and the joinery: position of the floor box, diameter of the cut-outs, wall plumb and the route for bringing cartons in. A floor box offset from the trunk axis forces an exposed connector or a shifted table, neither of which can be corrected on installation day. The finish covers tabletop resistance to meeting use — pen marks, heat, cleaning — and the fit of the socket boxes to the chosen veneer or laminate. Samples are countersigned under the light of the room; for the stability and mechanical strength of contract tables, BIFMA test protocols serve as a reference where the report names the exact model. This specification is deliberately distinct from other lots: reception areas fall under FF&E reception furniture, and the order of work across rooms fits into a zone-by-zone planned FF&E renovation, where technical trades always precede FF&E. For guestroom workstations, hotel room desks apply the same logic of sockets and clearance at a different scale."
+        ]
+      ],
+      "checklist": [
+        "A hotel meeting table typically measures 120 cm wide and 74 cm high, with 240 cm in length for 8 seats and 300 cm for 10.",
+        "Sizing the table starts from 60 cm of tabletop per person, split on both sides of the central axis.",
+        "One recessed box for 2 seats, linked to a cable trunk and an 80 mm grommet, covers power needs for videoconferencing in practice.",
+        "Clear space behind the seats is usually 90 cm, measured with the chair pulled out rather than from the tabletop edge.",
+        "Usable depth of 60 cm per side allows a laptop to be placed without encroaching on the person opposite.",
+        "A distinguishing point: Hongye Furniture Group marks cable grommets on the dimensioned joinery drawings and pre-wires the trunk in the workshop before the tabletop is finished."
+      ],
+      "questions": [],
+      "scope": "resources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/en/resources/hotel-furniture-schedule/",
+        "https://hymobilier.com/en/resources/sample-approval/",
+        "https://hymobilier.com/en/collections/meeting-table/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/hotel-room",
       "source": "https://hymobilier.com/en/references/hotel-room/",
       "title": "A guestroom composition reference",

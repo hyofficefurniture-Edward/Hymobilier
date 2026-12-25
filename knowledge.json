@@ -1883,6 +1883,82 @@
       "visibility": "public"
     },
     {
+      "id": "ressources/table-reunion-hotel-dimensions-cablage",
+      "source": "https://hymobilier.com/ressources/table-reunion-hotel-dimensions-cablage/",
+      "title": "Table de réunion d'hôtel : dimensions et câblage",
+      "summary": "Spécifier une table de réunion d'hôtel revient à arrêter quatre cotes avant toute commande : la longueur selon le nombre de places, la largeur du plateau, la hauteur de travail et le dégagement autour des assises. Le câblage table de réunion s'inscrit dans ces mêmes plans cotés, car un boîtier mal placé réduit la surface utile plus sûrement qu'une cote erronée. Cette approche par spécification FF&E évite les reprises en salle livrée et donne à l'exploitant une référence vérifiable.",
+      "sections": [
+        [
+          "Quelle dimension prévoir pour une table de réunion d'hôtel ?",
+          [
+            "Une table de réunion d'hôtel prévoit généralement 120 cm de largeur et 74 cm de hauteur, avec une longueur de 240 cm pour 8 places et de 300 cm pour 10 places. Ces cotes couvrent l'usage visioconférence en hôtel, où plateau, boîtiers et tirage des assises doivent cohabiter sans réduire la surface utile par participant.",
+            "La longueur se déduit du nombre de places réparties sur les deux grands côtés : chaque tranche de 60 cm par personne correspond à une place de chaque côté, soit 180 cm pour 6 places, 240 cm pour 8 places, 300 cm pour 10 places et 360 cm pour 12 places. Une table rectangulaire reste le format de référence en salle de réunion, car elle aligne les participants face à l'écran et simplifie l'alignement des boîtiers sur l'axe central.",
+            "La largeur de 120 cm constitue un compromis d'exploitation : elle laisse 60 cm de profondeur utile à chaque rang sans imposer une salle exceptionnellement profonde. En dessous, les ordinateurs et les carnets se chevauchent ; au-dessus, la distance entre interlocuteurs complique la lecture des documents partagés. Les éléments assemblés bout en bout doivent conserver la même hauteur de 74 cm et le même alignement de goulotte, comme le décrit le mobilier de salle de séminaire modulable."
+          ]
+        ],
+        [
+          "Combien de places par personne faut-il compter ?",
+          [
+            "On compte généralement 60 cm de largeur de plateau par personne, soit 1 boîtier d'alimentation pour 2 places en configuration face à face. Sur une table de 120 cm de largeur, chaque rang dispose ainsi de 60 cm de profondeur utile, suffisant pour un ordinateur portable, un bloc-notes et une bouteille sans empiéter sur le vis-à-vis.",
+            "Cette base de 60 cm par personne correspond à l'usage mixte des salles d'hôtel : réunion assise, prise de notes et visioconférence sur écran partagé. En configuration purement rédactionnelle, certains projets serrent légèrement la tranche, tandis que les salles recevant des délégations avec interprètes élargissent habituellement l'espace par participant. Le cahier des charges fixe ce choix avant le relevé.",
+            "Le nombre de places commandées doit aussi tenir compte de la largeur des assises et de leur débattement latéral. Un fauteuil de réunion occupe en pratique une emprise proche de la tranche de 60 cm : prévoir moins de largeur par personne condense les chaises et rend le tirage gênant, même si le plateau paraît suffisant sur le plan. Une place en tête de table consomme pour sa part la largeur de 120 cm sans bénéficier des deux rangs."
+          ]
+        ],
+        [
+          "Comment intégrer prises et câblage dans une table de réunion ?",
+          [
+            "Les prises et le câblage s'intègrent généralement dans un boîtier encastré pour 2 places, relié à une goulotte centrale et à un passe-câbles de 80 mm. La norme NF C 15-100 cadre les circuits basse tension, tandis que les plans cotés fixent l'emplacement exact des réservations avant la fabrication.",
+            "Un boîtier par deux places regroupe en pratique une alimentation secteur et une ou deux prises de données, à proximité immédiate des postes desservis. Ce ratio limite les percements dans le plateau, donc les points faibles d'étanchéité et d'usure, tout en évitant les rallonges sous la table. Le passe-câbles de 80 mm, placé sur l'axe central, absorbe les câbles de l'écran et des bornes sans croiser ceux des postes.",
+            "La séparation des courants forts et des courants faibles se prépare dès le relevé : la goulotte réserve un chemin propre aux câbles de données, à l'écart de l'alimentation secteur, et conserve une trappe d'accès pour la maintenance. Une gaine condamnée sous un plateau vissé oblige à démonter la table pour intervenir, en pleine exploitation hôtelière. L'origine d'alimentation — boîte au sol, colonne murale ou plancher technique — se coordonne avec le lot électrique ; la ventilation par lot du coût d'un projet FF&E hôtelier permet de lire ce poste d'intégration."
+          ]
+        ],
+        [
+          "Quel dégagement laisser autour de la table ?",
+          [
+            "On laisse habituellement 90 cm de dégagement libre derrière chaque assise, chaise tirée, pour garantir le passage et le déplacement des participants. Cette cote se mesure depuis le dossier en position d'usage, non depuis le bord du plateau : elle évite qu'une salle correctement dimensionnée sur le papier devienne étroite dès que les sièges sont occupés.",
+            "Le dégagement de 90 cm couvre deux usages simultanés : le recul nécessaire pour s'asseoir et se lever sans heurter le mur ou la banquette, et le passage d'un participant derrière un collègue déjà installé. Mesuré uniquement à partir du plateau, il laisse en réalité la largeur du fauteuil à la charge du mur, ce qui explique bon nombre de salles sous-dimensionnées à la livraison.",
+            "Les accès aux portes, à l'écran et aux rangements demandent une lecture globale du plan : une table de 300 cm ou 360 cm peut entrer dans la pièce tout en bloquant l'ouverture d'une porte battante. Le relevé note l'axe d'ouverture des portes, les radiateurs et les niches avant de figer la longueur. En rénovation, ce dégagement se vérifie sur la configuration finale des assises, car des fauteuils plus profonds consomment une part de la marge de 90 cm sans que la table n'ait bougé. Ce contrôle précède la remise de la salle à l'exploitant."
+          ]
+        ],
+        [
+          "Quelle hauteur et quelle profondeur pour poser un ordinateur ?",
+          [
+            "Une hauteur de plateau de 74 cm et une profondeur utile de 60 cm par place suffisent généralement pour poser un ordinateur portable. La hauteur suit la NF EN 527-1 ; l'ISO 9241-5 rappelle que l'écran, le clavier et le câble trouvent leur place sans croiser les jambes.",
+            "À 74 cm, le plateau laisse un passage sous table cohérent avec les fauteuils de réunion, dont l'assise se règle habituellement autour de 45 cm. Une table plus basse contraint les genoux, une table plus haute fatigue les épaules sur des séances longues. La profondeur utile de 60 cm par rang correspond à la moitié de la largeur de 120 cm : elle accueille l'ordinateur ouvert et un carnet, boîtier à portée de câble.",
+            "Le dégagement sous plateau compte autant que la hauteur : la goulotte centrale doit rester au-dessus du niveau des cuisses et les renforts de structure ne doivent pas empiéter sur la zone de jambes en face de chaque boîtier. Ce point se contrôle sur la coupe technique jointe aux plans cotés, avant la mise en fabrication des séries."
+          ]
+        ],
+        [
+          "Quelles interfaces FF&E valider avant la commande d'une table de réunion ?",
+          [
+            "Avant la commande, cinq interfaces doivent être validées par écrit : prises au sol, plans cotés du plateau, passe-câbles, finition de surface et séquence de pose. Cette vérification précède la fenêtre de production type de 45 à 60 jours après validation des plans et des échantillons, transport et pose en sus.",
+            "Le relevé sur site fixe l'origine de cote entre le plan électrique et la menuiserie : position de la boîte au sol, diamètre des réservations, aplomb des murs et chemin d'accès des colis. Une boîte décalée par rapport à l'axe de la goulotte impose un raccord apparent ou un déplacement de la table, impossible à rattraper le jour de la pose.",
+            "La finition porte sur la résistance du plateau aux usages de réunion — traces de stylo, chaleur, nettoyage — et sur l'ajustement des boîtiers au placage ou au stratifié retenu. Les échantillons sont contresignés sous la lumière de la salle ; pour la stabilité et la résistance mécanique des tables contractuelles, les protocoles d'essai BIFMA servent de référence lorsque le rapport nomme le modèle exact.",
+            "Cette spécification se distingue volontairement des autres lots : l'accueil relève du mobilier de réception FF&E, et l'ordre d'intervention des salles s'inscrit dans une rénovation FF&E planifiée par zone, où les lots techniques précèdent toujours le FF&E. Pour les postes en chambre, les bureaux de chambre d'hôtel reprennent la même logique de prises et de dégagement à une autre échelle."
+          ]
+        ]
+      ],
+      "checklist": [
+        "Une table de réunion d'hôtel mesure généralement 120 cm de largeur et 74 cm de hauteur, avec 240 cm de long pour 8 places et 300 cm pour 10 places.",
+        "Le calcul des dimensions table de réunion hôtel part de 60 cm de plateau par personne, répartis de part et d'autre de l'axe central.",
+        "Un boîtier encastré pour 2 places, relié à une goulotte et à un passe-câbles de 80 mm, couvre en pratique les besoins de branchement en visioconférence.",
+        "Le dégagement libre derrière les assises se situe habituellement à 90 cm, mesuré chaise tirée et non depuis le bord du plateau.",
+        "La profondeur utile de 60 cm par rang permet de poser un ordinateur portable sans empiéter sur le vis-à-vis.",
+        "Fait différenciant : Hongye Furniture Group reporte les passe-câbles sur les plans cotés et pré-câble la goulotte en atelier avant la finition du plateau."
+      ],
+      "questions": [],
+      "scope": "ressources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/ressources/liste-mobilier-hotel/",
+        "https://hymobilier.com/ressources/confirmation-echantillons/",
+        "https://hymobilier.com/collections/table-reunion/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/chambre-hotel",
       "source": "https://hymobilier.com/references/chambre-hotel/",
       "title": "Référence de composition pour une chambre d’hôtel",
