@@ -1,0 +1,695 @@
+{
+ "batch": "2026-12-25",
+ "topic": "Table de réunion d'hôtel : dimensions et câblage",
+ "audience": "Architectes d'intérieur, responsables FF&E et exploitants qui spécifient une table de réunion d'hôtel avant la commande.",
+ "searchIntent": "Obtenir les cotes de spécification d'une table de réunion d'hôtel — longueur selon les places, largeur et hauteur du plateau, boîtiers et câblage, dégagement derrière les assises — à inscrire au cahier des charges FF&E.",
+ "duplicateCheck": "Distinct de ressources/mobilier-salle-seminaire-modulable (assemblage de modules), de ressources/reception-ffe-hotel (réception et levée des réserves) et de ressources/bureaux-chambre-hotel (bureau de chambre) : angle ici sur la table de réunion seule, son calcul de longueur, ses boîtiers encastrés et ses dégagements.",
+ "factsPolicy": "Aucun prix. Les cotes (120 cm de largeur, 74 cm de hauteur, 60 cm par personne, 180/240/300/360 cm selon 6/8/10/12 places, boîtier pour 2 places, passe-câbles de 80 mm, dégagement de 90 cm, 45 à 60 jours, 300 000 m², plus de 1 000 projets, plus de 50 pays, fondé en 1996) sont des repères de spécification à confirmer sur plans cotés ; NF C 15-100, NF EN 527-1, ISO 9241-5 et BIFMA sont cités comme références de méthode.",
+ "caseIds": [
+  "HOS-018"
+ ],
+ "casePermissionCheck": {
+  "HOS-018": {
+   "verdict": "Permission gate only; no case card rendered in this article."
+  }
+ },
+ "author": "Claire Lefèvre",
+ "status": "draft-not-published",
+ "publishIntent": "ready",
+ "reviewStatus": "approved",
+ "reviewedAt": "2026-12-25",
+ "expectedUrls": {
+  "fr": "https://hymobilier.com/ressources/table-reunion-hotel-dimensions-cablage/",
+  "en": "https://hymobilier.com/en/resources/hotel-meeting-table-dimensions-cabling/"
+ },
+ "keywords": [
+  "table réunion hôtel dimensions câblage",
+  "dimensions table de réunion hôtel",
+  "câblage table de réunion",
+  "dégagement autour table réunion",
+  "hauteur table de réunion hôtel"
+ ],
+ "sourcePolicy": "Pré-câblage en atelier et repérage des passe-câbles sur les plans cotés de menuiserie appliqués par Hongye Furniture Group aux tables de réunion hôtelières, issus du catalogue HY_酒店家具整体服务商_2025 et des lignes internes de menuiserie, tapisserie, métal et finition.",
+ "routeMapping": {
+  "ressources/table-reunion-hotel-dimensions-cablage": "resources/hotel-meeting-table-dimensions-cabling"
+ },
+ "fr": {
+  "slug": "ressources/table-reunion-hotel-dimensions-cablage",
+  "title": "Table de réunion d'hôtel : dimensions et câblage",
+  "short": "Table de réunion d'hôtel",
+  "description": "Dimensions, câblage et dégagements d'une table de réunion d'hôtel : calculez la longueur selon les places, intégrez les prises et validez les cotes FF&E avant commande.",
+  "image": "/images/library/fr427-table-reunion-s1.webp",
+  "imageAlt": "Vue en plan cotée d'une table de réunion d'hôtel 8 places de 240 × 120 cm avec boîtiers encastrés et dégagement de 90 cm annoté",
+  "imageCaption": "Fig 1. Les cotes de plateau, les boîtiers et le dégagement de 90 cm se lisent sur un même plan avant la mise en fabrication.",
+  "heroFigure": {
+   "src": "/images/library/fr427-table-reunion-s1.webp",
+   "w": 1600,
+   "h": 887,
+   "alt": "Vue en plan cotée d'une table de réunion d'hôtel 8 places de 240 × 120 cm avec boîtiers encastrés et dégagement de 90 cm annoté",
+   "caption": "Fig 1. Les cotes de plateau, les boîtiers et le dégagement de 90 cm se lisent sur un même plan avant la mise en fabrication."
+  },
+  "intro": "Spécifier une table de réunion d'hôtel revient à arrêter quatre cotes avant toute commande : la longueur selon le nombre de places, la largeur du plateau, la hauteur de travail et le dégagement autour des assises. Le câblage table de réunion s'inscrit dans ces mêmes plans cotés, car un boîtier mal placé réduit la surface utile plus sûrement qu'une cote erronée. Cette approche par spécification FF&E évite les reprises en salle livrée et donne à l'exploitant une référence vérifiable.",
+  "sections": [
+   [
+    "Quelle dimension prévoir pour une table de réunion d'hôtel ?",
+    [
+     "Une table de réunion d'hôtel prévoit généralement 120 cm de largeur et 74 cm de hauteur, avec une longueur de 240 cm pour 8 places et de 300 cm pour 10 places. Ces cotes couvrent l'usage visioconférence en hôtel, où plateau, boîtiers et tirage des assises doivent cohabiter sans réduire la surface utile par participant.",
+     "La longueur se déduit du nombre de places réparties sur les deux grands côtés : chaque tranche de 60 cm par personne correspond à une place de chaque côté, soit 180 cm pour 6 places, 240 cm pour 8 places, 300 cm pour 10 places et 360 cm pour 12 places. Une table rectangulaire reste le format de référence en salle de réunion, car elle aligne les participants face à l'écran et simplifie l'alignement des boîtiers sur l'axe central.",
+     "La largeur de 120 cm constitue un compromis d'exploitation : elle laisse 60 cm de profondeur utile à chaque rang sans imposer une salle exceptionnellement profonde. En dessous, les ordinateurs et les carnets se chevauchent ; au-dessus, la distance entre interlocuteurs complique la lecture des documents partagés. Les éléments assemblés bout en bout doivent conserver la même hauteur de 74 cm et le même alignement de goulotte, comme le décrit le mobilier de salle de séminaire modulable."
+    ]
+   ],
+   [
+    "Combien de places par personne faut-il compter ?",
+    [
+     "On compte généralement 60 cm de largeur de plateau par personne, soit 1 boîtier d'alimentation pour 2 places en configuration face à face. Sur une table de 120 cm de largeur, chaque rang dispose ainsi de 60 cm de profondeur utile, suffisant pour un ordinateur portable, un bloc-notes et une bouteille sans empiéter sur le vis-à-vis.",
+     "Cette base de 60 cm par personne correspond à l'usage mixte des salles d'hôtel : réunion assise, prise de notes et visioconférence sur écran partagé. En configuration purement rédactionnelle, certains projets serrent légèrement la tranche, tandis que les salles recevant des délégations avec interprètes élargissent habituellement l'espace par participant. Le cahier des charges fixe ce choix avant le relevé.",
+     "Le nombre de places commandées doit aussi tenir compte de la largeur des assises et de leur débattement latéral. Un fauteuil de réunion occupe en pratique une emprise proche de la tranche de 60 cm : prévoir moins de largeur par personne condense les chaises et rend le tirage gênant, même si le plateau paraît suffisant sur le plan. Une place en tête de table consomme pour sa part la largeur de 120 cm sans bénéficier des deux rangs."
+    ]
+   ],
+   [
+    "Comment intégrer prises et câblage dans une table de réunion ?",
+    [
+     "Les prises et le câblage s'intègrent généralement dans un boîtier encastré pour 2 places, relié à une goulotte centrale et à un passe-câbles de 80 mm. La norme NF C 15-100 cadre les circuits basse tension, tandis que les plans cotés fixent l'emplacement exact des réservations avant la fabrication.",
+     "Un boîtier par deux places regroupe en pratique une alimentation secteur et une ou deux prises de données, à proximité immédiate des postes desservis. Ce ratio limite les percements dans le plateau, donc les points faibles d'étanchéité et d'usure, tout en évitant les rallonges sous la table. Le passe-câbles de 80 mm, placé sur l'axe central, absorbe les câbles de l'écran et des bornes sans croiser ceux des postes.",
+     "La séparation des courants forts et des courants faibles se prépare dès le relevé : la goulotte réserve un chemin propre aux câbles de données, à l'écart de l'alimentation secteur, et conserve une trappe d'accès pour la maintenance. Une gaine condamnée sous un plateau vissé oblige à démonter la table pour intervenir, en pleine exploitation hôtelière. L'origine d'alimentation — boîte au sol, colonne murale ou plancher technique — se coordonne avec le lot électrique ; la ventilation par lot du coût d'un projet FF&E hôtelier permet de lire ce poste d'intégration."
+    ]
+   ],
+   [
+    "Quel dégagement laisser autour de la table ?",
+    [
+     "On laisse habituellement 90 cm de dégagement libre derrière chaque assise, chaise tirée, pour garantir le passage et le déplacement des participants. Cette cote se mesure depuis le dossier en position d'usage, non depuis le bord du plateau : elle évite qu'une salle correctement dimensionnée sur le papier devienne étroite dès que les sièges sont occupés.",
+     "Le dégagement de 90 cm couvre deux usages simultanés : le recul nécessaire pour s'asseoir et se lever sans heurter le mur ou la banquette, et le passage d'un participant derrière un collègue déjà installé. Mesuré uniquement à partir du plateau, il laisse en réalité la largeur du fauteuil à la charge du mur, ce qui explique bon nombre de salles sous-dimensionnées à la livraison.",
+     "Les accès aux portes, à l'écran et aux rangements demandent une lecture globale du plan : une table de 300 cm ou 360 cm peut entrer dans la pièce tout en bloquant l'ouverture d'une porte battante. Le relevé note l'axe d'ouverture des portes, les radiateurs et les niches avant de figer la longueur. En rénovation, ce dégagement se vérifie sur la configuration finale des assises, car des fauteuils plus profonds consomment une part de la marge de 90 cm sans que la table n'ait bougé. Ce contrôle précède la remise de la salle à l'exploitant."
+    ]
+   ],
+   [
+    "Quelle hauteur et quelle profondeur pour poser un ordinateur ?",
+    [
+     "Une hauteur de plateau de 74 cm et une profondeur utile de 60 cm par place suffisent généralement pour poser un ordinateur portable. La hauteur suit la NF EN 527-1 ; l'ISO 9241-5 rappelle que l'écran, le clavier et le câble trouvent leur place sans croiser les jambes.",
+     "À 74 cm, le plateau laisse un passage sous table cohérent avec les fauteuils de réunion, dont l'assise se règle habituellement autour de 45 cm. Une table plus basse contraint les genoux, une table plus haute fatigue les épaules sur des séances longues. La profondeur utile de 60 cm par rang correspond à la moitié de la largeur de 120 cm : elle accueille l'ordinateur ouvert et un carnet, boîtier à portée de câble.",
+     "Le dégagement sous plateau compte autant que la hauteur : la goulotte centrale doit rester au-dessus du niveau des cuisses et les renforts de structure ne doivent pas empiéter sur la zone de jambes en face de chaque boîtier. Ce point se contrôle sur la coupe technique jointe aux plans cotés, avant la mise en fabrication des séries."
+    ]
+   ],
+   [
+    "Quelles interfaces FF&E valider avant la commande d'une table de réunion ?",
+    [
+     "Avant la commande, cinq interfaces doivent être validées par écrit : prises au sol, plans cotés du plateau, passe-câbles, finition de surface et séquence de pose. Cette vérification précède la fenêtre de production type de 45 à 60 jours après validation des plans et des échantillons, transport et pose en sus.",
+     "Le relevé sur site fixe l'origine de cote entre le plan électrique et la menuiserie : position de la boîte au sol, diamètre des réservations, aplomb des murs et chemin d'accès des colis. Une boîte décalée par rapport à l'axe de la goulotte impose un raccord apparent ou un déplacement de la table, impossible à rattraper le jour de la pose.",
+     "La finition porte sur la résistance du plateau aux usages de réunion — traces de stylo, chaleur, nettoyage — et sur l'ajustement des boîtiers au placage ou au stratifié retenu. Les échantillons sont contresignés sous la lumière de la salle ; pour la stabilité et la résistance mécanique des tables contractuelles, les protocoles d'essai BIFMA servent de référence lorsque le rapport nomme le modèle exact.",
+     "Cette spécification se distingue volontairement des autres lots : l'accueil relève du mobilier de réception FF&E, et l'ordre d'intervention des salles s'inscrit dans une rénovation FF&E planifiée par zone, où les lots techniques précèdent toujours le FF&E. Pour les postes en chambre, les bureaux de chambre d'hôtel reprennent la même logique de prises et de dégagement à une autre échelle."
+    ]
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Capacité de la table",
+     "Longueur du plateau",
+     "Largeur du plateau",
+     "Hauteur du plateau",
+     "Boîtiers encastrés"
+    ],
+    "rows": [
+     [
+      "6 places (3 par côté)",
+      "180 cm",
+      "120 cm (de référence)",
+      "74 cm (de référence)",
+      "3 boîtiers"
+     ],
+     [
+      "8 places (4 par côté)",
+      "240 cm",
+      "120 cm (de référence)",
+      "74 cm (de référence)",
+      "4 boîtiers"
+     ],
+     [
+      "10 places (5 par côté)",
+      "300 cm",
+      "120 cm (de référence)",
+      "74 cm (de référence)",
+      "5 boîtiers"
+     ],
+     [
+      "12 places (6 par côté)",
+      "360 cm",
+      "120 cm (de référence)",
+      "74 cm (de référence)",
+      "6 boîtiers"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "head": [
+     "Élément de câblage",
+     "Emplacement sur la table",
+     "Spécification retenue",
+     "Fonction en exploitation"
+    ],
+    "rows": [
+     [
+      "Boîtier encastré",
+      "Axe central, 1 pour 2 places",
+      "Alimentation secteur et données",
+      "Branchement des ordinateurs sans rallonge"
+     ],
+     [
+      "Passe-câbles",
+      "Axe central, entre deux boîtiers",
+      "Diamètre de 80 mm",
+      "Passage des câbles de l'écran et des bornes"
+     ],
+     [
+      "Goulotte centrale",
+      "Sous le plateau, sur toute la longueur",
+      "Trappe d'accès démontable",
+      "Séparation courants forts et faibles, maintenance"
+     ],
+     [
+      "Origine d'alimentation",
+      "Au sol sous l'axe ou colonne murale",
+      "Coordonnée au plan électrique",
+      "Raccordement sans câble apparent dans la salle"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Zone de circulation",
+     "Référence de mesure",
+     "Valeur habituelle",
+     "Effet sur le plan de salle"
+    ],
+    "rows": [
+     [
+      "Arrière des assises",
+      "Dossier chaise tirée jusqu'au mur",
+      "90 cm",
+      "Fixe la largeur minimale de la salle"
+     ],
+     [
+      "Accès latéral aux places",
+      "Passage entre table et paroi latérale",
+      "90 cm",
+      "Permet l'installation sans déplacer la table"
+     ],
+     [
+      "Devant l'écran",
+      "Distance entre bord de table et mur d'écran",
+      "90 cm",
+      "Laisse la vision dégagée et le passage technique"
+     ],
+     [
+      "Porte d'entrée",
+      "Axe d'ouverture et débattement",
+      "Vérifié au relevé",
+      "Évite le conflit entre porte et chaise tirée"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Paramètre du poste",
+     "Valeur de référence",
+     "Origine de la cote",
+     "Effet sur le branchement"
+    ],
+    "rows": [
+     [
+      "Hauteur du plateau",
+      "74 cm",
+      "Repères NF EN 527-1",
+      "Passage sous table compatible fauteuil de réunion"
+     ],
+     [
+      "Largeur totale du plateau",
+      "120 cm",
+      "Dimension de la table",
+      "Détermine la profondeur par rang"
+     ],
+     [
+      "Profondeur utile par place",
+      "60 cm",
+      "Moitié de la largeur",
+      "Pose de l'ordinateur et du carnet sans chevauchement"
+     ],
+     [
+      "Dégagement de la goulotte",
+      "Au-dessus des jambes",
+      "Coupe technique cotée",
+      "Câble guidé hors de la zone de passage"
+     ]
+    ],
+    "after": 4
+   },
+   {
+    "head": [
+     "Interface à valider",
+     "Livrable attendu",
+     "Signataires",
+     "Risque si non validée"
+    ],
+    "rows": [
+     [
+      "Relevé des prises au sol",
+      "Plan d'implantation et axe de goulotte",
+      "Électricien, architecte FF&E",
+      "Raccord apparent ou table décalée"
+     ],
+     [
+      "Plans cotés du plateau",
+      "Longueur, largeur, hauteur, passe-câbles",
+      "Architecte FF&E, fournisseur",
+      "Boîtiers hors alignement"
+     ],
+     [
+      "Finition et échantillons",
+      "Teinte, satiné, classe d'abrasion",
+      "Architecte FF&E, exploitant",
+      "Retouche de surface après pose"
+     ],
+     [
+      "Séquence de pose",
+      "Accès ascenseur et protection des sols",
+      "Exploitant, entreprise de pose",
+      "Casse ou reprise en salle exploitée"
+     ]
+    ],
+    "after": 5
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr427-table-reunion-s2.webp",
+    "w": 1600,
+    "h": 956,
+    "alt": "Deux configurations de table de réunion d'hôtel en plan, 8 et 12 places, avec tranches de 60 cm par personne et boîtiers pour deux places",
+    "caption": "Fig 2. La tranche de 60 cm par personne et le boîtier pour deux places fixent la longueur et la dotation électrique de chaque configuration.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr427-table-reunion-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Coupe transversale du plateau d'une table de réunion d'hôtel : boîtier encastré, passe-câbles de 80 mm et goulotte centrale avec trappe d'accès",
+    "caption": "Fig 3. Boîtier, passe-câbles de 80 mm et goulotte démontable se coordonnent au plan électrique avant la finition du plateau.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr427-table-reunion-s4.webp",
+    "w": 1600,
+    "h": 933,
+    "alt": "Plan coté de salle de réunion d'hôtel montrant une table de 300 cm, les chaises tirées et les flèches de dégagement de 90 cm jusqu'aux murs",
+    "caption": "Fig 4. Le dégagement de 90 cm se mesure dossier tiré jusqu'à l'obstacle, et non depuis le bord du plateau.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr427-table-reunion-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Coupe technique d'un poste de réunion d'hôtel : ordinateur portable sur 60 cm de profondeur utile, plateau à 74 cm et goulotte centrale dégagée pour les jambes",
+    "caption": "Fig 5. La hauteur de 74 cm et la profondeur utile de 60 cm par rang laissent passer le câble sans réduire l'espace des jambes.",
+    "after": 4
+   },
+   {
+    "src": "/images/library/fr427-table-reunion-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Plans cotés d'une table de réunion d'hôtel avec relevé des prises au sol, repérage des passe-câbles et fiche de validation des finitions",
+    "caption": "Fig 6. Le relevé des prises au sol et le repérage des passe-câbles sur plans cotés conditionnent la mise en fabrication de la série.",
+    "after": 5
+   }
+  ],
+  "checklist": [
+   "Une table de réunion d'hôtel mesure généralement 120 cm de largeur et 74 cm de hauteur, avec 240 cm de long pour 8 places et 300 cm pour 10 places.",
+   "Le calcul des dimensions table de réunion hôtel part de 60 cm de plateau par personne, répartis de part et d'autre de l'axe central.",
+   "Un boîtier encastré pour 2 places, relié à une goulotte et à un passe-câbles de 80 mm, couvre en pratique les besoins de branchement en visioconférence.",
+   "Le dégagement libre derrière les assises se situe habituellement à 90 cm, mesuré chaise tirée et non depuis le bord du plateau.",
+   "La profondeur utile de 60 cm par rang permet de poser un ordinateur portable sans empiéter sur le vis-à-vis.",
+   "Fait différenciant : Hongye Furniture Group reporte les passe-câbles sur les plans cotés et pré-câble la goulotte en atelier avant la finition du plateau."
+  ],
+  "products": [
+   "table-reunion"
+  ],
+  "links": [
+   "ressources/liste-mobilier-hotel",
+   "ressources/confirmation-echantillons"
+  ],
+  "faqs": [
+   {
+    "q": "Quelle est la largeur standard d'une table de réunion d'hôtel ?",
+    "a": "On prévoit généralement 120 cm de largeur, soit 60 cm de profondeur utile de chaque côté de l'axe central. Cette dimension permet de poser un ordinateur portable et un bloc-notes en vis-à-vis sans chevauchement, tout en conservant une salle de largeur raisonnable."
+   },
+   {
+    "q": "Comment calculer la longueur d'une table pour 12 personnes ?",
+    "a": "Sur la base de 60 cm par personne répartis sur les deux grands côtés, une table de 12 places mesure généralement 360 cm de long pour 120 cm de large. Si l'exploitant ajoute une place en tête de table, cette position consomme la largeur du plateau. Le plan de salle fixe donc la disposition avant la commande."
+   },
+   {
+    "q": "Combien de prises faut-il prévoir sur une table de réunion ?",
+    "a": "Un boîtier encastré pour 2 places constitue la dotation habituelle, avec alimentation secteur et prises de données à proximité de chaque poste. Une table de 8 places reçoit ainsi 4 boîtiers, reliés à une goulotte centrale et à un passe-câbles de 80 mm. La norme NF C 15-100 cadre les circuits basse tension."
+   },
+   {
+    "q": "Quel dégagement prévoir derrière les chaises de réunion ?",
+    "a": "On laisse habituellement 90 cm libres derrière chaque assise, mesurés depuis le dossier chaise tirée jusqu'au mur ou à l'obstacle suivant. Cette cote assure le passage des participants et le recul nécessaire pour s'asseoir. La mesurer depuis le bord du plateau surestime la place disponible, car elle omet la profondeur du fauteuil."
+   },
+   {
+    "q": "À quelle hauteur doit se situer le plateau pour travailler sur ordinateur ?",
+    "a": "Une hauteur de 74 cm correspond aux repères de la norme NF EN 527-1 et convient généralement aux fauteuils de réunion dont l'assise se règle autour de 45 cm. Elle laisse un passage sous table suffisant pour les jambes et évite la fatigue des épaules lors des séances longues."
+   },
+   {
+    "q": "Le câblage peut-il être ajouté après la livraison de la table ?",
+    "a": "Une adjonction reste possible sur une goulotte conçue avec trappe d'accès et un passe-câbles de 80 mm, mais percements et raccordements en salle exploitée génèrent poussière et interruption d'usage. Il est plus sûr de figer le nombre de boîtiers et l'origine d'alimentation sur les plans cotés avant fabrication."
+   },
+   {
+    "q": "Une table de réunion d'hôtel peut-elle servir de table modulable ?",
+    "a": "Oui, à condition que les éléments assemblés partagent la même hauteur de 74 cm, la même largeur de 120 cm et un alignement continu de la goulotte. L'assemblage bout en bout de deux tables de 240 cm conserve la tranche de 60 cm par personne, mais impose de prévoir l'alimentation de chaque module."
+   }
+  ],
+  "closing": [
+   "Demandez votre plan coté de table de réunion d'hôtel",
+   "Transmettez-nous le plan de votre salle, le nombre de places et l'implantation des prises au sol : notre équipe renvoie la longueur et la largeur proposées, le schéma des boîtiers et de la goulotte, et les cotes de dégagement à vérifier sur site. Hongye Furniture Group, fondé en 1996, dispose de 300 000 m² de production et de lignes internes de menuiserie, tapisserie, métal et finition ; l'entreprise a livré plus de 1 000 projets dans plus de 50 pays, avec une fenêtre de production type de 45 à 60 jours après validation des plans et des échantillons."
+  ],
+  "ogDescription": "De 60 cm par personne au boîtier encastré pour deux places : les cotes de référence pour spécifier une table de réunion d'hôtel en FF&E."
+ },
+ "en": {
+  "slug": "resources/hotel-meeting-table-dimensions-cabling",
+  "title": "Hotel Meeting Table: Dimensions and Cabling",
+  "short": "Hotel meeting table dimensions",
+  "description": "Dimensions, cabling and clearances for a hotel meeting table: size the length by seat count, integrate power sockets and approve FF&E dimensions before ordering.",
+  "image": "/images/library/fr427-table-reunion-s1.webp",
+  "imageAlt": "Dimensioned plan view of an 8-seat hotel meeting table measuring 240 × 120 cm with recessed socket boxes and a 90 cm clearance annotated",
+  "imageCaption": "Fig 1. Tabletop dimensions, socket boxes and the 90 cm clearance are all read on one plan before production begins.",
+  "heroFigure": {
+   "src": "/images/library/fr427-table-reunion-s1.webp",
+   "w": 1600,
+   "h": 887,
+   "alt": "Dimensioned plan view of an 8-seat hotel meeting table measuring 240 × 120 cm with recessed socket boxes and a 90 cm clearance annotated",
+   "caption": "Fig 1. Tabletop dimensions, socket boxes and the 90 cm clearance are all read on one plan before production begins."
+  },
+  "intro": "Specifying a hotel meeting table means settling four dimensions before ordering: the length according to the number of seats, the tabletop width, the working height and the clearance around the chairs. Meeting-table cabling belongs in the same dimensioned drawings, because a poorly placed socket box reduces usable surface more surely than a wrong dimension. This FF&E specification approach avoids rework in a delivered room and gives the operator a verifiable reference.",
+  "sections": [
+   [
+    "What size should a hotel meeting table be?",
+    "A hotel meeting table typically measures 120 cm in width and 74 cm in height, with a length of 240 cm for 8 seats and 300 cm for 10. These dimensions cover videoconferencing use in a hotel, where the tabletop, socket boxes and chair pull-out must coexist without cutting into the usable surface per participant. Length is derived from the number of seats split across the two long sides: each 60 cm allocation per person corresponds to one seat on each side, giving 180 cm for 6 seats, 240 cm for 8, 300 cm for 10 and 360 cm for 12. A rectangular table remains the reference format in a meeting room, because it aligns participants towards the screen and simplifies lining up the socket boxes along the central axis. The 120 cm width is an operational compromise: it leaves 60 cm of usable depth at each side without demanding an exceptionally deep room. Below that, laptops and notebooks overlap; above it, the distance between participants makes shared documents harder to read. Modules joined end to end must keep the same 74 cm height and the same cable-trunk alignment, as described in our guide to modular conference-room furniture."
+   ],
+   [
+    "How much tabletop width should be allowed per person?",
+    "Allow 60 cm of tabletop width per person, which translates into one power socket box for every 2 seats in a face-to-face layout. On a 120 cm wide table, each side therefore gets 60 cm of usable depth — enough for a laptop, a notepad and a bottle without encroaching on the person opposite. This 60 cm-per-person basis matches the mixed use of hotel meeting rooms: seated meetings, note-taking and videoconferencing on a shared screen. In a purely writing-focused configuration some projects tighten the allocation slightly, while rooms hosting delegations with interpreters usually allow more space per participant. The specification fixes this choice before the site survey. The number of seats ordered must also account for chair width and lateral movement. A meeting chair in practice takes up a footprint close to the 60 cm allocation: allowing less width per person crowds the chairs and makes pulling them out awkward, even when the tabletop looks adequate on the plan. A seat at the head of the table consumes the full 120 cm width without serving two sides."
+   ],
+   [
+    "How do you integrate sockets and cabling into a meeting table?",
+    "Sockets and cabling are generally integrated in a recessed box for 2 seats, connected to a central cable trunk and an 80 mm cable grommet. Standard NF C 15-100 governs low-voltage circuits, while the dimensioned drawings fix the exact location of the cut-outs before manufacture. One box per two seats typically combines a mains supply and one or two data sockets immediately next to the workstations served. This ratio limits the number of cut-outs in the tabletop — and therefore the weak points for sealing and wear — while avoiding extension leads under the table. The 80 mm grommet, placed on the central axis, takes the screen and docking-station cables without crossing those of the seats. Separation of power and data cabling is prepared from the survey stage: the trunk reserves a clean path for data cables, kept away from the mains supply, and retains an access hatch for maintenance. A sealed duct beneath a screwed-down top forces the table to be dismantled for any intervention, in the middle of hotel operations. The power source — floor box, wall column or raised floor — is coordinated with the electrical trade; the line-item breakdown of a hotel FF&E project cost lets this integration item be read clearly."
+   ],
+   [
+    "How much clearance should be left around the table?",
+    "Allow 90 cm of clear space behind each seat, measured with the chair pulled out, to guarantee passage and movement for participants. The dimension is taken from the backrest in its in-use position, not from the edge of the tabletop: this prevents a room that looks correctly sized on paper from becoming tight as soon as the seats are occupied. The 90 cm clearance covers two simultaneous uses: the room needed to sit down and stand up without hitting the wall or banquette, and the passage of a participant behind a colleague already seated. Measured only from the tabletop, it actually leaves the chair's depth to be absorbed by the wall, which explains many rooms that turn out under-sized on delivery. Access to doors, the screen and storage calls for an overall reading of the plan: a 300 cm or 360 cm table may fit in the room while blocking the swing of a hinged door. The survey records door swing axes, radiators and recesses before the length is frozen. In a renovation, this clearance is checked against the final chair configuration, since deeper armchairs eat into the 90 cm margin without the table moving at all. This check takes place before the room is handed over to the operator."
+   ],
+   [
+    "What height and depth are needed to work on a laptop?",
+    "A tabletop height of 74 cm and a usable depth of 60 cm per seat are generally enough for a laptop. Height follows NF EN 527-1, while ISO 9241-5 reminds us that the screen, keyboard and cable must all fit without crossing the legs. At 74 cm, the tabletop provides under-table clearance consistent with meeting chairs, whose seats are usually adjusted to around 45 cm. A lower table restricts the knees; a higher one tires the shoulders during long sessions. The 60 cm usable depth per side equals half of the 120 cm width: it accommodates an open laptop and a notepad, with the socket box within cable reach. Under-table clearance matters as much as height: the central cable trunk must stay above thigh level, and structural reinforcements must not intrude into the legroom opposite each socket box. This point is checked on the technical section attached to the dimensioned drawings, before the production run is released."
+   ],
+   [
+    "Which FF&E interfaces must be approved before ordering a meeting table?",
+    "Before ordering, five interfaces must be confirmed in writing: floor sockets, dimensioned tabletop drawings, cable grommets, surface finish and installation sequence. This verification precedes the typical production window of 45–60 days after drawings and samples are approved, with transport and installation on top. The site survey sets the dimension origin between the electrical plan and the joinery: position of the floor box, diameter of the cut-outs, wall plumb and the route for bringing cartons in. A floor box offset from the trunk axis forces an exposed connector or a shifted table, neither of which can be corrected on installation day. The finish covers tabletop resistance to meeting use — pen marks, heat, cleaning — and the fit of the socket boxes to the chosen veneer or laminate. Samples are countersigned under the light of the room; for the stability and mechanical strength of contract tables, BIFMA test protocols serve as a reference where the report names the exact model. This specification is deliberately distinct from other lots: reception areas fall under FF&E reception furniture, and the order of work across rooms fits into a zone-by-zone planned FF&E renovation, where technical trades always precede FF&E. For guestroom workstations, hotel room desks apply the same logic of sockets and clearance at a different scale."
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Table capacity",
+     "Tabletop length",
+     "Tabletop width",
+     "Tabletop height",
+     "Recessed socket boxes"
+    ],
+    "rows": [
+     [
+      "6 seats (3 per side)",
+      "180 cm",
+      "120 cm (reference)",
+      "74 cm (reference)",
+      "3 boxes"
+     ],
+     [
+      "8 seats (4 per side)",
+      "240 cm",
+      "120 cm (reference)",
+      "74 cm (reference)",
+      "4 boxes"
+     ],
+     [
+      "10 seats (5 per side)",
+      "300 cm",
+      "120 cm (reference)",
+      "74 cm (reference)",
+      "5 boxes"
+     ],
+     [
+      "12 seats (6 per side)",
+      "360 cm",
+      "120 cm (reference)",
+      "74 cm (reference)",
+      "6 boxes"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "head": [
+     "Cabling element",
+     "Location on the table",
+     "Specification adopted",
+     "Function in operation"
+    ],
+    "rows": [
+     [
+      "Recessed box",
+      "Central axis, 1 per 2 seats",
+      "Mains power and data",
+      "Plug in laptops without extension leads"
+     ],
+     [
+      "Cable grommet",
+      "Central axis, between two boxes",
+      "80 mm diameter",
+      "Passage for screen and docking-station cables"
+     ],
+     [
+      "Central cable trunk",
+      "Under the tabletop, full length",
+      "Removable access hatch",
+      "Separation of power and data, maintenance"
+     ],
+     [
+      "Power source",
+      "Floor under the axis or wall column",
+      "Coordinated with the electrical plan",
+      "Connection with no visible cable in the room"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Circulation zone",
+     "Measurement reference",
+     "Usual value",
+     "Effect on the room plan"
+    ],
+    "rows": [
+     [
+      "Behind the seats",
+      "Chair backrest pulled out to the wall",
+      "90 cm",
+      "Sets the minimum room width"
+     ],
+     [
+      "Side access to seats",
+      "Passage between table and side wall",
+      "90 cm",
+      "Allows seating without moving the table"
+     ],
+     [
+      "In front of the screen",
+      "Distance from table edge to screen wall",
+      "90 cm",
+      "Keeps sightlines and technical access clear"
+     ],
+     [
+      "Entrance door",
+      "Swing axis and clearance",
+      "Checked at the survey",
+      "Avoids conflict between door and pulled-out chair"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Workstation parameter",
+     "Reference value",
+     "Origin of the dimension",
+     "Effect on cabling"
+    ],
+    "rows": [
+     [
+      "Tabletop height",
+      "74 cm",
+      "NF EN 527-1 guidance",
+      "Under-table clearance compatible with meeting chairs"
+     ],
+     [
+      "Total tabletop width",
+      "120 cm",
+      "Table dimension",
+      "Determines usable depth per side"
+     ],
+     [
+      "Usable depth per seat",
+      "60 cm",
+      "Half of the width",
+      "Laptop and notepad placed without overlap"
+     ],
+     [
+      "Cable-trunk clearance",
+      "Above the legs",
+      "Dimensioned technical section",
+      "Cable routed outside the legroom"
+     ]
+    ],
+    "after": 4
+   },
+   {
+    "head": [
+     "Interface to approve",
+     "Expected deliverable",
+     "Signatories",
+     "Risk if not approved"
+    ],
+    "rows": [
+     [
+      "Floor socket survey",
+      "Layout plan and trunk axis",
+      "Electrician, FF&E architect",
+      "Exposed connector or shifted table"
+     ],
+     [
+      "Dimensioned tabletop drawings",
+      "Length, width, height, grommets",
+      "FF&E architect, supplier",
+      "Socket boxes out of alignment"
+     ],
+     [
+      "Finish and samples",
+      "Tone, sheen, abrasion class",
+      "FF&E architect, operator",
+      "Surface rework after installation"
+     ],
+     [
+      "Installation sequence",
+      "Lift access and floor protection",
+      "Operator, installation contractor",
+      "Breakage or rework in an operating room"
+     ]
+    ],
+    "after": 5
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr427-table-reunion-s2.webp",
+    "w": 1600,
+    "h": 956,
+    "alt": "Two hotel meeting table layouts in plan, 8 and 12 seats, with 60 cm allocations per person and socket boxes for two seats",
+    "caption": "Fig 2. The 60 cm allocation per person and the two-seat socket box set the length and power provision of each configuration.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr427-table-reunion-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Cross-section of a hotel meeting tabletop: recessed socket box, 80 mm cable grommet and central cable trunk with access hatch",
+    "caption": "Fig 3. The socket box, 80 mm grommet and removable trunk are coordinated with the electrical plan before the tabletop is finished.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr427-table-reunion-s4.webp",
+    "w": 1600,
+    "h": 933,
+    "alt": "Dimensioned plan of a hotel meeting room showing a 300 cm table, pulled-out chairs and 90 cm clearance arrows to the walls",
+    "caption": "Fig 4. The 90 cm clearance is measured from the pulled-out backrest to the obstacle, not from the edge of the tabletop.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr427-table-reunion-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Technical section of a hotel meeting workstation: laptop on 60 cm of usable depth, 74 cm tabletop and central trunk clear of the legs",
+    "caption": "Fig 5. The 74 cm height and 60 cm usable depth per side route the cable without reducing legroom.",
+    "after": 4
+   },
+   {
+    "src": "/images/library/fr427-table-reunion-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Dimensioned drawings of a hotel meeting table with floor socket survey, cable grommet marking and finish approval sheet",
+    "caption": "Fig 6. The floor socket survey and cable grommet marking on dimensioned drawings govern release of the production run.",
+    "after": 5
+   }
+  ],
+  "checklist": [
+   "A hotel meeting table typically measures 120 cm wide and 74 cm high, with 240 cm in length for 8 seats and 300 cm for 10.",
+   "Sizing the table starts from 60 cm of tabletop per person, split on both sides of the central axis.",
+   "One recessed box for 2 seats, linked to a cable trunk and an 80 mm grommet, covers power needs for videoconferencing in practice.",
+   "Clear space behind the seats is usually 90 cm, measured with the chair pulled out rather than from the tabletop edge.",
+   "Usable depth of 60 cm per side allows a laptop to be placed without encroaching on the person opposite.",
+   "A distinguishing point: Hongye Furniture Group marks cable grommets on the dimensioned joinery drawings and pre-wires the trunk in the workshop before the tabletop is finished."
+  ],
+  "products": [
+   "table-reunion"
+  ],
+  "links": [
+   "resources/hotel-furniture-schedule",
+   "resources/sample-approval"
+  ],
+  "faqs": [
+   {
+    "q": "What is the standard width of a hotel meeting table?",
+    "a": "Allow 120 cm in width, giving 60 cm of usable depth on each side of the central axis. This lets a laptop and a notepad sit opposite each other without overlap, while keeping the room a reasonable width."
+   },
+   {
+    "q": "How do you calculate the length of a table for 12 people?",
+    "a": "On the basis of 60 cm per person split across the two long sides, a 12-seat table is generally 360 cm long by 120 cm wide. If the operator adds a seat at the head of the table, that position consumes the full tabletop width. The room plan therefore fixes the layout before ordering."
+   },
+   {
+    "q": "How many sockets are needed on a meeting table?",
+    "a": "One recessed box for 2 seats is the usual provision, with mains power and data sockets close to each workstation. An 8-seat table thus receives 4 boxes, linked to a central cable trunk and an 80 mm grommet. Standard NF C 15-100 governs low-voltage circuits."
+   },
+   {
+    "q": "How much clearance should be left behind meeting chairs?",
+    "a": "Allow 90 cm clear behind each seat, measured from the pulled-out chair backrest to the wall or next obstacle. This ensures passage for participants and the room to sit down. Measuring from the tabletop edge overstates the available space, because it omits the depth of the chair."
+   },
+   {
+    "q": "At what height should the tabletop be for laptop work?",
+    "a": "A height of 74 cm matches NF EN 527-1 guidance and suits meeting chairs whose seats are usually adjusted to around 45 cm. It leaves enough under-table clearance for the legs and avoids shoulder fatigue during long sessions."
+   },
+   {
+    "q": "Can cabling be added after the table is delivered?",
+    "a": "An addition remains possible on a trunk designed with an access hatch and an 80 mm grommet, but drilling and wiring in an operating room generate dust and interrupt use. It is safer to fix the number of boxes and the power source on the dimensioned drawings before manufacture."
+   },
+   {
+    "q": "Can a hotel meeting table be used as a modular table?",
+    "a": "Yes, provided the joined modules share the same 74 cm height, the same 120 cm width and a continuous cable-trunk alignment. Joining two 240 cm tables end to end preserves the 60 cm allocation per person, but requires planning the power supply for each module."
+   }
+  ],
+  "closing": [
+   "Ask for your dimensioned hotel meeting table plan",
+   "Send us your room plan, the number of seats and the location of the floor sockets: our team will return the proposed length and width, the socket-box and cable-trunk layout, and the clearances to verify on site. Hongye Furniture Group, founded in 1996, operates 300,000 m² of production with in-house joinery, upholstery, metal and finishing lines; the company has delivered more than 1,000 projects in over 50 countries, with a typical production window of 45–60 days after drawings and samples are approved."
+  ],
+  "ogDescription": "From 60 cm per person to the recessed box for two seats: the reference dimensions for specifying a hotel meeting table in FF&E."
+ }
+}

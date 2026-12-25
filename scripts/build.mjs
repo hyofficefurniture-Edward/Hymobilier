@@ -17,7 +17,9 @@ const seoMeta={
  "ressources/reception-ffe-hotel":{keywords:"réception FF&E hôtel, réception installation FF&E hôtel, levée des réserves mobilier, fiche de réserve chantier, installation mobilier par zone",ogDescription:"Points de contrôle à la livraison, fiche de réserve, preuve de levée et installation par zone : la méthode de réception du mobilier FF&E hôtelier."},
  'resources/hotel-ffe-reception':{keywords:'hotel FF&E handover, FF&E receiving inspection, defect close-out hotel furniture, snag list hotel rooms, hotel furniture installation by zone'},
  "ressources/renovation-ffe-hotel-2027":{keywords:"planification rénovation FF&E hôtel, rénovation FF&E par zone, travaux hôtel en exploitation, calendrier rénovation hôtel 2027, coordination chantier FF&E",ogDescription:"Découpage en zones, créneaux en hôtel ouvert, jalons de validation et coordination des corps d'état : la méthode de planification FF&E pour l'exercice 2027."},
- 'resources/hotel-ffe-renovation-2027':{keywords:'hotel FF&E renovation 2027, zone-by-zone FF&E planning, hotel renovation in operation, FF&E approval milestones, FF&E trade coordination'}
+ 'resources/hotel-ffe-renovation-2027':{keywords:'hotel FF&E renovation 2027, zone-by-zone FF&E planning, hotel renovation in operation, FF&E approval milestones, FF&E trade coordination'},
+ "ressources/table-reunion-hotel-dimensions-cablage":{keywords:"table réunion hôtel dimensions câblage, dimensions table de réunion hôtel, câblage table de réunion, dégagement autour table réunion, hauteur table de réunion hôtel",ogDescription:"De 60 cm par personne au boîtier encastré pour deux places : les cotes de référence pour spécifier une table de réunion d'hôtel en FF&E."},
+ 'resources/hotel-meeting-table-dimensions-cabling':{keywords:'hotel meeting table dimensions, hotel conference table cabling, meeting table 60 cm per person, recessed power box meeting table, hotel meeting table clearance'}
 };
 const projectRefs=JSON.parse(fs.readFileSync(path.join(root,'src/project-library.json'),'utf8'));
 const assetMap=JSON.parse(fs.readFileSync(path.join(root,'src/asset-map.json'),'utf8'));
