@@ -1,0 +1,774 @@
+{
+ "batch": "2026-12-30",
+ "topic": "Entretien du mobilier d'hôtel : planning par zone",
+ "audience": "Exploitants hôteliers, responsables technique et gouvernance, et architectes d'intérieur qui structurent l'entretien du mobilier FF&E par zone.",
+ "searchIntent": "Obtenir une méthode de planning d'entretien du mobilier d'hôtel par zone : contrôles de service, fréquences de nettoyage, critères de réparation ou remplacement et suivi de l'usure.",
+ "duplicateCheck": "Distinct de ressources/renovation-ffe-hotel-2027 (planification chantier et renouvellement), de ressources/reception-ffe-hotel (réception et levée des réserves) et de ressources/cout-projet-ffe-hotelier (budget) : angle ici sur l'entretien courant en exploitation, zone par zone, et les décisions réparer/remplacer.",
+ "factsPolicy": "Aucun prix et aucun engagement sur la durée de vie. Les repères (1996, 300 000 m², plus de 1 000 projets, plus de 50 pays, fenêtre de production de 45 à 60 jours pour les commandes de mobilier) sont des données de groupe ; NF EN 527-1 et BIFMA sont cités comme références de méthode sans se substituer à l'inspection en exploitation.",
+ "caseIds": [
+  "HOS-018"
+ ],
+ "casePermissionCheck": {
+  "HOS-018": {
+   "verdict": "Permission gate only; no case card rendered in this article."
+  }
+ },
+ "author": "Claire Lefèvre",
+ "status": "draft-not-published",
+ "publishIntent": "ready",
+ "reviewStatus": "approved",
+ "reviewedAt": "2026-12-30",
+ "expectedUrls": {
+  "fr": "https://hymobilier.com/ressources/entretien-mobilier-hotel-planning/",
+  "en": "https://hymobilier.com/en/resources/hotel-furniture-maintenance-planning-by-zone/"
+ },
+ "keywords": [
+  "entretien mobilier hotel planning zone remplacement",
+  "planning entretien mobilier hôtel",
+  "entretien mobilier hôtelier par zone",
+  "nettoyage mobilier hôtel",
+  "remplacement mobilier FF&E"
+ ],
+ "sourcePolicy": "Fiches de contrôle Hongye Furniture Group pour le mobilier hôtelier : assemblages de menuiserie, mousse et garnissage, finitions métalliques et toiles identifiés par référence sur les lignes internes de menuiserie, tapisserie, métal et finition.",
+ "routeMapping": {
+  "ressources/entretien-mobilier-hotel-planning": "resources/hotel-furniture-maintenance-planning-by-zone"
+ },
+ "fr": {
+  "slug": "ressources/entretien-mobilier-hotel-planning",
+  "title": "Entretien du mobilier d'hôtel : planning par zone",
+  "short": "Entretien du mobilier d'hôtel",
+  "description": "Planifiez l'entretien du mobilier d'hôtel par zone : contrôles, fréquences de nettoyage et critères de remplacement pour réduire les interventions imprévues.",
+  "image": "/images/library/fr438-entretien-s1.webp",
+  "imageAlt": "Agent d'entretien contrôlant un fauteuil de chambre et sa table en bois, avec une fiche de zone et une lampe d'inspection",
+  "imageCaption": "Fig 1. Contrôle en chambre : l'assise, les accoudoirs et le plateau de la table en bois sont examinés avant l'attribution de la chambre.",
+  "heroFigure": {
+   "src": "/images/library/fr438-entretien-s1.webp",
+   "w": 1240,
+   "h": 806,
+   "alt": "Agent d'entretien contrôlant un fauteuil de chambre et sa table en bois, avec une fiche de zone et une lampe d'inspection",
+   "caption": "Fig 1. Contrôle en chambre : l'assise, les accoudoirs et le plateau de la table en bois sont examinés avant l'attribution de la chambre."
+  },
+  "intro": "L'entretien du mobilier d'hôtel se pilote par zone, car une chambre, un restaurant et un espace de réunion ne subissent ni les mêmes contraintes ni la même fréquence d'usage. Le planning utile combine contrôles visuels, gestes de nettoyage et décisions de réparation ou de remplacement. Il relie chaque action à une zone, à un responsable et à une trace consultable, afin que l'exploitant anticipe les interventions au lieu de les subir.",
+  "sections": [
+   [
+    "Quel planning d'entretien prévoir pour le mobilier d'hôtel ?",
+    [
+     "Un planning d'entretien mobilier hotel efficace prévoit un contrôle rapide à chaque remise en état, une intervention de proximité chaque semaine et une visite technique à intervalle défini par l'usage. Les zones à fort passage nécessitent une surveillance plus rapprochée que les chambres occasionnelles. Chaque contrôle doit produire une trace courte et attribuer les suites à donner.",
+     "La visite de service regarde d'abord ce que le client pourrait signaler : tache persistante, jeu anormal, arête vive, poignée desserrée ou assise déformée. Elle ne remplace pas un contrôle technique. Le technicien vérifie ensuite la stabilité, les fixations apparentes, les vérins et les assemblages. Un fauteuil qui bouge lors d'une utilisation normale ne doit pas être remis en service sans examen.",
+     "Le rythme périodique est adapté à la fréquentation et au type de mobilier. Un salon de réception utilisé toute la journée ne suit pas le même calendrier qu'une suite peu occupée. Le planning indique aussi les accès nécessaires, la protection des sols et la mise hors service momentanée. La rénovation FF&E planifiée par zone fournit un cadre cohérent pour articuler entretien courant et renouvellement.",
+     "*Tableau 1. Planning d'entretien du mobilier d'hôtel : contrôles et visites techniques selon la zone.*",
+     "Le registre doit rester simple : zone, référence du meuble, anomalie, action décidée, responsable et date de clôture. Une fiche par zone évite de disperser les informations entre les équipes. Le mobilier de réception FF&E constitue souvent un point de départ pour constituer ce référentiel."
+    ]
+   ],
+   [
+    "Quels contrôles par zone réduisent les remplacements imprévus ?",
+    [
+     "Les contrôles les plus utiles ciblent les points de défaillance connus : assises, accoudoirs, pieds, roulettes, charnières, plateaux et fixations. Un contrôle régulier de ces éléments réduit les remplacements imprévus, car il révèle un jeu ou une usure naissante avant que la structure ne soit atteinte. Le contrôle doit être visuel, manuel et documenté.",
+     "Dans les chambres, portez attention aux accoudoirs, aux pieds de table et aux tiroirs. Une vis desserrée reprise rapidement évite que le mouvement n'abîme le perçage du bois. Dans les espaces de restauration, testez la stabilité des chaises et l'état des patins ; un patin absent accélère l'usure et peut déséquilibrer l'assise. Les sols doivent aussi être examinés, car un revêtement irrégulier provoque des chocs répétés.",
+     "Les zones communes exigent une lecture différente. Un fauteuil de réception reçoit des usages variés : posture prolongée, bagages, mobilier déplacé pour le service. Les ancrages, la base et les accoudoirs font donc l'objet d'un contrôle approfondi. Pour les tables de réunion, vérifiez le jeu du plateau, les trappes d'accès et le cheminement des câbles. Le bureau de chambre d'hôtel demande enfin une attention particulière aux tiroirs et aux surfaces exposées aux liquides.",
+     "*Tableau 2. Contrôles par zone : éléments examinés et suite donnée à l'anomalie.*",
+     "Les protocoles d'essai BIFMA aident à comprendre les sollicitations exercées sur les sièges et les tables de travail. Ils ne remplacent pas l'inspection en exploitation, mais ils orientent l'attention vers les assemblages et les mécanismes sensibles.",
+     "Le contrôle manuel complète utilement le regard. Il consiste à exercer une pression modérée sur l'accoudoir, à faire légèrement pivoter l'assise et à ouvrir le tiroir jusqu'à sa butée. Il ne s'agit ni d'un essai de charge ni d'une contrainte appliquée avec force. Tout bruit inhabituel, jeu latéral ou résistance brutale est consigné avant de poursuivre. En cas de doute sur la sécurité, le mobilier est isolé et examiné par le technicien."
+    ]
+   ],
+   [
+    "Comment distinguer une réparation d'un remplacement ?",
+    [
+     "Une réparation se justifie lorsque la structure est saine, la pièce disponible et l'intervention sans risque pour la finition. Le remplacement devient pertinent lorsque la sécurité n'est plus assurée, que l'usure touche plusieurs éléments ou que la panne se répète. La décision doit comparer la durée de remise hors service et le résultat obtenu, pas seulement le prix de l'intervention.",
+     "Commencez par qualifier le défaut. Une tache ancienne peut relever du nettoyage spécialisé ; une déchirure limitée de la toile, d'une reprise localisée ; un accoudoir cassé, du remplacement de la pièce. À l'inverse, une mousse affaissée sur toute l'assise, une roulette dont le support est fendu ou un plateau dont le panneau gondole demandent une analyse structurelle. Le diagnostic doit préciser ce qui est réparable et ce qui ne l'est pas.",
+     "L'accès aux pièces conditionne souvent le choix. Un fauteuil démontable dont la garniture et les vérins sont référencés reste plus facile à maintenir qu'un modèle monobloc. Conservez la référence du modèle, la date de mise en service et les notices de montage. Les exigences de sécurité et les dimensions de références des sièges de travail peuvent être consultées dans la norme NF EN 527-1 ; pour le mobilier hôtelier, elles servent de repère sans se substituer à l'usage réel.",
+     "*Tableau 3. Critères de réparation ou de remplacement selon la nature du défaut constaté.*",
+     "Le suivi du coût d'un projet FF&E hôtelier permet d'intégrer ces décisions dans une vision d'ensemble. Une réparation reportée sur plusieurs années peut devenir plus coûteuse qu'un remplacement planifié, surtout si l'intervention exige de déplacer le mobilier et de fermer une zone.",
+     "La décision est documentée avec son motif. Un défaut de sécurité entraîne une mise hors service immédiate, tandis qu'une usure esthétique peut être programmée avec les autres renouvellements de la zone. Cette distinction évite les achats précipités et les conservations trop longues de mobilier inconfortable. Elle facilite aussi la comparaison entre lots lors de la revue annuelle."
+    ]
+   ],
+   [
+    "Quels produits et fréquences pour le nettoyage contractuel ?",
+    [
+     "Le nettoyage contractuel repose sur une fréquence adaptée à la zone et sur des produits compatibles avec la finition. En règle générale, le dépoussiérage quotidien et le nettoyage des traces à chaque service conviennent aux chambres ; les surfaces très sollicitées demandent une attention renforcée. Aucun produit universel ne garantit à lui seul l'entretien de toutes les matières.",
+     "Commencez par identifier la matière : bois et plaqué, stratifié, métal, cuir, tissu ou textile d'ameublement. Retirez la poussière avec un chiffon doux, puis appliquez le produit recommandé par le fabricant de la finition. Évitez l'excès d'eau, les abrasifs et les solvants non validés. Sur tissu, aspirez les particules avant tout traitement humide et réalisez un essai discret en cas de doute.",
+     "La fréquence dépend aussi de l'encrassement. Un plateau de restaurant est nettoyé entre les services, tandis qu'un nettoyage complet des pieds et des zones cachées peut être regroupé périodiquement. Les tissus d'ameublement reçoivent une aspiration régulière et un nettoyage approfondi selon leur exposition. Le produit doit respecter les règles de l'établissement, notamment en matière de dilution, de protection du personnel et de rinçage.",
+     "*Tableau 4. Produits et fréquences indicatives de nettoyage contractuel par matière.*"
+    ]
+   ],
+   [
+    "Comment suivre l'usure et la durée de vie du mobilier ?",
+    [
+     "Le suivi de l'usure repose sur des observations comparables dans le temps : même point de contrôle, même échelle d'appréciation et mêmes photos. Sans cette base, il est difficile de distinguer une dégradation normale d'un défaut prématuré. La durée de vie ne se déduit donc pas d'une règle unique, mais de l'état réel du mobilier et de son usage.",
+     "Créez une fiche par référence ou, à défaut, par lot de mobilier. Notez la zone, la date de mise en service, la fréquence d'usage et les interventions réalisées. Les photos doivent cadrer le même détail sous un angle constant. Une notation simple permet de suivre l'évolution sans multiplier les mesures : état satisfaisant, usure à surveiller ou intervention nécessaire. L'objectif est de comparer les constats successifs.",
+     "Les indicateurs utiles comprennent la répétition des pannes, le nombre de pièces changées, la disponibilité des consommables et l'indisponibilité de la zone pendant l'intervention. Ils aident à préparer le renouvellement sans attendre une panne généralisée. Le mobilier de salle de séminaire modulable illustre cette logique : un module défaillant peut parfois être remplacé sans renouveler toute la configuration.",
+     "*Tableau 5. Indicateurs de suivi de l'usure et décisions d'entretien associées.*",
+     "Une revue périodique avec les équipes d'étages, de technique et de gouvernance croise ces informations. Elle permet de repérer les zones où l'entretien ne suffit plus et de préparer les achats. Cette démarche s'appuie sur des faits constatés plutôt que sur un calendrier de remplacement identique pour tous les meubles.",
+     "Les retours clients complètent les données techniques. Un siège jugé instable, un tiroir difficile à ouvrir ou un accoudoir inconfortable apportent un contexte que l'inspection seule ne donne pas. Ces retours sont rapprochés des interventions enregistrées afin de vérifier s'ils révèlent un défaut isolé ou une tendance. Ils ne remplacent pas le diagnostic, mais orientent utilement la prochaine visite."
+    ]
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Zone",
+     "Contrôle de service",
+     "Intervention de proximité",
+     "Visite technique",
+     "Priorité d'entretien"
+    ],
+    "rows": [
+     [
+      "Chambres et suites",
+      "Assises, plateau, éclairage et tiroirs",
+      "Finitions, pieds et poignées",
+      "Fixations, mécanismes et garnissage",
+      "Confort et propreté visible"
+     ],
+     [
+      "Réception et salon",
+      "Assises, plateaux et signalement client",
+      "Tissus, bois et zones de contact",
+      "Structure et assemblages très sollicités",
+      "Image et disponibilité"
+     ],
+     [
+      "Restaurant et bar",
+      "Assises, dossiers et stabilité",
+      "Nettoyage des surfaces et pieds",
+      "Charnières, roulettes et fixation au sol",
+      "Sécurité et turnover"
+     ],
+     [
+      "Salles de réunion",
+      "Plateaux, sièges et rangements",
+      "Surfaces de travail et accoudoirs",
+      "Mécanismes, câblage et roulettes",
+      "Usage intensif"
+     ],
+     [
+      "Couloirs et espaces communs",
+      "Mobilier fixe et signalétique",
+      "Poussières et traces de contact",
+      "Ancrages, arêtes et dégradations",
+      "Circulation et sécurité"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "head": [
+     "Élément contrôlé",
+     "Chambre",
+     "Restaurant",
+     "Réception et réunion",
+     "Action en cas d'anomalie"
+    ],
+    "rows": [
+     [
+      "Assise et dossier",
+      "Déformation, déchirure",
+      "Stabilité et usure",
+      "Affaissement et accoudoirs",
+      "Réparer ou isoler le siège"
+     ],
+     [
+      "Pieds et patins",
+      "Jeu, rayure",
+      "Usure et équilibre",
+      "Déplacement et chocs",
+      "Remplacer le patin, contrôler le sol"
+     ],
+     [
+      "Plateau et tiroirs",
+      "Liquide, gonflement",
+      "Rayures et éclats",
+      "Traces, jeu, obstruction",
+      "Traiter la surface ou réparer"
+     ],
+     [
+      "Roulettes et mécanismes",
+      "Rotation et frein",
+      "Silence et direction",
+      "Blocage, vérin",
+      "Graisser ou changer la pièce"
+     ],
+     [
+      "Fixations",
+      "Poignées et charnières",
+      "Assise et dossier",
+      "Ancrage et structure",
+      "Resserrer et consigner"
+     ]
+    ],
+    "after": 1
+   },
+   {
+    "head": [
+     "Situation constatée",
+     "Réparation possible",
+     "Indice de remplacement",
+     "Vérification préalable"
+    ],
+    "rows": [
+     [
+      "Toile légèrement déchirée",
+      "Reprise localisée ou remplacement de housse",
+      "Déchirures répétées, housse indisponible",
+      "Référence du tissu et accès à la garniture"
+     ],
+     [
+      "Accoudoir desserré",
+      "Resserrer ou changer la fixation",
+      "Support fendu, jeu durable",
+      "État du perçage et de la structure"
+     ],
+     [
+      "Assise affaissée",
+      "Remplacement de la mousse si démontable",
+      "Mousse durcie et base déformée",
+      "Type de garnissage et pièces disponibles"
+     ],
+     [
+      "Plateau rayé",
+      "Ponçage et retouche selon la finition",
+      "Surface poreuse ou panneau gondolé",
+      "Nature du revêtement et épaisseur"
+     ],
+     [
+      "Roulette usée",
+      "Remplacement à l'identique",
+      "Support cassé ou lot de roulettes hors service",
+      "Compatibilité et stabilité résiduelle"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Matière ou zone",
+     "Fréquence indicative",
+     "Produit ou outil",
+     "Précautions"
+    ],
+    "rows": [
+     [
+      "Plateau bois ou stratifié",
+      "Chaque service",
+      "Chiffon doux, détergent neutre validé",
+      "Pas d'eau stagnante ni d'abrasif"
+     ],
+     [
+      "Métal et chromes",
+      "Dépoussiérage quotidien",
+      "Chiffon microfibre légèrement humide",
+      "Sécher pour éviter les traces"
+     ],
+     [
+      "Tissu d'assise",
+      "Aspiration régulière",
+      "Aspirateur à brosse douce, shampouining validé",
+      "Essai préalable et séchage complet"
+     ],
+     [
+      "Cuir",
+      "Entretien selon exposition",
+      "Produit compatible avec la finition",
+      "Éviter graisse et solvant agressif"
+     ],
+     [
+      "Pieds et zones cachées",
+      "Nettoyage regroupé",
+      "Brosse souple et chiffon humide",
+      "Ne pas détremper les assemblages"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Indicateur suivi",
+     "Donnée à conserver",
+     "Lecture pour l'exploitant",
+     "Décision possible"
+    ],
+    "rows": [
+     [
+      "Usure de surface",
+      "Photo datée et localisation",
+      "Évolution des traces et éclats",
+      "Nettoyer, retoucher ou prévoir un remplacement"
+     ],
+     [
+      "Répétition des pannes",
+      "Référence et nature de l'anomalie",
+      "Fragilité récurrente d'un mécanisme",
+      "Changer la pièce ou réévaluer le modèle"
+     ],
+     [
+      "Disponibilité des pièces",
+      "Référence et délai d'approvisionnement",
+      "Capacité à maintenir le mobilier",
+      "Réparer ou anticiper le renouvellement"
+     ],
+     [
+      "Temps hors service",
+      "Durée et zone concernée",
+      "Effet sur l'exploitation",
+      "Planifier l'intervention en période creuse"
+     ],
+     [
+      "Historique d'entretien",
+      "Dates et opérations réalisées",
+      "Cohérence avec la vie du produit",
+      "Ajuster la fréquence des contrôles"
+     ]
+    ],
+    "after": 4
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr438-entretien-s2.webp",
+    "w": 1240,
+    "h": 726,
+    "alt": "Pied de chaise en bois avec assemblage vissé et tissu d'assise lavable, inspectés avec une fiche de contrôle",
+    "caption": "Fig 2. Contrôle du pied et de l'assise : la fixation vissée et la compatibilité du tissu lavable sont vérifiées avant le nettoyage.",
+    "after": 0
+   },
+   {
+    "src": "/images/library/fr438-entretien-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Couloir d'hôtel et salon adjacent avec fauteuil, console et signalétique, chacun rattaché à une fiche d'entretien de zone",
+    "caption": "Fig 3. Entretien par zone : le mobilier du couloir et celui du salon sont contrôlés séparément selon leur exposition et leur usage.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr438-entretien-s4.webp",
+    "w": 1600,
+    "h": 936,
+    "alt": "Table de réunion d'hôtel avec plateau, trappe d'accès et vérin, inspectés par un technicien muni d'une fiche de maintenance",
+    "caption": "Fig 4. Maintenance de la table de réunion : le plateau, la trappe d'accès et le vérin sont contrôlés sans déplacer le mobilier installé.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr438-entretien-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Plateau de table et poignée de tiroir examinés avec une lampe, un chiffon microfibre et une fiche de nettoyage",
+    "caption": "Fig 5. Contrôle de surface et de quincaillerie : traces, rayures et jeu de la poignée sont notés avant le nettoyage compatible avec la finition.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr438-entretien-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Espace commun d'hôtel entretenu avec fauteuils, tables basses et plantes, sans mobilier détérioré ni obstacle de circulation",
+    "caption": "Fig 6. Espace public maintenu : la propreté des assises et des tables et la liberté de circulation sont vérifiées avant l'ouverture.",
+    "after": 4
+   }
+  ],
+  "checklist": [
+   "Un planning d'entretien du mobilier d'hôtel par zone distingue les contrôles de service, les interventions hebdomadaires et les visites techniques périodiques.",
+   "Les champs à plus forte sollicitation — assises, accoudoirs, plateaux et roulettes — reçoivent une attention prioritaire.",
+   "Le nettoyage contractuel suit la fiche technique du matériau et de la finition, plutôt qu'un produit unique pour tout l'hôtel.",
+   "Une réparation reste pertinente lorsque la structure est saine et que la pièce défectueuse peut être remplacée sans dégrader la finition.",
+   "Le remplacement se décide à partir de la sécurité, de la disponibilité des pièces, du coût d'intervention et de l'usure constatée.",
+   "Fait différenciant : Hongye Furniture Group identifie les assemblages, le garnissage et les finitions par référence, ce qui facilite le suivi des pièces après la livraison."
+  ],
+  "products": [
+   "ensemble-chambre-hotel",
+   "table-restaurant",
+   "table-reunion"
+  ],
+  "links": [
+   "ressources/liste-mobilier-hotel",
+   "ressources/confirmation-echantillons",
+   "ressources/comparer-devis"
+  ],
+  "faqs": [
+   {
+    "q": "Quel planning d'entretien prévoir pour le mobilier d'hôtel ?",
+    "a": "Prévoyez un contrôle à chaque remise en état, une intervention de proximité chaque semaine et une visite technique dont la fréquence dépend de l'usage. Adaptez ce rythme aux chambres, au restaurant et aux espaces communs. Chaque anomalie doit être enregistrée avec un responsable et une suite à donner."
+   },
+   {
+    "q": "Quels contrôles par zone réduisent les remplacements imprévus ?",
+    "a": "Contrôlez les assises, les pieds, les roulettes, les charnières, les plateaux et les fixations. En chambre, surveillez les tiroirs et les accoudoirs ; au restaurant, la stabilité et les patins ; en réception, les ancrages et les bases. Un jeu détecté tôt évite souvent une dégradation de la structure."
+   },
+   {
+    "q": "Comment distinguer une réparation d'un remplacement ?",
+    "a": "Réparez si la structure est saine et la pièce disponible. Remplacez si la sécurité n'est plus assurée, si l'usure touche plusieurs éléments ou si les pannes se répètent. Comparez aussi le résultat obtenu et la durée de mise hors service, et non le seul coût immédiat."
+   },
+   {
+    "q": "Quels produits et fréquences pour le nettoyage contractuel ?",
+    "a": "Utilisez un dépoussiérage quotidien et un nettoyage des traces à chaque service, adaptés à la matière et à la zone. Choisissez un détergent neutre validé pour les plateaux, une aspiration douce pour les tissus et un produit compatible pour le cuir. Faites toujours un essai discret et évitez l'excès d'eau."
+   },
+   {
+    "q": "Comment suivre l'usure et la durée de vie du mobilier ?",
+    "a": "Conservez la référence, la zone, la date de mise en service et l'historique des interventions. Prenez des photos du même point de contrôle à intervalle régulier. Suivez les pannes répétées, les pièces changées et le temps hors service pour anticiper le renouvellement."
+   },
+   {
+    "q": "Faut-il remplacer toutes les chaises d'une zone en même temps ?",
+    "a": "Ce n'est pas systématique. Remplacez les éléments dangereux ou irréparables sans attendre, puis regroupez les achats lorsque plusieurs unités du même modèle arrivent en fin de vie. Vérifiez la disponibilité des finitions et des pièces pour éviter un mélange incohérent dans la zone."
+   },
+   {
+    "q": "Peut-on entretenir du mobilier bois et du tissu avec le même produit ?",
+    "a": "Non. Le bois et le tissu n'ont ni la même porosité ni la même sensibilité aux produits humides. Le bois demande un nettoyage léger sans eau stagnante ; le tissu nécessite une aspiration et un traitement adapté. La fiche technique de la finition reste la référence pour le produit autorisé."
+   }
+  ],
+  "closing": [
+   "Construisez votre planning d'entretien par zone",
+   "Transmettez-nous votre plan des étages, les références du mobilier et les contraintes d'exploitation : nous vous aidons à structurer les contrôles, les fiches d'entretien et les priorités de remplacement. Hongye Furniture Group, fondé en 1996, dispose de 300 000 m² de production, de lignes internes de menuiserie, tapisserie, métal et finition, et a livré plus de 1 000 projets dans plus de 50 pays. La fenêtre de production de référence de 45 à 60 jours concerne les commandes de mobilier, après validation des plans et des échantillons, et ne constitue pas un engagement sur l'entretien du mobilier installé."
+  ],
+  "ogDescription": "Un planning d'entretien par zone, des contrôles ciblés et des critères de réparation ou remplacement pour piloter la durée de vie du mobilier hôtelier."
+ },
+ "en": {
+  "slug": "resources/hotel-furniture-maintenance-planning-by-zone",
+  "title": "Hotel Furniture Maintenance: A Schedule by Zone",
+  "short": "Hotel furniture maintenance by zone",
+  "description": "Plan hotel furniture maintenance by zone: inspections, cleaning frequencies and replacement criteria to reduce unplanned interventions.",
+  "image": "/images/library/fr438-entretien-s1.webp",
+  "imageAlt": "Housekeeping staff inspecting a guestroom armchair and its wooden table, with a zone checklist and an inspection lamp",
+  "imageCaption": "Fig 1. Guestroom inspection: the seat, armrests and wooden tabletop are checked before the room is released.",
+  "heroFigure": {
+   "src": "/images/library/fr438-entretien-s1.webp",
+   "w": 1240,
+   "h": 806,
+   "alt": "Housekeeping staff inspecting a guestroom armchair and its wooden table, with a zone checklist and an inspection lamp",
+   "caption": "Fig 1. Guestroom inspection: the seat, armrests and wooden tabletop are checked before the room is released."
+  },
+  "intro": "Hotel furniture maintenance is managed by zone, because a guestroom, a restaurant and a meeting space neither face the same constraints nor the same frequency of use. A useful schedule combines visual checks, cleaning actions and repair-or-replacement decisions. It links every action to a zone, a responsible person and a traceable record, so the operator anticipates interventions instead of undergoing them.",
+  "sections": [
+   [
+    "What maintenance schedule should you plan for hotel furniture?",
+    "An effective hotel furniture maintenance schedule provides a quick check at every turnover, a proximity intervention each week and a technical visit at an interval set by usage. High-traffic zones need closer monitoring than occasionally occupied rooms. Every check should produce a short record and assign the follow-up. The service inspection looks first at what a guest might report: a persistent stain, abnormal movement, a sharp edge, a loose handle or a deformed seat. It does not replace a technical inspection. The technician then checks stability, visible fasteners, gas lifts and joinery assemblies. A chair that moves during normal use must not be returned to service without examination. The periodic rhythm is adapted to occupancy and furniture type. A reception lounge used all day does not follow the same calendar as a lightly occupied suite. The schedule also lists the access required, floor protection and temporary withdrawal from service. Planned zone-by-zone FF&E renovation provides a consistent framework for linking routine maintenance with renewal. The register should stay simple: zone, furniture reference, defect, decision, responsible person and closure date. One sheet per zone avoids scattering information between teams. Reception FF&E furniture often serves as a starting point for building this reference base."
+   ],
+   [
+    "Which zone-by-zone inspections reduce unplanned replacements?",
+    "The most useful checks target known failure points: seats, armrests, legs, castors, hinges, tabletops and fasteners. Regular inspection of these elements reduces unplanned replacements, because it reveals movement or emerging wear before the structure is affected. The check should be visual, manual and documented. In guestrooms, pay attention to armrests, table legs and drawers. A loosened screw tightened promptly prevents movement from damaging the wood bore. In dining areas, test chair stability and the condition of glides; a missing glide accelerates wear and can unbalance a seat. Floors should also be examined, since an uneven surface causes repeated shocks. Shared spaces require a different reading. A reception armchair sees varied use: prolonged posture, luggage, furniture moved for service. Anchors, the base and armrests therefore receive a thorough check. For meeting tables, verify tabletop movement, access hatches and cable routing. Hotel room desks finally call for particular attention to drawers and surfaces exposed to liquids. BIFMA test protocols help explain the loads placed on seating and work tables. They do not replace inspection in operation, but they direct attention to sensitive assemblies and mechanisms. Manual checking usefully complements visual inspection. It consists of applying moderate pressure to an armrest, slightly rotating the seat and opening a drawer to its stop. This is neither a load test nor a forceful stress test. Any unusual noise, lateral movement or sudden resistance is recorded before continuing. If safety is in doubt, the furniture is isolated and examined by the technician."
+   ],
+   [
+    "How do you distinguish a repair from a replacement?",
+    "A repair is justified when the structure is sound, the part is available and the intervention carries no risk to the finish. Replacement becomes appropriate when safety can no longer be assured, when wear affects several elements or when the failure recurs. The decision must weigh the resulting downtime and the outcome achieved, not only the price of the intervention. Start by qualifying the defect. An old stain may call for specialist cleaning; a limited tear in the upholstery, a localized repair; a broken armrest, replacement of the part. Conversely, foam collapsed across the whole seat, a castor whose bracket is cracked or a tabletop whose panel bows require a structural assessment. The diagnosis must specify what is repairable and what is not. Access to parts often determines the choice. A demountable armchair whose upholstery and gas lifts are referenced is easier to maintain than a monobloc model. Keep the model reference, the commissioning date and the assembly instructions. The safety requirements and reference dimensions of work seating can be consulted in standard NF EN 527-1; for hotel furniture they serve as a benchmark without substituting for real use. Tracking the cost of a hotel FF&E project integrates these decisions into an overall view. A repair deferred over several years can become more expensive than a planned replacement, especially if the intervention requires moving furniture and closing a zone. The decision is documented with its rationale. A safety defect triggers immediate withdrawal from service, while aesthetic wear can be scheduled alongside other renewals in the zone. This distinction avoids rushed purchases and overly long retention of uncomfortable furniture. It also makes comparison between lots easier during the annual review."
+   ],
+   [
+    "Which products and frequencies for contract cleaning?",
+    "Contract cleaning relies on a frequency suited to the zone and on products compatible with the finish. As a general rule, daily dusting and cleaning of marks at each turnover suit guestrooms; heavily used surfaces need reinforced attention. No single universal product can maintain every material on its own. Start by identifying the material: wood and veneer, laminate, metal, leather, or upholstery fabric. Remove dust with a soft cloth, then apply the product recommended by the finish manufacturer. Avoid excess water, abrasives and unapproved solvents. On fabric, vacuum particles before any wet treatment and carry out a discreet test if in doubt. Frequency also depends on soiling. A restaurant tabletop is cleaned between services, while a full cleaning of legs and hidden areas can be grouped periodically. Upholstery fabrics receive regular vacuuming and a deep clean according to their exposure. The product must comply with the establishment's rules, particularly regarding dilution, staff protection and rinsing."
+   ],
+   [
+    "How do you track wear and the service life of furniture?",
+    "Tracking wear relies on comparable observations over time: the same check point, the same assessment scale and the same photos. Without this basis, it is hard to distinguish normal wear from a premature defect. Service life therefore cannot be deduced from a single rule, but from the actual condition of the furniture and its usage. Create a sheet per reference or, failing that, per batch of furniture. Note the zone, the commissioning date, the frequency of use and the interventions carried out. Photos should frame the same detail from a constant angle. A simple rating tracks change without multiplying measurements: satisfactory condition, wear to monitor, or intervention required. The goal is to compare successive findings. Useful indicators include the repetition of failures, the number of parts replaced, the availability of consumables and the downtime of the zone during the intervention. They help prepare renewal without waiting for widespread failure. Modular seminar-room furniture illustrates this logic: a failing module can sometimes be replaced without renewing the entire configuration. A periodic review with housekeeping, technical and governance teams cross-checks this information. It identifies zones where maintenance is no longer sufficient and prepares purchasing. This approach is based on observed facts rather than an identical replacement calendar for every piece of furniture. Guest feedback complements the technical data. A seat judged unstable, a drawer hard to open or an uncomfortable armrest adds context that inspection alone does not provide. This feedback is compared with recorded interventions to see whether it reveals an isolated defect or a trend. It does not replace diagnosis, but usefully guides the next visit."
+   ]
+  ],
+  "tables": [
+   {
+    "head": [
+     "Zone",
+     "Service check",
+     "Proximity intervention",
+     "Technical visit",
+     "Maintenance priority"
+    ],
+    "rows": [
+     [
+      "Guestrooms and suites",
+      "Seats, tabletop, lighting and drawers",
+      "Finishes, legs and handles",
+      "Fasteners, mechanisms and upholstery",
+      "Comfort and visible cleanliness"
+     ],
+     [
+      "Reception and lounge",
+      "Seats, tabletops and guest reports",
+      "Fabrics, wood and contact areas",
+      "Heavily used structure and assemblies",
+      "Image and availability"
+     ],
+     [
+      "Restaurant and bar",
+      "Seats, backrests and stability",
+      "Surface and leg cleaning",
+      "Hinges, castors and floor fixing",
+      "Safety and turnover"
+     ],
+     [
+      "Meeting rooms",
+      "Tabletops, seating and storage",
+      "Work surfaces and armrests",
+      "Mechanisms, cabling and castors",
+      "Intensive use"
+     ],
+     [
+      "Corridors and shared spaces",
+      "Fixed furniture and signage",
+      "Dust and contact marks",
+      "Anchors, edges and damage",
+      "Circulation and safety"
+     ]
+    ],
+    "after": 0
+   },
+   {
+    "head": [
+     "Element checked",
+     "Guestroom",
+     "Restaurant",
+     "Reception and meeting",
+     "Action on defect"
+    ],
+    "rows": [
+     [
+      "Seat and backrest",
+      "Deformation, tear",
+      "Stability and wear",
+      "Sagging and armrests",
+      "Repair or take the seat out of service"
+     ],
+     [
+      "Legs and glides",
+      "Movement, scratch",
+      "Wear and balance",
+      "Displacement and impacts",
+      "Replace the glide, check the floor"
+     ],
+     [
+      "Tabletop and drawers",
+      "Liquid, swelling",
+      "Scratches and chips",
+      "Marks, movement, obstruction",
+      "Treat the surface or repair"
+     ],
+     [
+      "Castors and mechanisms",
+      "Rotation and brake",
+      "Noise and direction",
+      "Jamming, gas lift",
+      "Lubricate or replace the part"
+     ],
+     [
+      "Fasteners",
+      "Handles and hinges",
+      "Seat and backrest",
+      "Anchors and structure",
+      "Tighten and record"
+     ]
+    ],
+    "after": 1
+   },
+   {
+    "head": [
+     "Observed situation",
+     "Possible repair",
+     "Replacement indicator",
+     "Prior verification"
+    ],
+    "rows": [
+     [
+      "Slightly torn upholstery",
+      "Localized repair or cover replacement",
+      "Repeated tears, cover unavailable",
+      "Fabric reference and access to upholstery"
+     ],
+     [
+      "Loose armrest",
+      "Tighten or replace the fixing",
+      "Cracked bracket, persistent movement",
+      "Condition of the bore and structure"
+     ],
+     [
+      "Sagging seat",
+      "Foam replacement if demountable",
+      "Hardened foam and deformed base",
+      "Upholstery type and available parts"
+     ],
+     [
+      "Scratched tabletop",
+      "Sanding and touch-up according to the finish",
+      "Porous surface or bowed panel",
+      "Nature of the surface and thickness"
+     ],
+     [
+      "Worn castor",
+      "Like-for-like replacement",
+      "Broken bracket or a batch of failed castors",
+      "Compatibility and residual stability"
+     ]
+    ],
+    "after": 2
+   },
+   {
+    "head": [
+     "Material or zone",
+     "Indicative frequency",
+     "Product or tool",
+     "Precautions"
+    ],
+    "rows": [
+     [
+      "Wood or laminate tabletop",
+      "Each service",
+      "Soft cloth, approved neutral detergent",
+      "No standing water or abrasives"
+     ],
+     [
+      "Metal and chrome",
+      "Daily dusting",
+      "Slightly damp microfibre cloth",
+      "Dry off to avoid streaks"
+     ],
+     [
+      "Seat fabric",
+      "Regular vacuuming",
+      "Soft-brush vacuum, approved upholstery shampoo",
+      "Preliminary test and complete drying"
+     ],
+     [
+      "Leather",
+      "Care according to exposure",
+      "Product compatible with the finish",
+      "Avoid grease and harsh solvents"
+     ],
+     [
+      "Legs and hidden areas",
+      "Grouped cleaning",
+      "Soft brush and damp cloth",
+      "Do not soak the joinery"
+     ]
+    ],
+    "after": 3
+   },
+   {
+    "head": [
+     "Indicator tracked",
+     "Data to keep",
+     "Reading for the operator",
+     "Possible decision"
+    ],
+    "rows": [
+     [
+      "Surface wear",
+      "Dated photo and location",
+      "Progression of marks and chips",
+      "Clean, touch up or plan a replacement"
+     ],
+     [
+      "Repeated failures",
+      "Reference and nature of the defect",
+      "Recurring weakness of a mechanism",
+      "Replace the part or reassess the model"
+     ],
+     [
+      "Parts availability",
+      "Reference and lead time",
+      "Ability to maintain the furniture",
+      "Repair or anticipate renewal"
+     ],
+     [
+      "Downtime",
+      "Duration and zone affected",
+      "Effect on operations",
+      "Schedule the intervention in a quiet period"
+     ],
+     [
+      "Maintenance history",
+      "Dates and operations performed",
+      "Consistency with product life",
+      "Adjust the frequency of checks"
+     ]
+    ],
+    "after": 4
+   }
+  ],
+  "figures": [
+   {
+    "src": "/images/library/fr438-entretien-s2.webp",
+    "w": 1240,
+    "h": 726,
+    "alt": "Wooden chair leg with screwed joinery and a washable seat fabric, inspected with a checklist",
+    "caption": "Fig 2. Leg and seat check: the screwed fixing and the compatibility of the washable fabric are verified before cleaning.",
+    "after": 0
+   },
+   {
+    "src": "/images/library/fr438-entretien-s3.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Hotel corridor and adjacent lounge with an armchair, console and signage, each linked to a zone maintenance sheet",
+    "caption": "Fig 3. Zone-by-zone maintenance: corridor furniture and lounge furniture are checked separately according to their exposure and use.",
+    "after": 1
+   },
+   {
+    "src": "/images/library/fr438-entretien-s4.webp",
+    "w": 1600,
+    "h": 936,
+    "alt": "Hotel meeting table with tabletop, access hatch and gas lift, inspected by a technician holding a maintenance sheet",
+    "caption": "Fig 4. Meeting table maintenance: the tabletop, access hatch and gas lift are checked without moving the installed furniture.",
+    "after": 2
+   },
+   {
+    "src": "/images/library/fr438-entretien-s5.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Tabletop and drawer handle examined with a lamp, a microfibre cloth and a cleaning sheet",
+    "caption": "Fig 5. Surface and hardware check: marks, scratches and handle movement are noted before cleaning compatible with the finish.",
+    "after": 3
+   },
+   {
+    "src": "/images/library/fr438-entretien-s6.webp",
+    "w": 1024,
+    "h": 942,
+    "alt": "Maintained hotel shared space with armchairs, coffee tables and plants, with no damaged furniture or circulation obstacle",
+    "caption": "Fig 6. Maintained public area: seat and table cleanliness and clear circulation are checked before opening.",
+    "after": 4
+   }
+  ],
+  "checklist": [
+   "A zone-by-zone hotel furniture maintenance schedule distinguishes service checks, weekly proximity interventions and periodic technical visits.",
+   "High-traffic items — seats, armrests, tabletops and castors — receive priority attention.",
+   "Contract cleaning follows the technical sheet for the material and finish, rather than a single product for the whole hotel.",
+   "A repair remains appropriate when the structure is sound and the defective part can be replaced without damaging the finish.",
+   "Replacement is decided on safety, parts availability, intervention cost and observed wear.",
+   "Distinguishing feature: Hongye Furniture Group identifies joinery assemblies, upholstery and finishes by reference, which makes parts tracking easier after delivery."
+  ],
+  "products": [
+   "ensemble-chambre-hotel",
+   "table-restaurant",
+   "table-reunion"
+  ],
+  "links": [
+   "resources/hotel-furniture-schedule",
+   "resources/sample-approval",
+   "resources/compare-quotations"
+  ],
+  "faqs": [
+   {
+    "q": "What maintenance schedule should you plan for hotel furniture?",
+    "a": "Plan a check at every turnover, a proximity intervention each week and a technical visit whose frequency depends on usage. Adapt this rhythm to guestrooms, the restaurant and shared spaces. Every defect should be recorded with a responsible person and a follow-up."
+   },
+   {
+    "q": "Which zone-by-zone inspections reduce unplanned replacements?",
+    "a": "Check seats, legs, castors, hinges, tabletops and fasteners. In guestrooms, watch drawers and armrests; in the restaurant, stability and glides; in reception, anchors and bases. Movement detected early often prevents structural damage."
+   },
+   {
+    "q": "How do you distinguish a repair from a replacement?",
+    "a": "Repair if the structure is sound and the part is available. Replace if safety can no longer be assured, if wear affects several elements or if failures recur. Also compare the result achieved and the downtime, not only the immediate cost."
+   },
+   {
+    "q": "Which products and frequencies for contract cleaning?",
+    "a": "Use daily dusting and mark removal at each service, adapted to the material and the zone. Choose an approved neutral detergent for tabletops, gentle vacuuming for fabrics and a compatible product for leather. Always do a discreet test and avoid excess water."
+   },
+   {
+    "q": "How do you track wear and the service life of furniture?",
+    "a": "Keep the reference, the zone, the commissioning date and the history of interventions. Take photos of the same check point at regular intervals. Track repeated failures, parts replaced and downtime to anticipate renewal."
+   },
+   {
+    "q": "Should all chairs in a zone be replaced at the same time?",
+    "a": "Not necessarily. Replace dangerous or irreparable items without delay, then group purchases when several units of the same model reach the end of their life. Check the availability of finishes and parts to avoid an inconsistent mix within the zone."
+   },
+   {
+    "q": "Can wood furniture and fabric be maintained with the same product?",
+    "a": "No. Wood and fabric have neither the same porosity nor the same sensitivity to wet products. Wood needs light cleaning without standing water; fabric requires vacuuming and a suitable treatment. The finish's technical sheet remains the reference for the approved product."
+   }
+  ],
+  "closing": [
+   "Build your zone-by-zone maintenance schedule",
+   "Send us your floor plan, furniture references and operating constraints: we will help you structure inspections, maintenance sheets and replacement priorities. Hongye Furniture Group, founded in 1996, operates 300,000 m² of production with in-house joinery, upholstery, metal and finishing lines, and has delivered more than 1,000 projects in over 50 countries. The reference production window of 45–60 days applies to furniture orders after drawings and samples are approved, and is not a commitment on the maintenance of installed furniture."
+  ],
+  "ogDescription": "A zone-by-zone maintenance schedule, targeted inspections and repair-or-replace criteria to manage the service life of hotel furniture."
+ }
+}
