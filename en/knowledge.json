@@ -1903,6 +1903,56 @@
       "visibility": "public"
     },
     {
+      "id": "resources/hotel-furniture-maintenance-planning-by-zone",
+      "source": "https://hymobilier.com/en/resources/hotel-furniture-maintenance-planning-by-zone/",
+      "title": "Hotel Furniture Maintenance: A Schedule by Zone",
+      "summary": "Hotel furniture maintenance is managed by zone, because a guestroom, a restaurant and a meeting space neither face the same constraints nor the same frequency of use. A useful schedule combines visual checks, cleaning actions and repair-or-replacement decisions. It links every action to a zone, a responsible person and a traceable record, so the operator anticipates interventions instead of undergoing them.",
+      "sections": [
+        [
+          "What maintenance schedule should you plan for hotel furniture?",
+          "An effective hotel furniture maintenance schedule provides a quick check at every turnover, a proximity intervention each week and a technical visit at an interval set by usage. High-traffic zones need closer monitoring than occasionally occupied rooms. Every check should produce a short record and assign the follow-up. The service inspection looks first at what a guest might report: a persistent stain, abnormal movement, a sharp edge, a loose handle or a deformed seat. It does not replace a technical inspection. The technician then checks stability, visible fasteners, gas lifts and joinery assemblies. A chair that moves during normal use must not be returned to service without examination. The periodic rhythm is adapted to occupancy and furniture type. A reception lounge used all day does not follow the same calendar as a lightly occupied suite. The schedule also lists the access required, floor protection and temporary withdrawal from service. Planned zone-by-zone FF&E renovation provides a consistent framework for linking routine maintenance with renewal. The register should stay simple: zone, furniture reference, defect, decision, responsible person and closure date. One sheet per zone avoids scattering information between teams. Reception FF&E furniture often serves as a starting point for building this reference base."
+        ],
+        [
+          "Which zone-by-zone inspections reduce unplanned replacements?",
+          "The most useful checks target known failure points: seats, armrests, legs, castors, hinges, tabletops and fasteners. Regular inspection of these elements reduces unplanned replacements, because it reveals movement or emerging wear before the structure is affected. The check should be visual, manual and documented. In guestrooms, pay attention to armrests, table legs and drawers. A loosened screw tightened promptly prevents movement from damaging the wood bore. In dining areas, test chair stability and the condition of glides; a missing glide accelerates wear and can unbalance a seat. Floors should also be examined, since an uneven surface causes repeated shocks. Shared spaces require a different reading. A reception armchair sees varied use: prolonged posture, luggage, furniture moved for service. Anchors, the base and armrests therefore receive a thorough check. For meeting tables, verify tabletop movement, access hatches and cable routing. Hotel room desks finally call for particular attention to drawers and surfaces exposed to liquids. BIFMA test protocols help explain the loads placed on seating and work tables. They do not replace inspection in operation, but they direct attention to sensitive assemblies and mechanisms. Manual checking usefully complements visual inspection. It consists of applying moderate pressure to an armrest, slightly rotating the seat and opening a drawer to its stop. This is neither a load test nor a forceful stress test. Any unusual noise, lateral movement or sudden resistance is recorded before continuing. If safety is in doubt, the furniture is isolated and examined by the technician."
+        ],
+        [
+          "How do you distinguish a repair from a replacement?",
+          "A repair is justified when the structure is sound, the part is available and the intervention carries no risk to the finish. Replacement becomes appropriate when safety can no longer be assured, when wear affects several elements or when the failure recurs. The decision must weigh the resulting downtime and the outcome achieved, not only the price of the intervention. Start by qualifying the defect. An old stain may call for specialist cleaning; a limited tear in the upholstery, a localized repair; a broken armrest, replacement of the part. Conversely, foam collapsed across the whole seat, a castor whose bracket is cracked or a tabletop whose panel bows require a structural assessment. The diagnosis must specify what is repairable and what is not. Access to parts often determines the choice. A demountable armchair whose upholstery and gas lifts are referenced is easier to maintain than a monobloc model. Keep the model reference, the commissioning date and the assembly instructions. The safety requirements and reference dimensions of work seating can be consulted in standard NF EN 527-1; for hotel furniture they serve as a benchmark without substituting for real use. Tracking the cost of a hotel FF&E project integrates these decisions into an overall view. A repair deferred over several years can become more expensive than a planned replacement, especially if the intervention requires moving furniture and closing a zone. The decision is documented with its rationale. A safety defect triggers immediate withdrawal from service, while aesthetic wear can be scheduled alongside other renewals in the zone. This distinction avoids rushed purchases and overly long retention of uncomfortable furniture. It also makes comparison between lots easier during the annual review."
+        ],
+        [
+          "Which products and frequencies for contract cleaning?",
+          "Contract cleaning relies on a frequency suited to the zone and on products compatible with the finish. As a general rule, daily dusting and cleaning of marks at each turnover suit guestrooms; heavily used surfaces need reinforced attention. No single universal product can maintain every material on its own. Start by identifying the material: wood and veneer, laminate, metal, leather, or upholstery fabric. Remove dust with a soft cloth, then apply the product recommended by the finish manufacturer. Avoid excess water, abrasives and unapproved solvents. On fabric, vacuum particles before any wet treatment and carry out a discreet test if in doubt. Frequency also depends on soiling. A restaurant tabletop is cleaned between services, while a full cleaning of legs and hidden areas can be grouped periodically. Upholstery fabrics receive regular vacuuming and a deep clean according to their exposure. The product must comply with the establishment's rules, particularly regarding dilution, staff protection and rinsing."
+        ],
+        [
+          "How do you track wear and the service life of furniture?",
+          "Tracking wear relies on comparable observations over time: the same check point, the same assessment scale and the same photos. Without this basis, it is hard to distinguish normal wear from a premature defect. Service life therefore cannot be deduced from a single rule, but from the actual condition of the furniture and its usage. Create a sheet per reference or, failing that, per batch of furniture. Note the zone, the commissioning date, the frequency of use and the interventions carried out. Photos should frame the same detail from a constant angle. A simple rating tracks change without multiplying measurements: satisfactory condition, wear to monitor, or intervention required. The goal is to compare successive findings. Useful indicators include the repetition of failures, the number of parts replaced, the availability of consumables and the downtime of the zone during the intervention. They help prepare renewal without waiting for widespread failure. Modular seminar-room furniture illustrates this logic: a failing module can sometimes be replaced without renewing the entire configuration. A periodic review with housekeeping, technical and governance teams cross-checks this information. It identifies zones where maintenance is no longer sufficient and prepares purchasing. This approach is based on observed facts rather than an identical replacement calendar for every piece of furniture. Guest feedback complements the technical data. A seat judged unstable, a drawer hard to open or an uncomfortable armrest adds context that inspection alone does not provide. This feedback is compared with recorded interventions to see whether it reveals an isolated defect or a trend. It does not replace diagnosis, but usefully guides the next visit."
+        ]
+      ],
+      "checklist": [
+        "A zone-by-zone hotel furniture maintenance schedule distinguishes service checks, weekly proximity interventions and periodic technical visits.",
+        "High-traffic items — seats, armrests, tabletops and castors — receive priority attention.",
+        "Contract cleaning follows the technical sheet for the material and finish, rather than a single product for the whole hotel.",
+        "A repair remains appropriate when the structure is sound and the defective part can be replaced without damaging the finish.",
+        "Replacement is decided on safety, parts availability, intervention cost and observed wear.",
+        "Distinguishing feature: Hongye Furniture Group identifies joinery assemblies, upholstery and finishes by reference, which makes parts tracking easier after delivery."
+      ],
+      "questions": [],
+      "scope": "resources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/en/resources/hotel-furniture-schedule/",
+        "https://hymobilier.com/en/resources/sample-approval/",
+        "https://hymobilier.com/en/resources/compare-quotations/",
+        "https://hymobilier.com/en/collections/hotel-guestroom-set/",
+        "https://hymobilier.com/en/collections/restaurant-table/",
+        "https://hymobilier.com/en/collections/meeting-table/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/hotel-room",
       "source": "https://hymobilier.com/en/references/hotel-room/",
       "title": "A guestroom composition reference",

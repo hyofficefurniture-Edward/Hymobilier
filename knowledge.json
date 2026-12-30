@@ -1959,6 +1959,88 @@
       "visibility": "public"
     },
     {
+      "id": "ressources/entretien-mobilier-hotel-planning",
+      "source": "https://hymobilier.com/ressources/entretien-mobilier-hotel-planning/",
+      "title": "Entretien du mobilier d'hôtel : planning par zone",
+      "summary": "L'entretien du mobilier d'hôtel se pilote par zone, car une chambre, un restaurant et un espace de réunion ne subissent ni les mêmes contraintes ni la même fréquence d'usage. Le planning utile combine contrôles visuels, gestes de nettoyage et décisions de réparation ou de remplacement. Il relie chaque action à une zone, à un responsable et à une trace consultable, afin que l'exploitant anticipe les interventions au lieu de les subir.",
+      "sections": [
+        [
+          "Quel planning d'entretien prévoir pour le mobilier d'hôtel ?",
+          [
+            "Un planning d'entretien mobilier hotel efficace prévoit un contrôle rapide à chaque remise en état, une intervention de proximité chaque semaine et une visite technique à intervalle défini par l'usage. Les zones à fort passage nécessitent une surveillance plus rapprochée que les chambres occasionnelles. Chaque contrôle doit produire une trace courte et attribuer les suites à donner.",
+            "La visite de service regarde d'abord ce que le client pourrait signaler : tache persistante, jeu anormal, arête vive, poignée desserrée ou assise déformée. Elle ne remplace pas un contrôle technique. Le technicien vérifie ensuite la stabilité, les fixations apparentes, les vérins et les assemblages. Un fauteuil qui bouge lors d'une utilisation normale ne doit pas être remis en service sans examen.",
+            "Le rythme périodique est adapté à la fréquentation et au type de mobilier. Un salon de réception utilisé toute la journée ne suit pas le même calendrier qu'une suite peu occupée. Le planning indique aussi les accès nécessaires, la protection des sols et la mise hors service momentanée. La rénovation FF&E planifiée par zone fournit un cadre cohérent pour articuler entretien courant et renouvellement.",
+            "*Tableau 1. Planning d'entretien du mobilier d'hôtel : contrôles et visites techniques selon la zone.*",
+            "Le registre doit rester simple : zone, référence du meuble, anomalie, action décidée, responsable et date de clôture. Une fiche par zone évite de disperser les informations entre les équipes. Le mobilier de réception FF&E constitue souvent un point de départ pour constituer ce référentiel."
+          ]
+        ],
+        [
+          "Quels contrôles par zone réduisent les remplacements imprévus ?",
+          [
+            "Les contrôles les plus utiles ciblent les points de défaillance connus : assises, accoudoirs, pieds, roulettes, charnières, plateaux et fixations. Un contrôle régulier de ces éléments réduit les remplacements imprévus, car il révèle un jeu ou une usure naissante avant que la structure ne soit atteinte. Le contrôle doit être visuel, manuel et documenté.",
+            "Dans les chambres, portez attention aux accoudoirs, aux pieds de table et aux tiroirs. Une vis desserrée reprise rapidement évite que le mouvement n'abîme le perçage du bois. Dans les espaces de restauration, testez la stabilité des chaises et l'état des patins ; un patin absent accélère l'usure et peut déséquilibrer l'assise. Les sols doivent aussi être examinés, car un revêtement irrégulier provoque des chocs répétés.",
+            "Les zones communes exigent une lecture différente. Un fauteuil de réception reçoit des usages variés : posture prolongée, bagages, mobilier déplacé pour le service. Les ancrages, la base et les accoudoirs font donc l'objet d'un contrôle approfondi. Pour les tables de réunion, vérifiez le jeu du plateau, les trappes d'accès et le cheminement des câbles. Le bureau de chambre d'hôtel demande enfin une attention particulière aux tiroirs et aux surfaces exposées aux liquides.",
+            "*Tableau 2. Contrôles par zone : éléments examinés et suite donnée à l'anomalie.*",
+            "Les protocoles d'essai BIFMA aident à comprendre les sollicitations exercées sur les sièges et les tables de travail. Ils ne remplacent pas l'inspection en exploitation, mais ils orientent l'attention vers les assemblages et les mécanismes sensibles.",
+            "Le contrôle manuel complète utilement le regard. Il consiste à exercer une pression modérée sur l'accoudoir, à faire légèrement pivoter l'assise et à ouvrir le tiroir jusqu'à sa butée. Il ne s'agit ni d'un essai de charge ni d'une contrainte appliquée avec force. Tout bruit inhabituel, jeu latéral ou résistance brutale est consigné avant de poursuivre. En cas de doute sur la sécurité, le mobilier est isolé et examiné par le technicien."
+          ]
+        ],
+        [
+          "Comment distinguer une réparation d'un remplacement ?",
+          [
+            "Une réparation se justifie lorsque la structure est saine, la pièce disponible et l'intervention sans risque pour la finition. Le remplacement devient pertinent lorsque la sécurité n'est plus assurée, que l'usure touche plusieurs éléments ou que la panne se répète. La décision doit comparer la durée de remise hors service et le résultat obtenu, pas seulement le prix de l'intervention.",
+            "Commencez par qualifier le défaut. Une tache ancienne peut relever du nettoyage spécialisé ; une déchirure limitée de la toile, d'une reprise localisée ; un accoudoir cassé, du remplacement de la pièce. À l'inverse, une mousse affaissée sur toute l'assise, une roulette dont le support est fendu ou un plateau dont le panneau gondole demandent une analyse structurelle. Le diagnostic doit préciser ce qui est réparable et ce qui ne l'est pas.",
+            "L'accès aux pièces conditionne souvent le choix. Un fauteuil démontable dont la garniture et les vérins sont référencés reste plus facile à maintenir qu'un modèle monobloc. Conservez la référence du modèle, la date de mise en service et les notices de montage. Les exigences de sécurité et les dimensions de références des sièges de travail peuvent être consultées dans la norme NF EN 527-1 ; pour le mobilier hôtelier, elles servent de repère sans se substituer à l'usage réel.",
+            "*Tableau 3. Critères de réparation ou de remplacement selon la nature du défaut constaté.*",
+            "Le suivi du coût d'un projet FF&E hôtelier permet d'intégrer ces décisions dans une vision d'ensemble. Une réparation reportée sur plusieurs années peut devenir plus coûteuse qu'un remplacement planifié, surtout si l'intervention exige de déplacer le mobilier et de fermer une zone.",
+            "La décision est documentée avec son motif. Un défaut de sécurité entraîne une mise hors service immédiate, tandis qu'une usure esthétique peut être programmée avec les autres renouvellements de la zone. Cette distinction évite les achats précipités et les conservations trop longues de mobilier inconfortable. Elle facilite aussi la comparaison entre lots lors de la revue annuelle."
+          ]
+        ],
+        [
+          "Quels produits et fréquences pour le nettoyage contractuel ?",
+          [
+            "Le nettoyage contractuel repose sur une fréquence adaptée à la zone et sur des produits compatibles avec la finition. En règle générale, le dépoussiérage quotidien et le nettoyage des traces à chaque service conviennent aux chambres ; les surfaces très sollicitées demandent une attention renforcée. Aucun produit universel ne garantit à lui seul l'entretien de toutes les matières.",
+            "Commencez par identifier la matière : bois et plaqué, stratifié, métal, cuir, tissu ou textile d'ameublement. Retirez la poussière avec un chiffon doux, puis appliquez le produit recommandé par le fabricant de la finition. Évitez l'excès d'eau, les abrasifs et les solvants non validés. Sur tissu, aspirez les particules avant tout traitement humide et réalisez un essai discret en cas de doute.",
+            "La fréquence dépend aussi de l'encrassement. Un plateau de restaurant est nettoyé entre les services, tandis qu'un nettoyage complet des pieds et des zones cachées peut être regroupé périodiquement. Les tissus d'ameublement reçoivent une aspiration régulière et un nettoyage approfondi selon leur exposition. Le produit doit respecter les règles de l'établissement, notamment en matière de dilution, de protection du personnel et de rinçage.",
+            "*Tableau 4. Produits et fréquences indicatives de nettoyage contractuel par matière.*"
+          ]
+        ],
+        [
+          "Comment suivre l'usure et la durée de vie du mobilier ?",
+          [
+            "Le suivi de l'usure repose sur des observations comparables dans le temps : même point de contrôle, même échelle d'appréciation et mêmes photos. Sans cette base, il est difficile de distinguer une dégradation normale d'un défaut prématuré. La durée de vie ne se déduit donc pas d'une règle unique, mais de l'état réel du mobilier et de son usage.",
+            "Créez une fiche par référence ou, à défaut, par lot de mobilier. Notez la zone, la date de mise en service, la fréquence d'usage et les interventions réalisées. Les photos doivent cadrer le même détail sous un angle constant. Une notation simple permet de suivre l'évolution sans multiplier les mesures : état satisfaisant, usure à surveiller ou intervention nécessaire. L'objectif est de comparer les constats successifs.",
+            "Les indicateurs utiles comprennent la répétition des pannes, le nombre de pièces changées, la disponibilité des consommables et l'indisponibilité de la zone pendant l'intervention. Ils aident à préparer le renouvellement sans attendre une panne généralisée. Le mobilier de salle de séminaire modulable illustre cette logique : un module défaillant peut parfois être remplacé sans renouveler toute la configuration.",
+            "*Tableau 5. Indicateurs de suivi de l'usure et décisions d'entretien associées.*",
+            "Une revue périodique avec les équipes d'étages, de technique et de gouvernance croise ces informations. Elle permet de repérer les zones où l'entretien ne suffit plus et de préparer les achats. Cette démarche s'appuie sur des faits constatés plutôt que sur un calendrier de remplacement identique pour tous les meubles.",
+            "Les retours clients complètent les données techniques. Un siège jugé instable, un tiroir difficile à ouvrir ou un accoudoir inconfortable apportent un contexte que l'inspection seule ne donne pas. Ces retours sont rapprochés des interventions enregistrées afin de vérifier s'ils révèlent un défaut isolé ou une tendance. Ils ne remplacent pas le diagnostic, mais orientent utilement la prochaine visite."
+          ]
+        ]
+      ],
+      "checklist": [
+        "Un planning d'entretien du mobilier d'hôtel par zone distingue les contrôles de service, les interventions hebdomadaires et les visites techniques périodiques.",
+        "Les champs à plus forte sollicitation — assises, accoudoirs, plateaux et roulettes — reçoivent une attention prioritaire.",
+        "Le nettoyage contractuel suit la fiche technique du matériau et de la finition, plutôt qu'un produit unique pour tout l'hôtel.",
+        "Une réparation reste pertinente lorsque la structure est saine et que la pièce défectueuse peut être remplacée sans dégrader la finition.",
+        "Le remplacement se décide à partir de la sécurité, de la disponibilité des pièces, du coût d'intervention et de l'usure constatée.",
+        "Fait différenciant : Hongye Furniture Group identifie les assemblages, le garnissage et les finitions par référence, ce qui facilite le suivi des pièces après la livraison."
+      ],
+      "questions": [],
+      "scope": "ressources",
+      "brand": null,
+      "productReference": null,
+      "relatedSources": [
+        "https://hymobilier.com/ressources/liste-mobilier-hotel/",
+        "https://hymobilier.com/ressources/confirmation-echantillons/",
+        "https://hymobilier.com/ressources/comparer-devis/",
+        "https://hymobilier.com/collections/ensemble-chambre-hotel/",
+        "https://hymobilier.com/collections/table-restaurant/",
+        "https://hymobilier.com/collections/table-reunion/"
+      ],
+      "updated": "2026-10-09",
+      "visibility": "public"
+    },
+    {
       "id": "references/chambre-hotel",
       "source": "https://hymobilier.com/references/chambre-hotel/",
       "title": "Référence de composition pour une chambre d’hôtel",
